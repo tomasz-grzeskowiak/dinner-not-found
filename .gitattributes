@@ -2,3 +2,4 @@
 *.jpg binary
 # Kept byte for byte, so the checksums of the trial still match.
 trial/*.json -text
+trial/wild/*.json -text

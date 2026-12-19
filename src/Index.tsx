@@ -1,6 +1,7 @@
 import { useState, type MouseEvent } from "react";
 import type { Book } from "./data.ts";
 import type { Match } from "./search.ts";
+import { list } from "./words.ts";
 
 const FIRST = 6;
 const TRY = ["eggs, half a courgette, feta", "chicken, rice, onion", "jajka, mleko, mąka, masło"];
@@ -52,9 +53,11 @@ export function Index({ book, have, matches, name, open, href, onOpen }: Props) 
 
 const TOO_WIDE = / or |water|^(meat|fruit|vegetables|fish|dough|syrup|pulses)$/;
 
-export const Intro = ({ book, onTry }: { book: Book; onTry: (text: string) => void }) => <>
+type IntroProps = { book: Book; onTry: (text: string) => void; last: string[]; onLast: () => void; onForget: () => void };
+export const Intro = ({ book, onTry, last, onLast, onForget }: IntroProps) => <>
   <p className="intro">{book.entries.length.toLocaleString("en-GB")} real recipes, searched by what you already have. Write a list or a whole sentence, in English or Polish.</p>
   <p className="try">Try {TRY.map((t, n) => <span key={t}>{n > 0 && (n === TRY.length - 1 ? " or " : "; ")}<button onClick={() => onTry(t)}>{t}</button></span>)}</p>
+  {last.length > 0 && <p className="try">Last time you had <button onClick={onLast}>{list(last)}</button>. Kept only in this browser. <button onClick={onForget}>Forget it</button></p>}
 </>;
 
 /** Before you type anything: the ingredients of the book from A to Z, as in a real index. */

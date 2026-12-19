@@ -1,0 +1,48 @@
+{
+ "practice": [
+  ["Egg", "Zucchini", "Feta Cheese"],
+  ["Chicken", "Rice", "Onion"],
+  ["Egg", "Milk", "Flour", "Butter"],
+  ["Salmon", "Potato", "Dill", "Sour Cream"],
+  ["Lentil", "Carrot", "Celery", "Broth and Stock"],
+  ["Pear", "Cheddar Cheese", "Walnut"],
+  ["Chickpea", "Spinach", "Tomato", "Cumin"],
+  ["Banana", "Oats", "Pork"]
+ ],
+ "easy": [
+  ["Egg", "Potato", "Onion", "Cheddar Cheese"],
+  ["Pasta", "Tomato", "Garlic", "Basil", "Parmesan Cheese"],
+  ["Chicken", "Carrot", "Potato", "Thyme", "Butter"],
+  ["Beef", "Onion", "Bell Pepper", "Rice", "Cumin"],
+  ["Mushroom", "Egg", "Butter", "Bread", "Chive"],
+  ["Apple", "Flour", "Egg", "Milk", "Cinnamon", "Sugar"],
+  ["Pork", "Cabbage", "Garlic", "Soy Sauce", "Rice"],
+  ["Spaghetti", "Bacon", "Egg", "Cream", "Pea"],
+  ["Shrimp", "Lemon", "Garlic", "Butter", "Parsley"],
+  ["Broccoli", "Potato", "Cream", "Cheddar Cheese", "Mustard"]
+ ],
+ "ordinary": [
+  ["Cauliflower", "Egg", "Yogurt", "Curry Powder"],
+  ["Tuna", "Common Bean", "Cucumber", "Lemon"],
+  ["Leek", "Ham", "Milk", "Flour"],
+  ["Eggplant", "Tomato", "Mozzarella Cheese"],
+  ["Cod", "Pea", "Mint", "Potato"],
+  ["Sweet Potato", "Spinach", "Coconut", "Ginger"],
+  ["Turkey", "Corn", "Tortilla", "Lime", "Yogurt"],
+  ["Pumpkin", "Sage", "Cream Cheese", "Walnut"],
+  ["Tofu", "Green Bean", "Peanut Butter", "Soy Sauce"],
+  ["Sausage", "Lentil", "Carrot", "Mustard"]
+ ],
+ "awkward": [
+  ["Beet", "Orange"],
+  ["Cottage Cheese", "Radish", "Rye"],
+  ["Sauerkraut", "Apple", "Potato"],
+  ["Mackerel", "Cucumber", "Horseradish"],
+  ["Plum", "Pork", "Rosemary"],
+  ["Cabbage"],
+  ["Mango", "Egg", "Pickle", "Rice"],
+  ["Couscous", "Grape", "Fennel"],
+  ["Liver", "Pear", "Onion", "Buckwheat"],
+  ["Cornmeal", "Blueberry", "Bacon", "Maple Syrup and Sugar"]
+ ]
+}

@@ -1,0 +1,25 @@
+GOOD CARD REJECTED Butter-Crisp Batter Squares [ 'The title names crisp, which is not in the ingredients.' ]
+GOOD CARD REJECTED Banana Oat Pancakes [
+  'This is already a real recipe: Banana and oatmeal cookies. Make a different dish.'
+]
+caught | uses food that is not in the fridge | Parmesan Cheese is not in the fridge.
+caught | lists something no step uses | Pepper is listed but no step uses it.
+caught | a step names food that is not listed | The step "Add the chicken, garlic and salt and fry for 6 minutes, u..." names garlic, which is not in the ingredients.
+caught | a step quietly adds a sauce | The step "Serve with a spoonful of yogurt." names yogurt, which is not in the ingredients.
+caught | chicken is never cooked | Chicken is never cooked after it is added.
+caught | fish is added after the last hot step | Salmon is never cooked after it is added.
+caught | chicken is fried for two minutes only | Chicken is cooked for only 2 minutes. It needs more.
+caught | rice stays raw | Rice is never cooked after it is added.
+caught | eggs stay raw | Egg is never cooked after it is added.
+caught | far too much flour | The title names crisp, which is not in the ingredients. 3000 g of Flour is too much for 2 people.
+caught | almost no chicken | 2 g of Chicken is too little for 2 people.
+caught | a cup of salt | 200 g of Salt is too much for 2 people.
+caught | thirty eggs for two | 30 piece of Egg is too much for 2 people.
+caught | bakes without a temperature | The step "Fill the pears and bake for 15 minutes, until the cheese ..." bakes without an oven temperature in °C.
+caught | an oven at 450°C | The step "Fill the pears and bake at 450°C for 15 minutes, until th..." has an impossible oven temperature.
+caught | the time in the text is not the time of the step | The step "Add the lentils and broth and simmer for 3 minutes, until..." names a different time than its 28 minutes.
+caught | the same ingredient twice | Spinach is listed twice.
+caught | called hot, but the text cooks nothing | The step "Put the potatoes in a bowl with the salt." is marked as boil, but its text does not cook anything. Potato is never cooked after it is added.
+caught | the title promises food that is not there | The title names bacon, which is not in the ingredients.
+caught | the same ingredients as a real recipe | This is already a real recipe: Crêpes I. Make a different dish.
+good cards passed: 6 of 8, planted mistakes caught: 20 of 20
