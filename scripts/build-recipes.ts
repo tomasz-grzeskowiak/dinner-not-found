@@ -132,9 +132,16 @@ const index = recipes.map((r) => [r.id, r.title, r.sub, r.kind[0], r.lines.map((
 writeFileSync("public/data/index.json", JSON.stringify({ chunk: CHUNK, recipes: index }));
 for (let i = 0; i < recipes.length; i += CHUNK) writeFileSync(`public/data/recipes/${i / CHUNK}.json`, JSON.stringify(recipes.slice(i, i + CHUNK)));
 const table = (file: string) => readFileSync(file, "utf8").split("\n").filter((l) => l.includes(":") && !l.startsWith("#")).map((l) => { const at = l.indexOf(":"); return [l.slice(0, at).trim(), l.slice(at + 1).trim()] as const; });
+const polish = new Map(table("data/labels_pl.txt")); // how the Polish page writes an ingredient
 const labels = new Map(table("data/labels.txt")), standsIn = Object.fromEntries(table("data/stands_in.txt").map(([k, v]) => [k, v.split("|").map((x) => x.trim())]));
-for (const n of [...labels.keys(), ...Object.keys(standsIn), ...Object.values(standsIn).flat()]) if (!id.has(n)) console.warn("no such ingredient:", n);
-writeFileSync("public/data/ingredients.json", JSON.stringify({ items: items.map((x) => [x.name, x.used, x.en, x.pl, labels.get(x.name) ?? x.name.toLowerCase()]), standsIn }));
+for (const n of [...labels.keys(), ...polish.keys(), ...Object.keys(standsIn), ...Object.values(standsIn).flat()]) if (!id.has(n)) console.warn("no such ingredient:", n);
+const ownPolish = new Map(table("data/names_pl.txt").map(([k, v]) => [k, v.split("|")[0].trim()])), taken = new Set(items.flatMap((x) => [...x.en, ...x.pl]));
+writeFileSync("public/data/ingredients.json", JSON.stringify({ items: items.map((x) => {
+  const pl = polish.get(x.name) ?? ownPolish.get(x.name), label = labels.get(x.name) ?? x.name.toLowerCase();
+  // A Polish name that no other ingredient has can also be typed in. "Jam" is a yam in Polish, but people who type it mean jam.
+  const known = !pl || pl === "jam" || taken.has(pl) || (!pl.includes(" ") && parser.parse(pl).found.length > 0), typed = known ? x.pl : [...x.pl, pl];
+  return [x.name, x.used, x.en, typed, label, ...(pl && pl !== label ? [pl] : [])];
+}), standsIn }));
 
 const all = recipes.flatMap((r) => r.lines), kinds: Record<string, number> = {};
 for (const r of recipes) kinds[r.kind] = (kinds[r.kind] ?? 0) + 1;

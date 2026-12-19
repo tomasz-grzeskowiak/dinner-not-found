@@ -2,11 +2,12 @@
 import { readCard, type Amounts, type Card } from "./card.ts";
 import type { Book } from "./data.ts";
 
-export type Saved = { card: Card; fridge: string[]; dealt: string };
-export type RawCards = { dealt: string; chrome: number; cards: { fridge: string[]; text: string }[] };
+export type Polish = { title: string; lines: string[]; steps: string[] };
+export type Saved = { card: Card; fridge: string[]; dealt: string; pl?: Polish };
+export type RawCards = { dealt: string; chrome: number; cards: { fridge: string[]; text: string; pl?: Polish }[] };
 export type Deck = { cards: Saved[]; amounts: Amounts };
 
-export const makeDeck = (raw: RawCards, amounts: Amounts, book: Book): Deck => ({ amounts, cards: raw.cards.map((c) => ({ card: readCard(c.text, c.fridge, book), fridge: c.fridge, dealt: raw.dealt })) });
+export const makeDeck = (raw: RawCards, amounts: Amounts, book: Book): Deck => ({ amounts, cards: raw.cards.map((c) => ({ card: readCard(c.text, c.fridge, book), fridge: c.fridge, dealt: raw.dealt, pl: c.pl })) });
 
 /** What you have of a card, and what you would have to buy. */
 export function compare(card: Card, have: number[], book: Book) {

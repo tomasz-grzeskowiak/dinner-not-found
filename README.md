@@ -28,6 +28,12 @@ Mostly. That question was tested before the page was built, with a limit set in 
 
 **It got 24, so the test failed.** The dictionary found 91 of 97 ingredients and added nothing wrong, but six words were missing. A small language model reached 26, still too few for a download of about 130 MB. That is why the page suggests ingredients while you type and always shows its list, instead of asking you to trust it. Details: [TRIAL.md](TRIAL.md).
 
+## In Polish too
+
+The switch is in the top right corner, and a browser set to Polish gets the Polish page at once. Translated by hand: the page, the names of 640 ingredients and the 45 saved wild cards. Rare foods such as fluted pumpkin keep their English names.
+
+The recipes stay in English, because there are 870,000 words of them. In Chrome one click translates a recipe on your own device, with the original one click away. The page says that it is a machine translation.
+
 ## The wild card
 
 Below the real recipes you can deal a wild card: one dish invented by AI, kept apart from the book and stamped "Nobody cooked this".

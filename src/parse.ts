@@ -100,9 +100,10 @@ export class Parser {
     }
   }
 
-  parse(sentence: string): Parsed {
+  /** Reads the sentence in both languages and keeps the better reading. If they are equal, the language of the page decides. */
+  parse(sentence: string, page: Lang = "en"): Parsed {
     const en = this.read(sentence, "en"), pl = this.read(sentence, "pl");
-    const score = (p: Parsed) => p.found.length - p.unknown.length;
+    const score = (p: Parsed) => p.found.length - p.unknown.length - p.found.filter((f) => f.how === "typo").length / 100 + (p.lang === page ? 0.001 : 0);
     return score(pl) > score(en) ? pl : en;
   }
 

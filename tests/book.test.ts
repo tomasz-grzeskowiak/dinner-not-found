@@ -1,10 +1,11 @@
 import { readFileSync } from "node:fs";
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it } from "vitest";
 import { clean } from "../scripts/wikitext.ts";
 import { check, readCard } from "../src/card.ts";
-import { makeBook } from "../src/data.ts";
+import { inLang, makeBook } from "../src/data.ts";
+import { firstLang, form, setLang, wrong } from "../src/i18n.ts";
 import { recall, remember } from "../src/memory.ts";
-import { indexForm } from "../src/words.ts";
+import { indexForm, sameWord } from "../src/words.ts";
 import { broken, good } from "../trial/wild/cards.ts";
 import { suggest } from "../src/suggest.ts";
 import { deal } from "../src/live.ts";
@@ -158,5 +159,46 @@ describe("the wild card", () => {
     const ai = fake([raw_fish.text, raw_fish.text, ok.text]), r = await deal(raw_fish.fridge, book, amounts, { signal }, ai);
     expect(r).toEqual({ problems: ["Mackerel is never cooked after it is added."] });
     expect(ai.heard.length).toBe(2);
+  });
+});
+
+describe("the Polish page", () => {
+  afterEach(() => setLang("en"));
+  it("the link decides first, then the last choice, then the browser", () => {
+    expect(firstLang("#have=egg&lang=pl", "en", ["en-GB"])).toBe("pl");
+    expect(firstLang("#have=egg", "en", ["pl-PL"])).toBe("en");
+    expect(firstLang("", null, ["pl-PL", "en"])).toBe("pl");
+    expect(firstLang("#lang=xx", null, ["da-DK"])).toBe("en");
+  });
+  it("numbers get the right word", () => {
+    expect([1, 2, 5, 12, 22, 112].map((n) => form(n, "danie", "dania", "dań"))).toEqual(["danie", "dania", "dań", "dań", "dania", "dań"]);
+  });
+  it("ingredients have Polish names, and those names can be typed", () => {
+    const pl = inLang(book, "pl");
+    expect(pl.labels[book.search.idOf("Egg")!]).toBe("jajka");
+    expect(book.labels[book.search.idOf("Egg")!]).toBe("eggs");
+    expect(names("topinambur i szczaw")).toEqual(["Sunchoke", "Sorrel"]);
+    expect(names("papryka")).toEqual(["Bell Pepper"]); // not a misspelled "paprika"
+    expect(book.parser.parse("kiełbasa", "pl").found[0].name).toBe("Sausage");
+  });
+  it("suggestions start with Polish words", () => {
+    setLang("pl");
+    expect(suggest(inLang(book, "pl"), "mar", [])[0].word).toMatch(/^mar(chew|ch)/);
+    expect(sameWord("jajko", "jajka")).toBe(true);
+    expect(sameWord("ser", "sos")).toBe(false);
+  });
+  it("every saved card has a full Polish text", () => {
+    for (const c of read("public/data/cards.json").cards) {
+      const card = readCard(c.text, c.fridge, book);
+      expect([c.pl.lines.length, c.pl.steps.length]).toEqual([card.ingredients.length, card.steps.length]);
+    }
+  });
+  it("what was wrong with a blank card is said in Polish", () => {
+    const name = (f: string) => inLang(book, "pl").labels[book.search.idOf(f)!];
+    expect(wrong("Mackerel is never cooked after it is added.", name)).toBe("Mackerel is never cooked after it is added.");
+    setLang("pl");
+    expect(wrong("Mackerel is never cooked after it is added.", name)).toBe("Zostaje surowe: makrela.");
+    const wild = read("trial/wild/trial2.json").results.flatMap((r: any) => r.tries.flatMap((t: any) => t.problems ?? []));
+    expect(wild.filter((p: string) => wrong(p, name) === p)).toEqual([]);
   });
 });

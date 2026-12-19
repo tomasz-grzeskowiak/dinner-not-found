@@ -1,24 +1,26 @@
 import { useEffect, useRef, useState } from "react";
 import { closest, type Card } from "./card.ts";
 import { loadDeck, type Book } from "./data.ts";
+import { lang, t, wrong } from "./i18n.ts";
 import { plainClick } from "./Index.tsx";
 import { deal, liveState } from "./live.ts";
+import { TranslateBar } from "./TranslateBar.tsx";
+import { useTranslation } from "./translate.ts";
 import { compare, suited, type Deck } from "./wild.ts";
 import { list } from "./words.ts";
 
 type Props = { book: Book; have: number[]; name: (i: number) => string; href: (id: string) => string; onBack: () => void; onOpen: (id: string) => void };
 type Live = { is: "idle" } | { is: "loading"; share: number } | { is: "inventing" } | { is: "card"; card: Card } | { is: "blank"; problems: string[] } | { is: "failed" };
 
-// Fixed text, never written by the model. Source: FDA, linked below. Celsius added here, rounded.
-const HEAT: [string, string[]][] = [
-  ["Poultry: 165°F (74°C) inside.", ["Chicken", "Turkey", "Duck", "Goose", "Quail"]],
-  ["Ground meat and sausage: 160°F (71°C) inside.", ["Sausage", "Kielbasa", "Meat"]],
-  ["Beef, pork, veal and lamb: 145°F (63°C) inside, then 3 minutes of rest. Ground: 160°F (71°C).", ["Beef", "Pork", "Veal", "Lamb and Mutton", "Ham"]],
-  ["Fish: 145°F (63°C) inside, or until it is opaque and comes apart easily with a fork.", ["Fish", "Salmon", "Cod", "Haddock", "Trout", "Tilapia", "Catfish", "Mackerel", "Herring", "Sardine", "Hake", "Halibut", "Tuna"]],
-  ["Shrimp, crab and lobster: until the flesh is pearly and opaque.", ["Shrimp", "Crab", "Lobster", "Crawfish"]],
-  ["Eggs: until the yolk and the white are firm.", ["Egg"]],
+const HEAT: [keyof typeof t.safe, string[]][] = [
+  ["poultry", ["Chicken", "Turkey", "Duck", "Goose", "Quail"]],
+  ["ground", ["Sausage", "Kielbasa", "Meat"]],
+  ["meat", ["Beef", "Pork", "Veal", "Lamb and Mutton", "Ham"]],
+  ["fish", ["Fish", "Salmon", "Cod", "Haddock", "Trout", "Tilapia", "Catfish", "Mackerel", "Herring", "Sardine", "Hake", "Halibut", "Tuna"]],
+  ["shrimp", ["Shrimp", "Crab", "Lobster", "Crawfish"]],
+  ["eggs", ["Egg"]],
 ];
-const day = (iso: string) => new Date(iso + "T12:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+const day = (iso: string) => new Date(iso + "T12:00").toLocaleDateString(t.locale, { day: "numeric", month: "long", year: "numeric" });
 
 export function WildCard({ book, have, name, href, onBack, onOpen }: Props) {
   const [deck, setDeck] = useState<Deck | null>(null), [failed, setFailed] = useState(false);
@@ -31,10 +33,11 @@ export function WildCard({ book, have, name, href, onBack, onOpen }: Props) {
     loadDeck(book).then((d) => here && setDeck(d), () => here && setFailed(true));
     liveState().then((s) => here && setCan(s));
     if (matchMedia("(max-width: 899px)").matches) window.scrollTo(0, 0);
-    document.title = "Wild card · 404: Dinner not found";
+    document.title = t.wild + " · 404: Dinner not found";
     return () => { here = false; stop.current?.abort(); document.title = "404: Dinner not found"; };
   }, [book]);
   const saved = deck ? suited(deck, have, book) : [], old = saved[n % (saved.length || 1)], card = live.is === "card" ? live.card : old?.card;
+  const tr = useTranslation(live.is === "card" ? [live.card.title, ...live.card.ingredients.map((x) => x.said ?? x.name), ...live.card.steps.map((s) => s.text)] : []); // a new card is in English
   useEffect(() => {
     if (!deck) return;
     title.current?.focus({ preventScroll: true });
@@ -59,27 +62,27 @@ export function WildCard({ book, have, name, href, onBack, onOpen }: Props) {
 
   return (
     <article className="wild" ref={page}>
-      <button className="back" onClick={onBack}>← Back to the index</button>
-      {failed && <p className="note">The cards did not load. Check your connection and open this page again.</p>}
-      {!failed && !deck && <p className="note" role="status">Shuffling…</p>}
+      <button className="back" onClick={onBack}>{t.back}</button>
+      {failed && <p className="note">{t.cardsNotLoaded}</p>}
+      {!failed && !deck && <p className="note" role="status">{t.shuffling}</p>}
       {deck && <div className="deal">
-        {live.is === "blank" && <div role="status"><p><strong>The card was blank.</strong> The AI tried twice, and the check turned both dishes down. The last one had this wrong:</p><ul>{live.problems.map((p) => <li key={p}>{p}</li>)}</ul></div>}
-        {live.is === "failed" && <p role="status"><strong>The AI in your browser stopped before it finished.</strong> You can try again.</p>}
-        {live.is === "loading" && <p role="status">Chrome is downloading its AI model: {Math.round(live.share * 100)}%. It can take several minutes.</p>}
-        {live.is === "inventing" && <p role="status">Inventing a dish and checking it. On a fast laptop this takes about 10 seconds, elsewhere longer.</p>}
+        {live.is === "blank" && <div role="status"><p><strong>{t.blank}</strong> {t.blankWhy}</p><ul>{live.problems.map((p) => <li key={p}>{wrong(p, (food) => book.labels[book.search.idOf(food) ?? -1] ?? food)}</li>)}</ul></div>}
+        {live.is === "failed" && <p role="status"><strong>{t.stopped}</strong> {t.again}</p>}
+        {live.is === "loading" && <p role="status">{t.loading(Math.round(live.share * 100))}</p>}
+        {live.is === "inventing" && <p role="status">{t.inventing}</p>}
         <p className="buttons">
-          {busy ? <button onClick={cancel}>Stop</button> : <>
-            {fridge.length > 0 && can === "ready" && <button className="main" onClick={invent}>{live.is === "idle" ? "Invent one for my fridge" : "Invent another"}</button>}
-            {fridge.length > 0 && can === "download" && <button className="main" onClick={invent}>Download the AI and invent one</button>}
-            {live.is !== "idle" && saved.length > 0 && <button onClick={() => setLive({ is: "idle" })}>Back to the earlier cards</button>}
-            {live.is === "idle" && saved.length > 1 && <button onClick={() => setN(n + 1)}>Another earlier card</button>}
+          {busy ? <button onClick={cancel}>{t.stop}</button> : <>
+            {fridge.length > 0 && can === "ready" && <button className="main" onClick={invent}>{live.is === "idle" ? t.invent : t.another}</button>}
+            {fridge.length > 0 && can === "download" && <button className="main" onClick={invent}>{t.download}</button>}
+            {live.is !== "idle" && saved.length > 0 && <button onClick={() => setLive({ is: "idle" })}>{t.earlier}</button>}
+            {live.is === "idle" && saved.length > 1 && <button onClick={() => setN(n + 1)}>{t.next}</button>}
           </>}
         </p>
-        {!busy && fridge.length > 0 && can === "ready" && <p className="small">This uses the AI built into your Chrome. Your fridge does not leave this computer.</p>}
-        {!busy && fridge.length > 0 && can === "download" && <p className="small">Your Chrome can invent a dish for exactly your fridge, but it has to download an AI model of several GB first. It stays in Chrome, and your fridge does not leave this computer.</p>}
-        {can === "none" && <p className="small">A new dish for exactly your fridge needs desktop Chrome with its built-in AI. This browser does not have it.</p>}
+        {!busy && fridge.length > 0 && can === "ready" && <p className="small">{t.usesChrome}</p>}
+        {!busy && fridge.length > 0 && can === "download" && <p className="small">{t.needsDownload}</p>}
+        {can === "none" && <p className="small">{t.needsChrome}</p>}
       </div>}
-      {deck && !card && <><h2 ref={title} tabIndex={-1}>No earlier card uses your food</h2><p className="note">Add one more thing to your fridge, and there may be one.</p></>}
+      {deck && !card && <><h2 ref={title} tabIndex={-1}>{t.noCard}</h2><p className="note">{t.noCardTip}</p></>}
       {card && dish(card)}
     </article>
   );
@@ -88,18 +91,22 @@ export function WildCard({ book, have, name, href, onBack, onOpen }: Props) {
     const { used, missing } = compare(card, have, book), near = closest(card, book), names = new Set(card.ingredients.map((x) => x.name));
     const heat = HEAT.filter(([, foods]) => foods.some((f) => names.has(f)) && !card.ingredients.some((x) => x.ready && foods.includes(x.name)));
     const mine = (food: string) => { const i = book.search.idOf(food); return i !== undefined && used.includes(i); };
+    const pl = lang === "pl" && live.is !== "card" ? old?.pl : undefined, written = pl || tr.on ? undefined : "en";
     return <>
-      <p className="stamp">Nobody cooked this</p>
-      <h2 ref={title} tabIndex={-1}>{card.title}</h2>
-      <p className="sub">{live.is === "card" ? "Invented by AI just now, for your fridge." : `Invented by AI. Dealt earlier, on ${day(old!.dealt)}, for a fridge with ${list(old!.fridge.map((f) => book.labels[book.search.idOf(f)!]))}.`}</p>
-      {have.length > 0 && <p className="verdict">{missing.length ? `You only need ${list(missing.map((i) => book.labels[i]))}.` : "You have everything."}</p>}
-      <p className="facts">Serves: 2</p>
-      <div className="columns">
-        <div className="what"><h3 className="sr">Ingredients</h3><ul>{card.ingredients.map((x) => <li key={x.name}>{mine(x.name) ? <mark>{x.said}</mark> : x.said}</li>)}</ul></div>
-        <div className="how"><h3 className="sr">Steps</h3><ol>{card.steps.map((s, k) => <li key={k}>{s.text}</li>)}</ol></div>
+      <p className="stamp">{t.stamp}</p>
+      <h2 ref={title} tabIndex={-1} lang={written}>{pl?.title ?? tr.say(card.title)}</h2>
+      <p className="sub">{live.is === "card" ? t.justNow : t.dealt(day(old!.dealt), list(old!.fridge.map((f) => book.labels[book.search.idOf(f)!])))}</p>
+      {have.length > 0 && <p className="verdict">{missing.length ? t.only(list(missing.map((i) => book.labels[i]))) : t.all}</p>}
+      {lang !== "en" && live.is === "card" && <TranslateBar tr={tr} />}
+      <p className="facts">{t.serves}: 2</p>
+      <div className="columns" lang={written}>
+        <div className="what"><h3 className="sr">{t.ingredients}</h3><ul>{card.ingredients.map((x, k) => { const line = pl?.lines[k] ?? tr.say(x.said ?? x.name); return <li key={x.name}>{mine(x.name) ? <mark>{line}</mark> : line}</li>; })}</ul></div>
+        <div className="how"><h3 className="sr">{t.steps}</h3><ol>{card.steps.map((s, k) => <li key={k}>{pl?.steps[k] ?? tr.say(s.text)}</li>)}</ol></div>
       </div>
-      {heat.length > 0 && <div className="heat"><h3>Cook it until it is safe</h3><ul>{heat.map(([t]) => <li key={t}>{t}</li>)}</ul><p>From the <a href="https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling">FDA’s table</a>, not from the AI.</p></div>}
-      <p className="source">A program checked that every ingredient is used, that the amounts are like those in real recipes, and that raw meat, fish and eggs are cooked. It cannot check the taste.{near && near.share >= 0.5 && <> The closest real recipe is <a href={href(near.id)} onClick={plainClick(() => onOpen(near.id))}>{near.title}</a>.</>}</p>
+      {heat.length > 0 && <div className="heat"><h3>{t.heat}</h3><ul>{heat.map(([k]) => <li key={k}>{t.safe[k]}</li>)}</ul><p>{lang === "pl"
+        ? <>Z <a href="https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling">tabeli FDA</a>, amerykańskiego urzędu do spraw żywności, a nie od AI.</>
+        : <>From the <a href="https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling">FDA’s table</a>, not from the AI.</>}</p></div>}
+      <p className="source">{t.checked}{near && near.share >= 0.5 && <> {t.closest} <a lang="en" href={href(near.id)} onClick={plainClick(() => onOpen(near.id))}>{near.title}</a>.</>}</p>
     </>;
   }
 }

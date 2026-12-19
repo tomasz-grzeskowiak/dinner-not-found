@@ -14,7 +14,9 @@ small { font-size: 0.9em; color: var(--soft); font-style: italic; }
 .loading { padding: 3rem; }
 
 .book { max-width: 82rem; margin: 0 auto; padding: 0 clamp(1.125rem, 4vw, 3.5rem); }
-header { padding: 1.5rem 0 1rem; }
+header { padding: 1.5rem 0 1rem; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.language { min-height: 2.75rem; margin: -0.5rem 0; text-decoration: underline; text-underline-offset: 0.15em; text-decoration-thickness: 1px; }
+.translate { margin: 1rem 0 1.25rem; }
 .logo a { font-size: 1.3125rem; font-weight: 500; text-decoration: none; }
 .logo a:hover { text-decoration: underline; }
 .book > main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); }
@@ -94,11 +96,11 @@ article h2 { font-size: clamp(2rem, 3.4vw, 2.625rem); line-height: 1.1; letter-s
 .joker { margin-top: 2.25rem; border: 1px solid var(--ink); border-radius: 0.75rem; padding: 1rem 1.25rem 1.125rem; }
 .joker h2 { font-size: 1.3125rem; font-weight: 600; }
 .joker p { margin-top: 0.25rem; text-wrap: pretty; }
-.dealer, .deal button { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0.375rem 1.125rem; border: 1px solid var(--ink); border-radius: 0.25rem; text-decoration: none; }
+.dealer, .deal button, .translate button { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0.375rem 1.125rem; border: 1px solid var(--ink); border-radius: 0.25rem; text-decoration: none; }
 .dealer { margin-top: 0.75rem; }
 .dealer, .deal .main { background: var(--ink); color: #fff; }
 .dealer:hover, .deal .main:hover { background: #28513f; }
-.deal button:not(.main):hover { background: var(--wash); }
+.deal button:not(.main):hover, .translate button:hover { background: var(--wash); }
 .stamp { display: inline-block; border: 2px solid var(--ink); border-radius: 0.25rem; padding: 0.125rem 0.75rem; margin: 0.5rem 0 1.25rem; font-weight: 600; transform: rotate(-2deg); }
 .deal { margin-bottom: 1.25rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--rule); }
 .deal ul, .heat ul { list-style: disc; padding-left: 1.25rem; margin-top: 0.375rem; }
@@ -139,7 +141,7 @@ body.error { background: #f3f4f6; }
   .line input { font-size: 1.3125rem; }
 }
 @media print {
-  header, footer, .left, .back, .others, .deal { display: none; }
+  header, footer, .left, .back, .others, .deal, .translate { display: none; }
   .book > main { display: block; }
   .right { border: 0; padding: 0; }
   article { position: static; max-height: none; overflow: visible; }
