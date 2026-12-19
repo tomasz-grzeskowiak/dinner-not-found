@@ -1,0 +1,294 @@
+# Everyday Polish names for the most used ingredients. Own work. Base forms only; the parser handles endings.
+Salt: sól
+Pepper: pieprz|czarny pieprz|pieprz ziarnisty
+Sugar: cukier|cukier puder|biały cukier
+Onion: cebula|cebulka|czerwona cebula|biała cebula
+Egg: jajko|jajo|żółtko|białko
+Butter: masło|masełko
+Garlic: czosnek|ząbek czosnku
+Olive Oil: oliwa|oliwa z oliwek
+Flour: mąka
+Wheat Flour: mąka pszenna|mąka tortowa
+Vegetable Oil: olej|olej roślinny|olej słonecznikowy|olej rzepakowy
+Tomato: pomidor|pomidorki koktajlowe|passata|pomidory krojone
+Lemon: cytryna|sok z cytryny
+Water: woda
+Milk: mleko
+Chiles: chili|chilli|papryczka|papryczka chili|ostra papryczka|papryka chili
+Beef: wołowina|mięso wołowe|stek|antrykot|rostbef
+Chicken: kurczak|kura|pierś z kurczaka|udko|udko z kurczaka|filet z kurczaka|skrzydełka|podudzie
+Parsley: pietruszka|natka|natka pietruszki|pietruszka zielona
+Broth and Stock: bulion|rosół|wywar|bulion warzywny|bulion drobiowy|bulion wołowy
+Cinnamon: cynamon
+Vanilla: wanilia|ekstrakt waniliowy|cukier waniliowy|laska wanilii
+Cumin: kmin|kmin rzymski|kumin
+Potato: ziemniak|kartofel|pyra|puree ziemniaczane
+Paprika: papryka słodka|papryka wędzona|papryka mielona|papryka w proszku
+Ginger: imbir
+Rice: ryż
+Carrot: marchewka|marchew
+Cilantro: kolendra|świeża kolendra
+Coriander: kolendra mielona|nasiona kolendry
+Bell Pepper: papryka|czerwona papryka|zielona papryka|żółta papryka
+Cayenne Pepper: pieprz cayenne|kajeński
+Baking Powder: proszek do pieczenia
+Cream: śmietanka|śmietana kremówka|kremówka|słodka śmietana
+Vinegar: ocet|ocet winny|ocet jabłkowy|ocet balsamiczny
+Brown Sugar: brązowy cukier|cukier brązowy|cukier trzcinowy
+Chocolate: czekolada|gorzka czekolada|kakao
+Nutmeg: gałka muszkatołowa
+Thyme: tymianek
+Pork: wieprzowina|wieprzowe|mielone wieprzowe|schab|karkówka|łopatka wieprzowa|żeberka|mięso wieprzowe|golonka
+Soy Sauce: sos sojowy
+Bay Leaf: liść laurowy
+Mustard: musztarda
+Wine: wino|białe wino|czerwone wino
+Coconut: kokos|wiórki kokosowe
+Coconut Milk: mleko kokosowe|mleczko kokosowe
+Margarine: margaryna
+Turmeric: kurkuma
+Honey: miód
+Green Onion: dymka|zielona cebulka|cebula dymka|szczypior z dymki
+Dehydrated Broth: kostka rosołowa|bulion w kostce
+Tomato Paste: koncentrat pomidorowy|przecier pomidorowy|przecier
+Baking Soda: soda|soda oczyszczona
+Celery: seler naciowy|seler
+Clove: goździki|goździk
+Yeast: drożdże
+Oregano: oregano
+Lime: limonka|limetka
+Bacon: boczek|bekon
+Parmesan Cheese: parmezan|ser parmezan
+Basil: bazylia
+Rosemary: rozmaryn
+Raisin: rodzynki|rodzynek
+Bread: chleb|pieczywo|bułka|bagietka|kromka chleba|tost
+Mushroom: grzyb|pieczarka|boczniak|borowik|podgrzybek|kurki|leśne grzyby
+Garlic Powder: czosnek granulowany|czosnek w proszku
+Cheese: ser|ser żółty|żółty ser|gouda
+Apple: jabłko
+Bread Crumbs: bułka tarta|panierka
+Yogurt: jogurt|jogurt naturalny|jogurt grecki
+Cornstarch: skrobia kukurydziana|mąka kukurydziana skrobiowa
+Orange: pomarańcza|mandarynka
+Cardamom: kardamon
+Worcestershire Sauce: sos worcestershire|sos worcester
+Palm Oil: olej palmowy
+Corn: kukurydza|kolba kukurydzy
+Almond: migdał|płatki migdałowe
+Cabbage: kapusta|kapusta biała|kapusta czerwona|kapusta pekińska|kapusta włoska
+Mayonnaise: majonez
+Spinach: szpinak
+Cheddar Cheese: cheddar|ser cheddar
+Chili Powder: chili w proszku|mielone chili
+Banana: banan
+Pasta: makaron|penne|świderki|kokardki|tagliatelle
+Sour Cream: śmietana|kwaśna śmietana
+Shallot: szalotka
+Mint: mięta
+Walnut: orzech włoski|orzech
+Chile Flakes: płatki chili
+Clarified Butter: masło klarowane|ghee
+Fish: ryba|filet rybny|filet z ryby
+Lamb and Mutton: jagnięcina|baranina
+Chickpea: ciecierzyca|cieciorka
+Common Bean: fasola|czerwona fasola|biała fasola|czarna fasola
+Shrimp: krewetka
+Meat: mięso|mięso mielone|wędlina
+Pea: groszek|groch|zielony groszek
+Cucumber: ogórek
+Cornmeal: mąka kukurydziana|kasza kukurydziana|polenta
+Mozzarella Cheese: mozzarella
+Zest: skórka z cytryny|skórka cytrynowa|skórka pomarańczowa
+Sausage: kiełbasa|kiełbaska|parówka|kabanos
+Cream Cheese: serek śmietankowy|serek kanapkowy|philadelphia|serek kremowy
+Condensed Milk: mleko skondensowane|mleko zagęszczone
+Ham: szynka
+Ketchup: ketchup|keczup
+Olive: oliwka
+Curry Powder: curry|przyprawa curry
+Fruit Preserves: dżem|konfitura|powidła
+Lettuce: sałata|sałata lodowa|rzymska sałata
+Pulses: strączki|rośliny strączkowe
+Allspice: ziele angielskie
+Hot Sauce: ostry sos|tabasco
+Buttermilk: maślanka
+Peanut Butter: masło orzechowe
+Eggplant: bakłażan|oberżyna
+Jalapeño: jalapeno
+Dill: koperek|koper
+Sesame Oil: olej sezamowy
+Molasses: melasa
+Peanut Oil: olej arachidowy
+Peanut: orzeszki ziemne|orzech ziemny|fistaszki
+Sesame Seed: sezam
+Coffee: kawa
+Oats: płatki owsiane|owsianka|owies
+Tofu: tofu
+Salmon: łosoś
+Pineapple: ananas
+Rice Flour: mąka ryżowa
+Rum: rum
+Green Bean: fasolka szparagowa|fasolka|zielona fasolka
+Leek: por
+Pecan: orzech pekan|pekany
+Sweet Potato: batat|słodki ziemniak
+Garam Masala: garam masala
+Ricotta: ricotta
+Fish Sauce: sos rybny
+Strawberry: truskawka
+Zucchini: cukinia|kabaczek
+Pumpkin: dynia|puree z dyni
+Maple Syrup and Sugar: syrop klonowy
+Chive: szczypiorek
+Lard: smalec
+Saffron: szafran
+Carbonated Water: woda gazowana
+Semolina: semolina|kasza manna|manna
+Ice Cream: lody
+Turkey: indyk|pierś z indyka
+Whipped Cream: bita śmietana
+Marjoram: majeranek
+Tortilla: tortilla|placek tortilla
+Lentil: soczewica|czerwona soczewica|zielona soczewica
+Cashew: nerkowiec|orzech nerkowca
+Peach: brzoskwinia|nektarynka
+Feta Cheese: feta|ser feta|ser sałatkowy
+Caper: kapary
+Brandy: brandy
+Beer: piwo
+Date: daktyle|daktyl
+Mango: mango
+Cottage Cheese: twaróg|serek wiejski|biały ser|twarożek
+Veal: cielęcina
+Broccoli: brokuł
+Tuna: tuńczyk
+Noodle: noodle|makaron ryżowy|makaron chiński|makaron udon|makaron ramen
+Avocado: awokado
+Cherry: wiśnia|czereśnia
+Spaghetti: spaghetti
+Fennel: fenkuł|koper włoski
+Sage: szałwia
+Raspberry: malina
+Hazelnut: orzech laskowy
+Anchovy: anchois|sardela
+Cauliflower: kalafior
+Pine Nut: orzeszki piniowe|pinia
+Pistachio: pistacja
+Kale: jarmuż
+Mascarpone Cheese: mascarpone
+Lemongrass: trawa cytrynowa
+Puff Pastry: ciasto francuskie
+Pickle: ogórek kiszony|ogórek konserwowy|ogórek małosolny|kiszony ogórek|korniszon
+Tarragon: estragon
+Turnip: rzepa
+Crab: krab|paluszki krabowe
+Caraway: kminek
+Duck: kaczka
+Goose: gęś|gęsina
+Emmental Cheese: ementaler|emmentaler
+Blueberry: borówka|jagoda
+Squash: dynia piżmowa|patison
+Apricot: morela
+Asparagus: szparag
+Beet: burak|buraczki|burak ćwikłowy
+Oyster: ostryga
+Rolled Oats: górskie płatki owsiane
+Plum: śliwka
+Horseradish: chrzan
+Mackerel: makrela
+Parsnip: pasternak
+Cranberry: żurawina
+Applesauce: mus jabłkowy
+Liver: wątróbka|wątroba
+Pear: gruszka
+Tahini: tahini|pasta sezamowa
+Barley: jęczmień|kasza jęczmienna|pęczak|kasza pęczak
+Gelatin: żelatyna
+Vodka: wódka
+Rhubarb: rabarbar
+Potato Starch: skrobia ziemniaczana|mąka ziemniaczana
+Kefir: kefir
+Couscous: kuskus|kasza kuskus
+Cod: dorsz
+Bulgur: bulgur|kasza bulgur
+Artichoke: karczoch
+Salami: salami
+Blackberry: jeżyna
+Sauerkraut: kapusta kiszona|kiszona kapusta|kapusta kwaszona
+Cracker: krakers
+Poppy Seed: mak
+Rye: żyto|mąka żytnia
+Millet: kasza jaglana|proso
+Grape: winogrono
+Radish: rzodkiewka
+Arugula: rukola
+Scallop: przegrzebki
+Lobster: homar
+Orange Juice: sok pomarańczowy
+Squid: kalmar|kałamarnica
+Rabbit: królik
+Fig: figa
+Brie Cheese: brie|camembert
+Mussel: małże|omułki
+Hummus: hummus
+Buckwheat: kasza gryczana|gryka
+Watermelon: arbuz
+Pomegranate: granat
+Pesto: pesto
+Grapefruit: grejpfrut|grapefruit
+Trout: pstrąg
+Herring: śledź
+Blue Cheese: ser pleśniowy|gorgonzola|ser z niebieską pleśnią
+Goat Cheese: ser kozi|kozi ser
+Halloumi Cheese: halloumi
+Quinoa: komosa ryżowa|quinoa
+Savoy Cabbage: kapusta włoska
+Brussels Sprout: brukselka
+Kohlrabi: kalarepa
+Celeriac: seler korzeniowy
+Currant: porzeczka
+Sunflower Seed: słonecznik|pestki słonecznika
+Pumpkin Seed: pestki dyni
+Sardine: sardynki|sardynka
+Tomato Sauce: sos pomidorowy|sos do makaronu
+Pita: pita
+Phyllo Dough: ciasto filo|filo
+Bean Sprout: kiełki|kiełki fasoli
+Smoked Salmon: wędzony łosoś|łosoś wędzony
+Corn Flour: mąka z kukurydzy
+Whole Wheat Flour: mąka pełnoziarnista|mąka razowa
+Coconut Oil: olej kokosowy
+Soy Bean: soja
+Macaroni: kolanka
+Barbecue Sauce: sos barbecue|sos bbq
+Curry Paste: pasta curry|czerwona pasta curry|zielona pasta curry
+Italian Seasoning: zioła włoskie|przyprawa włoska
+Ice: lód|kostki lodu
+Pie Crust: ciasto kruche|kruche ciasto
+Pizza Dough: ciasto na pizzę|spód do pizzy
+Hollandaise Sauce: sos holenderski
+Croissant: croissant|rogalik|rogal
+Cola: cola|coca-cola
+Béchamel Sauce: beszamel|sos beszamelowy
+Whiskey: whisky
+Gin: gin
+Guacamole: guacamole
+Popcorn: popcorn
+Halibut: halibut
+Bok Choy: pak choi|kapusta pak choi
+Teriyaki Sauce: sos teriyaki|teriyaki
+Caramel: karmel|kajmak
+Biscuit: herbatnik
+Potato Chips: chipsy
+French Fries: frytki
+Salad Dressing: sos do sałatki|winegret
+Hot Dog: parówka|hot dog
+Chestnut: kasztan
+Pancetta: pancetta
+Macaroni: makaron kolanka
+Oyster sauce: sos ostrygowy
+Rice Vinegar: ocet ryżowy
+Almond Flour: mąka migdałowa
+Sunflower Seed: pestki słonecznika
+Nuts and Seeds: orzechy

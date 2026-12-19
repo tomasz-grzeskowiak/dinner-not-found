@@ -1,0 +1,8263 @@
+[
+{
+"name": "Salt",
+"used": 2058,
+"en": [
+"kosher salt",
+"non-iodised salt",
+"rock salt",
+"salt",
+"sea salt",
+"table salt"
+],
+"pl": [
+"sól"
+]
+},
+{
+"name": "Pepper",
+"used": 1178,
+"en": [
+"black pepper",
+"black peppercorns",
+"fresh ground black pepper",
+"freshly ground black pepper",
+"ground black pepper",
+"ground pepper",
+"ground white pepper",
+"pepper",
+"peppercorn",
+"peppercorns",
+"white pepper"
+],
+"pl": [
+"czarny pieprz",
+"pieprz",
+"pieprz ziarnisty"
+]
+},
+{
+"name": "Onion",
+"used": 1056,
+"en": [
+"onion",
+"onions",
+"oso sweet onions",
+"red onion",
+"red onions",
+"white onion",
+"white onions",
+"yellow onion"
+],
+"pl": [
+"biała cebula",
+"cebula",
+"cebulka",
+"czerwona cebula"
+]
+},
+{
+"name": "Sugar",
+"used": 1041,
+"en": [
+"baking sugar",
+"cane sugar",
+"caster sugar",
+"castor sugar",
+"confectioner's sugar",
+"confectioners sugar",
+"confectioners' sugar",
+"demerara sugar",
+"granulated",
+"granulated sugar",
+"granulated white sugar",
+"gula jawa",
+"icing sugar",
+"palm sugar",
+"pearl sugar",
+"powdered sugar",
+"raw sugar",
+"rock sugar",
+"sugar",
+"superfine sugar",
+"turbanado sugar",
+"turbinado",
+"turbinado sugar",
+"white granulated sugar",
+"white sugar"
+],
+"pl": [
+"biały cukier",
+"cukier",
+"cukier puder"
+]
+},
+{
+"name": "Butter",
+"used": 885,
+"en": [
+"butter",
+"melted butter",
+"unsalted butter"
+],
+"pl": [
+"masełko",
+"masło"
+]
+},
+{
+"name": "Egg",
+"used": 855,
+"en": [
+"egg",
+"egg white",
+"egg whites",
+"egg yolk",
+"egg yolks",
+"eggs",
+"hard boiled eggs",
+"yolk",
+"yolks"
+],
+"pl": [
+"białko",
+"jajko",
+"jajo",
+"żółtko"
+]
+},
+{
+"name": "Garlic",
+"used": 802,
+"en": [
+"cloves garlic",
+"garlic",
+"garlic clove",
+"garlic cloves",
+"garlic paste",
+"garlic salt"
+],
+"pl": [
+"czosnek",
+"ząbek czosnku"
+]
+},
+{
+"name": "Olive Oil",
+"used": 601,
+"en": [
+"extra virgin olive oil",
+"olive oil"
+],
+"pl": [
+"oliwa",
+"oliwa z oliwek"
+]
+},
+{
+"name": "Flour",
+"used": 562,
+"en": [
+"all purpose flour",
+"bread flour",
+"flour",
+"plain white flour",
+"self raising flour",
+"self-raising flour",
+"self-rising flour",
+"white flour"
+],
+"pl": [
+"mąka"
+]
+},
+{
+"name": "Tomato",
+"used": 527,
+"en": [
+"canned tomato",
+"cherry tomato",
+"chopped tomato",
+"crushed tomatoes",
+"sun-dried tomato",
+"sun-dried tomatoes",
+"tinned tomato",
+"tomato",
+"tomato juice",
+"tomato slices",
+"tomatoes"
+],
+"pl": [
+"passata",
+"pomidor",
+"pomidorki koktajlowe",
+"pomidory krojone"
+]
+},
+{
+"name": "Vegetable Oil",
+"used": 492,
+"en": [
+"canola",
+"canola oil",
+"corn oil",
+"grape seed oil",
+"grapeseed oil",
+"neutral cooking oil",
+"neutral oil",
+"rapeseed oil",
+"safflower",
+"safflower oil",
+"salad oil",
+"sunflower",
+"sunflower oil",
+"vegetable oil"
+],
+"pl": [
+"olej",
+"olej roślinny",
+"olej rzepakowy",
+"olej słonecznikowy"
+]
+},
+{
+"name": "Water",
+"used": 492,
+"en": [
+"cold water",
+"water"
+],
+"pl": [
+"woda"
+]
+},
+{
+"name": "Lemon",
+"used": 490,
+"en": [
+"lemon",
+"lemon extract",
+"lemon juice",
+"lemon peel",
+"lemon rind",
+"lemon zest",
+"lemons"
+],
+"pl": [
+"cytryna",
+"sok z cytryny"
+]
+},
+{
+"name": "Milk",
+"used": 483,
+"en": [
+"milk",
+"powdered milk",
+"sour milk",
+"whole milk"
+],
+"pl": [
+"mleko"
+]
+},
+{
+"name": "Chiles",
+"used": 364,
+"en": [
+"chile",
+"chile pepper",
+"chile peppers",
+"chiles",
+"chili",
+"chili pepper",
+"chili peppers",
+"chilies",
+"chilis",
+"chilli",
+"chilli pepper",
+"chilli peppers",
+"chillies",
+"chillis",
+"dried red chillies",
+"green chile peppers",
+"green chiles",
+"green chillies",
+"hot pepper",
+"hot peppers",
+"red chiles",
+"red chillis",
+"serrano chiles"
+],
+"pl": [
+"chili",
+"chilli",
+"ostra papryczka",
+"papryczka",
+"papryczka chili",
+"papryka chili"
+]
+},
+{
+"name": "Parsley",
+"used": 344,
+"en": [
+"curly parsley",
+"fresh parsley",
+"parsley"
+],
+"pl": [
+"natka",
+"natka pietruszki",
+"pietruszka",
+"pietruszka zielona"
+]
+},
+{
+"name": "Cinnamon",
+"used": 338,
+"en": [
+"cinnamon",
+"cinnamon powder",
+"cinnamon stick",
+"cinnamon sticks",
+"ground cinnamon"
+],
+"pl": [
+"cynamon"
+]
+},
+{
+"name": "Broth and Stock",
+"used": 328,
+"en": [
+"beef broth",
+"beef stock",
+"bouillon",
+"broth",
+"broth and stock",
+"chicken broth",
+"chicken stock",
+"pork stock",
+"stock",
+"vegetable broth",
+"vegetable stock"
+],
+"pl": [
+"bulion",
+"bulion drobiowy",
+"bulion warzywny",
+"bulion wołowy",
+"rosół",
+"wywar"
+]
+},
+{
+"name": "Beef",
+"used": 327,
+"en": [
+"beef",
+"chuck",
+"ground beef",
+"mince",
+"minced beef",
+"steak",
+"steaks",
+"strip steaks"
+],
+"pl": [
+"antrykot",
+"mięso wołowe",
+"rostbef",
+"stek",
+"wołowina"
+]
+},
+{
+"name": "Vanilla",
+"used": 318,
+"en": [
+"vanilla",
+"vanilla bean",
+"vanilla beans",
+"vanilla essence",
+"vanilla extract",
+"vanilla sugar"
+],
+"pl": [
+"cukier waniliowy",
+"ekstrakt waniliowy",
+"laska wanilii",
+"wanilia"
+]
+},
+{
+"name": "Rice",
+"used": 317,
+"en": [
+"brown rice",
+"glutinous rice",
+"jasmine rice",
+"rice",
+"white rice"
+],
+"pl": [
+"ryż"
+]
+},
+{
+"name": "Oil and Fat",
+"used": 314,
+"en": [
+"cooking oil",
+"fat",
+"oil",
+"oil and fat",
+"smoke point"
+],
+"pl": []
+},
+{
+"name": "Chicken",
+"used": 312,
+"en": [
+"chicken",
+"chicken breast",
+"chicken breasts",
+"chicken thigh",
+"chickens",
+"cornish game hen",
+"rotisserie chicken"
+],
+"pl": [
+"filet z kurczaka",
+"kura",
+"kurczak",
+"pierś z kurczaka",
+"podudzie",
+"skrzydełka",
+"udko",
+"udko z kurczaka"
+]
+},
+{
+"name": "Potato",
+"used": 309,
+"en": [
+"boiled potatoes",
+"mashed potatoes",
+"potato",
+"potatoes",
+"russet potatoes",
+"varieties of potato"
+],
+"pl": [
+"kartofel",
+"puree ziemniaczane",
+"pyra",
+"ziemniak"
+]
+},
+{
+"name": "Carrot",
+"used": 288,
+"en": [
+"carrot",
+"carrots"
+],
+"pl": [
+"marchew",
+"marchewka"
+]
+},
+{
+"name": "Paprika",
+"used": 277,
+"en": [
+"ground paprika",
+"paprika"
+],
+"pl": [
+"papryka mielona",
+"papryka słodka",
+"papryka w proszku",
+"papryka wędzona"
+]
+},
+{
+"name": "Cumin",
+"used": 273,
+"en": [
+"cumin",
+"cumin powder",
+"cumin seed",
+"cumin seeds",
+"gheera",
+"ground cumin"
+],
+"pl": [
+"kmin",
+"kmin rzymski",
+"kumin"
+]
+},
+{
+"name": "Ginger",
+"used": 272,
+"en": [
+"fresh ginger",
+"ginger",
+"ginger root",
+"ground ginger",
+"powdered ginger"
+],
+"pl": [
+"imbir"
+]
+},
+{
+"name": "Bell Pepper",
+"used": 265,
+"en": [
+"bell pepper",
+"bell peppers",
+"capsicum",
+"green bell pepper",
+"green bell peppers",
+"green pepper",
+"green peppers",
+"orange pepper",
+"peppers",
+"red bell pepper",
+"red bell peppers",
+"red pepper",
+"red peppers",
+"sweet pepper",
+"yellow pepper"
+],
+"pl": [
+"czerwona papryka",
+"papryka",
+"zielona papryka",
+"żółta papryka"
+]
+},
+{
+"name": "Dough",
+"used": 252,
+"en": [
+"doughy"
+],
+"pl": [
+"ciasto"
+]
+},
+{
+"name": "Wheat Flour",
+"used": 243,
+"en": [
+"all-purpose",
+"all-purpose bleached flour",
+"all-purpose flour",
+"all-purpose wheat flour",
+"atta",
+"cake flour",
+"maida",
+"pastry flour",
+"plain flour",
+"wheat flour"
+],
+"pl": [
+"mąka pszenna",
+"mąka tortowa"
+]
+},
+{
+"name": "Cilantro",
+"used": 235,
+"en": [
+"cilantro",
+"cilantro leaves",
+"coriander leaf",
+"coriander leaves",
+"dhania",
+"fresh cilantro",
+"fresh coriander"
+],
+"pl": [
+"kolendra",
+"świeża kolendra"
+]
+},
+{
+"name": "Cayenne Pepper",
+"used": 234,
+"en": [
+"cayenne",
+"cayenne pepper"
+],
+"pl": [
+"kajeński",
+"pieprz cayenne"
+]
+},
+{
+"name": "Cream",
+"used": 234,
+"en": [
+"cream",
+"double cream",
+"half & half",
+"half and half",
+"half-and-half",
+"heavy cream",
+"heavy whipping cream",
+"single cream",
+"whipping cream"
+],
+"pl": [
+"kremówka",
+"słodka śmietana",
+"śmietana kremówka",
+"śmietanka"
+]
+},
+{
+"name": "Vinegar",
+"used": 221,
+"en": [
+"apple cider vinegar",
+"balsamic vinegar",
+"malt vinegar",
+"red wine vinegar",
+"vinegar",
+"white vinegar",
+"white wine vinegar",
+"wine vinegar"
+],
+"pl": [
+"ocet",
+"ocet balsamiczny",
+"ocet jabłkowy",
+"ocet winny"
+]
+},
+{
+"name": "Bread",
+"used": 217,
+"en": [
+"baguette",
+"bread",
+"bun",
+"flavor in lean breads",
+"hamburger buns",
+"roll",
+"sourdough bread",
+"toast",
+"yeast bread"
+],
+"pl": [
+"bagietka",
+"bułka",
+"chleb",
+"kromka chleba",
+"pieczywo",
+"tost"
+]
+},
+{
+"name": "Baking Powder",
+"used": 216,
+"en": [
+"baking powder"
+],
+"pl": [
+"proszek do pieczenia"
+]
+},
+{
+"name": "Brown Sugar",
+"used": 203,
+"en": [
+"brown sugar",
+"light brown sugar"
+],
+"pl": [
+"brązowy cukier",
+"cukier brązowy",
+"cukier trzcinowy"
+]
+},
+{
+"name": "Honey",
+"used": 184,
+"en": [
+"honey"
+],
+"pl": [
+"miód"
+]
+},
+{
+"name": "Thyme",
+"used": 181,
+"en": [
+"dried thyme",
+"thyme"
+],
+"pl": [
+"tymianek"
+]
+},
+{
+"name": "Nutmeg",
+"used": 177,
+"en": [
+"grated nutmeg",
+"ground nutmeg",
+"mace",
+"nutmeg"
+],
+"pl": [
+"gałka muszkatołowa"
+]
+},
+{
+"name": "Coriander",
+"used": 176,
+"en": [
+"coriander",
+"coriander powder",
+"coriander seed",
+"coriander seeds",
+"ground coriander"
+],
+"pl": [
+"kolendra mielona",
+"nasiona kolendry"
+]
+},
+{
+"name": "Mustard",
+"used": 174,
+"en": [
+"dijon",
+"dijon mustard",
+"dry mustard",
+"mustard",
+"mustard powder"
+],
+"pl": [
+"musztarda"
+]
+},
+{
+"name": "Soy Sauce",
+"used": 174,
+"en": [
+"soy sauce",
+"soya sauce",
+"tamari"
+],
+"pl": [
+"sos sojowy"
+]
+},
+{
+"name": "Chocolate",
+"used": 172,
+"en": [
+"baking chocolate",
+"bittersweet",
+"bittersweet chocolate",
+"chocolate",
+"chocolate chip",
+"chocolate chips",
+"cocoa",
+"cocoa powder",
+"dark chocolate",
+"dark chocolate chips",
+"milk chocolate",
+"semisweet chocolate",
+"unsweetened chocolate"
+],
+"pl": [
+"czekolada",
+"gorzka czekolada",
+"kakao"
+]
+},
+{
+"name": "Wine",
+"used": 172,
+"en": [
+"dry white wine",
+"fortified wine",
+"red wine",
+"white wine",
+"wine"
+],
+"pl": [
+"białe wino",
+"czerwone wino",
+"wino"
+]
+},
+{
+"name": "Pork",
+"used": 171,
+"en": [
+"pork",
+"pork belly",
+"pork chop",
+"pork chops"
+],
+"pl": [
+"golonka",
+"karkówka",
+"mielone wieprzowe",
+"mięso wieprzowe",
+"schab",
+"wieprzowe",
+"wieprzowina",
+"łopatka wieprzowa",
+"żeberka"
+]
+},
+{
+"name": "Bay Leaf",
+"used": 170,
+"en": [
+"bay leaf",
+"bay leaves",
+"salam leaves"
+],
+"pl": [
+"liść laurowy"
+]
+},
+{
+"name": "Coconut",
+"used": 159,
+"en": [
+"coconut",
+"coconuts",
+"desiccated coconut"
+],
+"pl": [
+"kokos",
+"wiórki kokosowe"
+]
+},
+{
+"name": "Turmeric",
+"used": 153,
+"en": [
+"ground turmeric",
+"tumeric",
+"turmeric",
+"turmeric powder",
+"turmeric root"
+],
+"pl": [
+"kurkuma"
+]
+},
+{
+"name": "Margarine",
+"used": 150,
+"en": [
+"margarine"
+],
+"pl": [
+"margaryna"
+]
+},
+{
+"name": "Green Onion",
+"used": 145,
+"en": [
+"green onion",
+"green onions",
+"scallion",
+"scallions",
+"spring onion",
+"spring onions"
+],
+"pl": [
+"cebula dymka",
+"dymka",
+"szczypior z dymki",
+"zielona cebulka"
+]
+},
+{
+"name": "Tomato Paste",
+"used": 143,
+"en": [
+"tomato paste",
+"tomato puree",
+"tomato purée"
+],
+"pl": [
+"koncentrat pomidorowy",
+"przecier",
+"przecier pomidorowy"
+]
+},
+{
+"name": "Dehydrated Broth",
+"used": 142,
+"en": [
+"bouillon cube",
+"bouillon cubes",
+"bouillon powder",
+"chicken powder",
+"chicken stock powder",
+"dehydrated broth",
+"maggi",
+"maggi cube",
+"seasoning cube",
+"seasoning cubes",
+"stock cube",
+"stock cubes",
+"stock powder"
+],
+"pl": [
+"bulion w kostce",
+"kostka rosołowa"
+]
+},
+{
+"name": "Cheese",
+"used": 140,
+"en": [
+"cheese",
+"cheeses",
+"gouda",
+"yellow cheese"
+],
+"pl": [
+"gouda",
+"ser",
+"ser żółty",
+"żółty ser"
+]
+},
+{
+"name": "Bacon",
+"used": 137,
+"en": [
+"bacon"
+],
+"pl": [
+"bekon",
+"boczek"
+]
+},
+{
+"name": "Baking Soda",
+"used": 137,
+"en": [
+"baking soda",
+"bicarbonate of soda"
+],
+"pl": [
+"soda",
+"soda oczyszczona"
+]
+},
+{
+"name": "Celery",
+"used": 137,
+"en": [
+"celery",
+"celery stalks"
+],
+"pl": [
+"seler",
+"seler naciowy"
+]
+},
+{
+"name": "Clove",
+"used": 137,
+"en": [
+"clove",
+"cloves",
+"ground cloves"
+],
+"pl": [
+"goździk",
+"goździki"
+]
+},
+{
+"name": "Oregano",
+"used": 131,
+"en": [
+"dried oregano",
+"ground oregano",
+"oregano"
+],
+"pl": [
+"oregano"
+]
+},
+{
+"name": "Yeast",
+"used": 127,
+"en": [
+"active dry yeast",
+"dry yeast",
+"instant yeast",
+"yeast"
+],
+"pl": [
+"drożdże"
+]
+},
+{
+"name": "Lime",
+"used": 125,
+"en": [
+"lime",
+"lime juice",
+"limes"
+],
+"pl": [
+"limetka",
+"limonka"
+]
+},
+{
+"name": "Parmesan Cheese",
+"used": 124,
+"en": [
+"parmesan",
+"parmesan cheese",
+"parmigiano reggiano",
+"parmigiano-reggiano"
+],
+"pl": [
+"parmezan",
+"ser parmezan"
+]
+},
+{
+"name": "Mushroom",
+"used": 121,
+"en": [
+"button mushroom",
+"chestnut mushroom",
+"mushroom",
+"mushrooms",
+"portobello"
+],
+"pl": [
+"boczniak",
+"borowik",
+"grzyb",
+"kurki",
+"leśne grzyby",
+"pieczarka",
+"podgrzybek"
+]
+},
+{
+"name": "Rosemary",
+"used": 119,
+"en": [
+"fresh rosemary",
+"rosemary",
+"rosemary powder"
+],
+"pl": [
+"rozmaryn"
+]
+},
+{
+"name": "Basil",
+"used": 118,
+"en": [
+"basil",
+"basil leaves",
+"sweet basil",
+"thai basil"
+],
+"pl": [
+"bazylia"
+]
+},
+{
+"name": "Meat",
+"used": 117,
+"en": [
+"fowl",
+"grilled meat",
+"meat",
+"meat and poultry",
+"meats",
+"poultry"
+],
+"pl": [
+"mięso",
+"mięso mielone",
+"wędlina"
+]
+},
+{
+"name": "Yogurt",
+"used": 114,
+"en": [
+"greek yogurt",
+"yoghurt",
+"yogurt"
+],
+"pl": [
+"jogurt",
+"jogurt grecki",
+"jogurt naturalny"
+]
+},
+{
+"name": "Raisin",
+"used": 109,
+"en": [
+"raisin",
+"raisins",
+"sultana",
+"sultanas"
+],
+"pl": [
+"rodzynek",
+"rodzynki"
+]
+},
+{
+"name": "Garlic Powder",
+"used": 104,
+"en": [
+"garlic powder",
+"granulated garlic"
+],
+"pl": [
+"czosnek granulowany",
+"czosnek w proszku"
+]
+},
+{
+"name": "Apple",
+"used": 102,
+"en": [
+"apple",
+"apples"
+],
+"pl": [
+"jabłko"
+]
+},
+{
+"name": "Bread Crumbs",
+"used": 102,
+"en": [
+"bread crumb",
+"bread crumbs",
+"breadcrumbs"
+],
+"pl": [
+"bułka tarta",
+"panierka"
+]
+},
+{
+"name": "Pasta",
+"used": 101,
+"en": [
+"angel hair pasta",
+"fusilli",
+"how to cook pasta",
+"italian pasta",
+"pasta",
+"pasta of italy",
+"penne",
+"tagliatelle"
+],
+"pl": [
+"kokardki",
+"makaron",
+"penne",
+"tagliatelle",
+"świderki"
+]
+},
+{
+"name": "Cornstarch",
+"used": 98,
+"en": [
+"corn starch",
+"cornstarch"
+],
+"pl": [
+"mąka kukurydziana skrobiowa",
+"skrobia kukurydziana"
+]
+},
+{
+"name": "Spinach",
+"used": 98,
+"en": [
+"spinach"
+],
+"pl": [
+"szpinak"
+]
+},
+{
+"name": "Corn",
+"used": 97,
+"en": [
+"baby corn",
+"corn",
+"maize",
+"sweet corn",
+"sweetcorn",
+"whole kernel corn"
+],
+"pl": [
+"kolba kukurydzy",
+"kukurydza"
+]
+},
+{
+"name": "Fish",
+"used": 95,
+"en": [
+"fish"
+],
+"pl": [
+"filet rybny",
+"filet z ryby",
+"ryba"
+]
+},
+{
+"name": "Almond",
+"used": 91,
+"en": [
+"almond",
+"almonds",
+"slivered almonds"
+],
+"pl": [
+"migdał",
+"płatki migdałowe"
+]
+},
+{
+"name": "Cardamom",
+"used": 90,
+"en": [
+"cardamom",
+"cardamom pods",
+"ground cardamom"
+],
+"pl": [
+"kardamon"
+]
+},
+{
+"name": "Orange",
+"used": 90,
+"en": [
+"clementine",
+"mandarin",
+"orange",
+"oranges",
+"satsuma",
+"tangerine"
+],
+"pl": [
+"mandarynka",
+"pomarańcza"
+]
+},
+{
+"name": "Worcestershire Sauce",
+"used": 90,
+"en": [
+"worcestershire",
+"worcestershire sauce"
+],
+"pl": [
+"sos worcester",
+"sos worcestershire"
+]
+},
+{
+"name": "Sausage",
+"used": 89,
+"en": [
+"italian sausage",
+"sausage",
+"sausages"
+],
+"pl": [
+"kabanos",
+"kiełbasa",
+"kiełbaska",
+"parówka"
+]
+},
+{
+"name": "Cabbage",
+"used": 88,
+"en": [
+"cabbage",
+"napa cabbage",
+"nappa cabbage",
+"red cabbage"
+],
+"pl": [
+"kapusta",
+"kapusta biała",
+"kapusta czerwona",
+"kapusta pekińska",
+"kapusta włoska"
+]
+},
+{
+"name": "Palm Oil",
+"used": 88,
+"en": [
+"palm oil"
+],
+"pl": [
+"olej palmowy"
+]
+},
+{
+"name": "Banana",
+"used": 87,
+"en": [
+"banana",
+"banana leaves",
+"bananas",
+"green bananas"
+],
+"pl": [
+"banan"
+]
+},
+{
+"name": "Mayonnaise",
+"used": 87,
+"en": [
+"mayo",
+"mayonaise",
+"mayonnaise"
+],
+"pl": [
+"majonez"
+]
+},
+{
+"name": "Sour Cream",
+"used": 86,
+"en": [
+"sour cream"
+],
+"pl": [
+"kwaśna śmietana",
+"śmietana"
+]
+},
+{
+"name": "Chili Powder",
+"used": 83,
+"en": [
+"chile powder",
+"chili powder",
+"chilli powder",
+"red chilli powder",
+"red pepper powder"
+],
+"pl": [
+"chili w proszku",
+"mielone chili"
+]
+},
+{
+"name": "Pea",
+"used": 83,
+"en": [
+"frozen pea",
+"green pea",
+"green peas",
+"marrowfat peas",
+"pea",
+"peas"
+],
+"pl": [
+"groch",
+"groszek",
+"zielony groszek"
+]
+},
+{
+"name": "Cheddar Cheese",
+"used": 80,
+"en": [
+"cheddar",
+"cheddar cheese"
+],
+"pl": [
+"cheddar",
+"ser cheddar"
+]
+},
+{
+"name": "Chickpea",
+"used": 80,
+"en": [
+"besan",
+"chana",
+"chana dal",
+"channa",
+"channa dhal",
+"chickpea",
+"chickpea flour",
+"chickpeas",
+"garbanzo",
+"garbanzo beans",
+"gram flour"
+],
+"pl": [
+"ciecierzyca",
+"cieciorka"
+]
+},
+{
+"name": "Chile Flakes",
+"used": 80,
+"en": [
+"chile flakes",
+"chili flakes",
+"chilli flakes",
+"crushed red pepper",
+"crushed red pepper flakes",
+"gochugaru",
+"red chile flakes",
+"red pepper flakes"
+],
+"pl": [
+"płatki chili"
+]
+},
+{
+"name": "Lamb and Mutton",
+"used": 80,
+"en": [
+"lamb",
+"lamb and mutton",
+"mutton",
+"mutton shoulder"
+],
+"pl": [
+"baranina",
+"jagnięcina"
+]
+},
+{
+"name": "Walnut",
+"used": 80,
+"en": [
+"walnut",
+"walnuts"
+],
+"pl": [
+"orzech",
+"orzech włoski"
+]
+},
+{
+"name": "Mint",
+"used": 78,
+"en": [
+"mint",
+"mint leaves",
+"peppermint",
+"spearmint"
+],
+"pl": [
+"mięta"
+]
+},
+{
+"name": "Cornmeal",
+"used": 75,
+"en": [
+"corn meal",
+"cornmeal",
+"maize meal"
+],
+"pl": [
+"kasza kukurydziana",
+"mąka kukurydziana",
+"polenta"
+]
+},
+{
+"name": "Pulses",
+"used": 75,
+"en": [
+"bean",
+"legume",
+"legumes",
+"pulses"
+],
+"pl": [
+"rośliny strączkowe",
+"strączki"
+]
+},
+{
+"name": "Cucumber",
+"used": 74,
+"en": [
+"cucumber",
+"cucumbers"
+],
+"pl": [
+"ogórek"
+]
+},
+{
+"name": "Ham",
+"used": 73,
+"en": [
+"cured ham",
+"ham"
+],
+"pl": [
+"szynka"
+]
+},
+{
+"name": "Shallot",
+"used": 71,
+"en": [
+"shallot",
+"shallots"
+],
+"pl": [
+"szalotka"
+]
+},
+{
+"name": "Shrimp",
+"used": 71,
+"en": [
+"king prawn",
+"prawn",
+"prawns",
+"shrimp"
+],
+"pl": [
+"krewetka"
+]
+},
+{
+"name": "Clarified Butter",
+"used": 70,
+"en": [
+"clarified butter",
+"ghee"
+],
+"pl": [
+"ghee",
+"masło klarowane"
+]
+},
+{
+"name": "Ketchup",
+"used": 69,
+"en": [
+"catsup",
+"ketchup",
+"tomato ketchup"
+],
+"pl": [
+"keczup",
+"ketchup"
+]
+},
+{
+"name": "Shortening",
+"used": 66,
+"en": [
+"shortening",
+"soft shortening",
+"vegetable shortening"
+],
+"pl": []
+},
+{
+"name": "Zest",
+"used": 66,
+"en": [
+"zest",
+"zested"
+],
+"pl": [
+"skórka cytrynowa",
+"skórka pomarańczowa",
+"skórka z cytryny"
+]
+},
+{
+"name": "Cream Cheese",
+"used": 65,
+"en": [
+"cream cheese"
+],
+"pl": [
+"philadelphia",
+"serek kanapkowy",
+"serek kremowy",
+"serek śmietankowy"
+]
+},
+{
+"name": "Mozzarella Cheese",
+"used": 65,
+"en": [
+"mozzarella",
+"mozzarella cheese"
+],
+"pl": [
+"mozzarella"
+]
+},
+{
+"name": "Olive",
+"used": 64,
+"en": [
+"black olive",
+"black olives",
+"green olive",
+"green olives",
+"olive",
+"olives"
+],
+"pl": [
+"oliwka"
+]
+},
+{
+"name": "Fruit Preserves",
+"used": 61,
+"en": [
+"fruit preserves",
+"jam",
+"jelly",
+"marmalade"
+],
+"pl": [
+"dżem",
+"konfitura",
+"powidła"
+]
+},
+{
+"name": "Lettuce",
+"used": 59,
+"en": [
+"iceberg",
+"lettuce",
+"romaine",
+"romaine lettuce"
+],
+"pl": [
+"rzymska sałata",
+"sałata",
+"sałata lodowa"
+]
+},
+{
+"name": "Common Bean",
+"used": 58,
+"en": [
+"baked beans",
+"beans",
+"black bean",
+"black beans",
+"black turtle bean",
+"borlotti bean",
+"butter bean",
+"cannellini bean",
+"cargamanto",
+"common bean",
+"kidney bean",
+"kidney beans",
+"pinto bean",
+"pinto beans",
+"red kidney beans",
+"white bean"
+],
+"pl": [
+"biała fasola",
+"czarna fasola",
+"czerwona fasola",
+"fasola"
+]
+},
+{
+"name": "Herbs and Spices",
+"used": 57,
+"en": [
+"herb",
+"herbs",
+"herbs and spices",
+"spice",
+"spices",
+"spices and herbs"
+],
+"pl": [
+"przyprawa"
+]
+},
+{
+"name": "Curry Powder",
+"used": 56,
+"en": [
+"curry powder"
+],
+"pl": [
+"curry",
+"przyprawa curry"
+]
+},
+{
+"name": "Hot Sauce",
+"used": 55,
+"en": [
+"hot pepper sauce",
+"hot sauce",
+"tabasco",
+"tabasco sauce"
+],
+"pl": [
+"ostry sos",
+"tabasco"
+]
+},
+{
+"name": "Eggplant",
+"used": 53,
+"en": [
+"aubergine",
+"aubergines",
+"eggplant",
+"eggplants"
+],
+"pl": [
+"bakłażan",
+"oberżyna"
+]
+},
+{
+"name": "Tofu",
+"used": 53,
+"en": [
+"firm tofu",
+"tofu"
+],
+"pl": [
+"tofu"
+]
+},
+{
+"name": "Vegetable",
+"used": 53,
+"en": [
+"vegetable",
+"vegetables"
+],
+"pl": [
+"potrawa z warzyw"
+]
+},
+{
+"name": "Whipped Cream",
+"used": 53,
+"en": [
+"whipped cream"
+],
+"pl": [
+"bita śmietana"
+]
+},
+{
+"name": "Allspice",
+"used": 52,
+"en": [
+"allspice",
+"ground allspice"
+],
+"pl": [
+"ziele angielskie"
+]
+},
+{
+"name": "Peanut Butter",
+"used": 51,
+"en": [
+"peanut butter"
+],
+"pl": [
+"masło orzechowe"
+]
+},
+{
+"name": "Buttermilk",
+"used": 50,
+"en": [
+"buttermilk"
+],
+"pl": [
+"maślanka"
+]
+},
+{
+"name": "Condensed Milk",
+"used": 50,
+"en": [
+"condensed milk",
+"evaporated milk",
+"sweetened condensed milk"
+],
+"pl": [
+"mleko skondensowane",
+"mleko zagęszczone"
+]
+},
+{
+"name": "Ice Cream",
+"used": 50,
+"en": [
+"ice cream"
+],
+"pl": [
+"lody"
+]
+},
+{
+"name": "Jalapeño",
+"used": 49,
+"en": [
+"jalapeno",
+"jalapenos",
+"jalapeño",
+"jalapeño peppers",
+"jalapeños"
+],
+"pl": [
+"jalapeno"
+]
+},
+{
+"name": "Dill",
+"used": 46,
+"en": [
+"dill",
+"dill weed"
+],
+"pl": [
+"koper",
+"koperek"
+]
+},
+{
+"name": "Green Bean",
+"used": 46,
+"en": [
+"french bean",
+"green bean",
+"green beans",
+"snap bean",
+"snap beans",
+"string bean",
+"string beans"
+],
+"pl": [
+"fasolka",
+"fasolka szparagowa",
+"zielona fasolka"
+]
+},
+{
+"name": "Cooking Spray",
+"used": 45,
+"en": [
+"baking spray",
+"cooking spray"
+],
+"pl": []
+},
+{
+"name": "Molasses",
+"used": 45,
+"en": [
+"blackstrap",
+"molasses"
+],
+"pl": [
+"melasa"
+]
+},
+{
+"name": "Sesame Oil",
+"used": 45,
+"en": [
+"sesame oil"
+],
+"pl": [
+"olej sezamowy"
+]
+},
+{
+"name": "Coffee",
+"used": 44,
+"en": [
+"coffee",
+"espresso powder",
+"instant coffee",
+"instant coffee powder",
+"instant espresso powder"
+],
+"pl": [
+"kawa"
+]
+},
+{
+"name": "Nuts and Seeds",
+"used": 44,
+"en": [
+"chopped nuts",
+"nut",
+"nuts",
+"nuts and seeds"
+],
+"pl": [
+"orzechy"
+]
+},
+{
+"name": "Peanut",
+"used": 44,
+"en": [
+"peanut",
+"peanuts"
+],
+"pl": [
+"fistaszki",
+"orzech ziemny",
+"orzeszki ziemne"
+]
+},
+{
+"name": "Peanut Oil",
+"used": 43,
+"en": [
+"groundnut oil",
+"peanut oil"
+],
+"pl": [
+"olej arachidowy"
+]
+},
+{
+"name": "Pineapple",
+"used": 43,
+"en": [
+"pineapple"
+],
+"pl": [
+"ananas"
+]
+},
+{
+"name": "Sesame Seed",
+"used": 43,
+"en": [
+"sesame",
+"sesame seed",
+"sesame seeds"
+],
+"pl": [
+"sezam"
+]
+},
+{
+"name": "Ground Crayfish",
+"used": 42,
+"en": [
+"ground crayfish"
+],
+"pl": []
+},
+{
+"name": "Zucchini",
+"used": 42,
+"en": [
+"courgette",
+"courgettes",
+"zucchini",
+"zucchinis"
+],
+"pl": [
+"cukinia",
+"kabaczek"
+]
+},
+{
+"name": "Rice Flour",
+"used": 41,
+"en": [
+"glutinous rice flour",
+"rice flour",
+"sweet rice flour"
+],
+"pl": [
+"mąka ryżowa"
+]
+},
+{
+"name": "Turkey",
+"used": 41,
+"en": [
+"turkey"
+],
+"pl": [
+"indyk",
+"pierś z indyka"
+]
+},
+{
+"name": "Syrup",
+"used": 40,
+"en": [
+"syrup"
+],
+"pl": []
+},
+{
+"name": "Lard",
+"used": 39,
+"en": [
+"lard",
+"lardon",
+"pork fat"
+],
+"pl": [
+"smalec"
+]
+},
+{
+"name": "Oats",
+"used": 39,
+"en": [
+"oat",
+"oatmeal",
+"oats",
+"porridge oats"
+],
+"pl": [
+"owies",
+"owsianka",
+"płatki owsiane"
+]
+},
+{
+"name": "Okra",
+"used": 39,
+"en": [
+"lady's finger",
+"okra",
+"okro"
+],
+"pl": []
+},
+{
+"name": "Rum",
+"used": 39,
+"en": [
+"rum"
+],
+"pl": [
+"rum"
+]
+},
+{
+"name": "Seafood",
+"used": 39,
+"en": [
+"seafood",
+"seafood recipes"
+],
+"pl": [
+"owoce morza"
+]
+},
+{
+"name": "Strawberry",
+"used": 39,
+"en": [
+"strawberries",
+"strawberry"
+],
+"pl": [
+"truskawka"
+]
+},
+{
+"name": "Sweet Potato",
+"used": 39,
+"en": [
+"kumara",
+"sweet potato",
+"sweet potatoes"
+],
+"pl": [
+"batat",
+"słodki ziemniak"
+]
+},
+{
+"name": "Leek",
+"used": 38,
+"en": [
+"leek",
+"leeks"
+],
+"pl": [
+"por"
+]
+},
+{
+"name": "Maple Syrup and Sugar",
+"used": 38,
+"en": [
+"maple sugar",
+"maple syrup",
+"maple syrup and sugar"
+],
+"pl": [
+"syrop klonowy"
+]
+},
+{
+"name": "Plantain",
+"used": 38,
+"en": [
+"plantain",
+"plantains",
+"ripe plantains"
+],
+"pl": []
+},
+{
+"name": "Salmon",
+"used": 38,
+"en": [
+"salmon"
+],
+"pl": [
+"łosoś"
+]
+},
+{
+"name": "Chive",
+"used": 37,
+"en": [
+"chive",
+"chives"
+],
+"pl": [
+"szczypiorek"
+]
+},
+{
+"name": "Pecan",
+"used": 37,
+"en": [
+"pecan",
+"pecans"
+],
+"pl": [
+"orzech pekan",
+"pekany"
+]
+},
+{
+"name": "Saffron",
+"used": 36,
+"en": [
+"saffron"
+],
+"pl": [
+"szafran"
+]
+},
+{
+"name": "Curry Leaf",
+"used": 35,
+"en": [
+"curry leaf",
+"curry leaves"
+],
+"pl": [
+"bergera koenigii"
+]
+},
+{
+"name": "Tortilla",
+"used": 35,
+"en": [
+"corn tortillas",
+"tortilla",
+"tortillas"
+],
+"pl": [
+"placek tortilla",
+"tortilla"
+]
+},
+{
+"name": "Brandy",
+"used": 34,
+"en": [
+"brandy"
+],
+"pl": [
+"brandy"
+]
+},
+{
+"name": "Dal",
+"used": 34,
+"en": [
+"dal",
+"dhal"
+],
+"pl": [
+"dal"
+]
+},
+{
+"name": "Monterey Jack Cheese",
+"used": 34,
+"en": [
+"monterey jack",
+"monterey jack cheese",
+"monterrey jack cheese",
+"pepper jack",
+"pepper jack cheese"
+],
+"pl": []
+},
+{
+"name": "Pumpkin",
+"used": 34,
+"en": [
+"pumpkin"
+],
+"pl": [
+"dynia",
+"puree z dyni"
+]
+},
+{
+"name": "Fish Sauce",
+"used": 33,
+"en": [
+"fish sauce"
+],
+"pl": [
+"sos rybny"
+]
+},
+{
+"name": "Garam Masala",
+"used": 33,
+"en": [
+"garam masala"
+],
+"pl": [
+"garam masala"
+]
+},
+{
+"name": "Carbonated Water",
+"used": 32,
+"en": [
+"carbonated water",
+"soda water"
+],
+"pl": [
+"woda gazowana"
+]
+},
+{
+"name": "Chipotle Pepper",
+"used": 32,
+"en": [
+"chipotle",
+"chipotle chiles",
+"chipotle chiles in adobo",
+"chipotle pepper",
+"chipotle powder",
+"chipotles"
+],
+"pl": []
+},
+{
+"name": "Ricotta",
+"used": 32,
+"en": [
+"ricotta",
+"ricotta cheese"
+],
+"pl": [
+"ricotta"
+]
+},
+{
+"name": "Tamarind",
+"used": 32,
+"en": [
+"tamarind",
+"tamarind juice",
+"tamarind paste"
+],
+"pl": []
+},
+{
+"name": "Broccoli",
+"used": 31,
+"en": [
+"broccoli",
+"broccoli florets",
+"calabrese"
+],
+"pl": [
+"brokuł"
+]
+},
+{
+"name": "Cookie",
+"used": 31,
+"en": [
+"cookie",
+"cookies",
+"sandwich cookie",
+"sandwich cookies"
+],
+"pl": [
+"ciastko"
+]
+},
+{
+"name": "Feta Cheese",
+"used": 31,
+"en": [
+"feta",
+"feta cheese"
+],
+"pl": [
+"feta",
+"ser feta",
+"ser sałatkowy"
+]
+},
+{
+"name": "Lentil",
+"used": 31,
+"en": [
+"brown lentils",
+"green lentil",
+"lentil",
+"lentils",
+"red lentil",
+"red lentils"
+],
+"pl": [
+"czerwona soczewica",
+"soczewica",
+"zielona soczewica"
+]
+},
+{
+"name": "Semolina",
+"used": 31,
+"en": [
+"semolina"
+],
+"pl": [
+"kasza manna",
+"manna",
+"semolina"
+]
+},
+{
+"name": "Asafoetida",
+"used": 30,
+"en": [
+"asafoetida",
+"hing"
+],
+"pl": []
+},
+{
+"name": "Cassava",
+"used": 30,
+"en": [
+"cassava",
+"manioc",
+"yuca root"
+],
+"pl": [
+"maniok jadalny"
+]
+},
+{
+"name": "Marjoram",
+"used": 30,
+"en": [
+"marjoram",
+"sweet marjoram"
+],
+"pl": [
+"majeranek"
+]
+},
+{
+"name": "Bean Sprout",
+"used": 29,
+"en": [
+"bean sprout",
+"bean sprouts"
+],
+"pl": [
+"kiełki",
+"kiełki fasoli"
+]
+},
+{
+"name": "Cashew",
+"used": 29,
+"en": [
+"cashew",
+"cashew nuts",
+"cashews"
+],
+"pl": [
+"nerkowiec",
+"orzech nerkowca"
+]
+},
+{
+"name": "Noodle",
+"used": 29,
+"en": [
+"noodle",
+"noodles",
+"pasta of asia",
+"rice noodles"
+],
+"pl": [
+"makaron chiński",
+"makaron ramen",
+"makaron ryżowy",
+"makaron udon",
+"noodle"
+]
+},
+{
+"name": "Cream of Tartar",
+"used": 28,
+"en": [
+"cream of tartar"
+],
+"pl": []
+},
+{
+"name": "Dryfish",
+"used": 27,
+"en": [
+"dried",
+"dried fish",
+"dryfish",
+"smoke-dried catfish",
+"smoked",
+"smoked fish"
+],
+"pl": []
+},
+{
+"name": "Peach",
+"used": 27,
+"en": [
+"peach",
+"peaches"
+],
+"pl": [
+"brzoskwinia",
+"nektarynka"
+]
+},
+{
+"name": "Veal",
+"used": 27,
+"en": [
+"veal"
+],
+"pl": [
+"cielęcina"
+]
+},
+{
+"name": "Whole Wheat Flour",
+"used": 27,
+"en": [
+"whole wheat",
+"whole wheat flour",
+"whole-wheat",
+"whole-wheat flour",
+"wholemeal"
+],
+"pl": [
+"mąka pełnoziarnista",
+"mąka razowa"
+]
+},
+{
+"name": "Yam",
+"used": 27,
+"en": [
+"yam",
+"yams"
+],
+"pl": [
+"pochrzyn"
+]
+},
+{
+"name": "Avocado",
+"used": 26,
+"en": [
+"avocado",
+"avocados"
+],
+"pl": [
+"awokado"
+]
+},
+{
+"name": "Corn Syrup",
+"used": 26,
+"en": [
+"corn syrup",
+"light corn syrup"
+],
+"pl": [
+"syrop kukurydziany"
+]
+},
+{
+"name": "Crawfish",
+"used": 26,
+"en": [
+"crawdad",
+"crawfish",
+"crayfish"
+],
+"pl": []
+},
+{
+"name": "Date",
+"used": 26,
+"en": [
+"date",
+"dates"
+],
+"pl": [
+"daktyl",
+"daktyle"
+]
+},
+{
+"name": "Hazelnut",
+"used": 26,
+"en": [
+"hazelnut",
+"hazelnuts"
+],
+"pl": [
+"orzech laskowy"
+]
+},
+{
+"name": "Mango",
+"used": 26,
+"en": [
+"mango",
+"mangoes"
+],
+"pl": [
+"mango"
+]
+},
+{
+"name": "Onion Powder",
+"used": 26,
+"en": [
+"onion powder"
+],
+"pl": []
+},
+{
+"name": "Raspberry",
+"used": 26,
+"en": [
+"raspberries",
+"raspberry"
+],
+"pl": [
+"malina"
+]
+},
+{
+"name": "Salsa",
+"used": 26,
+"en": [
+"salsa",
+"tomato salsa"
+],
+"pl": []
+},
+{
+"name": "Tuna",
+"used": 26,
+"en": [
+"tuna"
+],
+"pl": [
+"tuńczyk"
+]
+},
+{
+"name": "Caper",
+"used": 25,
+"en": [
+"caper",
+"capers"
+],
+"pl": [
+"kapary"
+]
+},
+{
+"name": "Cauliflower",
+"used": 25,
+"en": [
+"cauliflower"
+],
+"pl": [
+"kalafior"
+]
+},
+{
+"name": "Cherry",
+"used": 25,
+"en": [
+"cherries",
+"cherry"
+],
+"pl": [
+"czereśnia",
+"wiśnia"
+]
+},
+{
+"name": "Food Coloring",
+"used": 25,
+"en": [
+"food coloring",
+"food colouring"
+],
+"pl": []
+},
+{
+"name": "Habanero",
+"used": 25,
+"en": [
+"habanero",
+"habaneros",
+"habañero"
+],
+"pl": []
+},
+{
+"name": "Pickle",
+"used": 25,
+"en": [
+"gherkin",
+"pickle",
+"pickled cucumber",
+"pickles"
+],
+"pl": [
+"kiszony ogórek",
+"korniszon",
+"ogórek kiszony",
+"ogórek konserwowy",
+"ogórek małosolny"
+]
+},
+{
+"name": "Anchovy",
+"used": 24,
+"en": [
+"anchovies",
+"anchovy"
+],
+"pl": [
+"anchois",
+"sardela"
+]
+},
+{
+"name": "Beer",
+"used": 24,
+"en": [
+"beer"
+],
+"pl": [
+"piwo"
+]
+},
+{
+"name": "Berbere",
+"used": 24,
+"en": [
+"berbere",
+"berbere spice",
+"berbere spice blend"
+],
+"pl": []
+},
+{
+"name": "Cottage Cheese",
+"used": 24,
+"en": [
+"cottage",
+"cottage cheese",
+"farmer cheese",
+"quark"
+],
+"pl": [
+"biały ser",
+"serek wiejski",
+"twarożek",
+"twaróg"
+]
+},
+{
+"name": "Fennel",
+"used": 24,
+"en": [
+"fennel",
+"fennel seed",
+"fennel seeds"
+],
+"pl": [
+"fenkuł",
+"koper włoski"
+]
+},
+{
+"name": "Goat",
+"used": 24,
+"en": [
+"goat"
+],
+"pl": []
+},
+{
+"name": "Spaghetti",
+"used": 24,
+"en": [
+"spaghetti"
+],
+"pl": [
+"spaghetti"
+]
+},
+{
+"name": "Collard Greens",
+"used": 22,
+"en": [
+"collard",
+"collard green",
+"collard greens"
+],
+"pl": []
+},
+{
+"name": "Fenugreek",
+"used": 22,
+"en": [
+"fenugreek",
+"fenugreek seeds"
+],
+"pl": []
+},
+{
+"name": "Kale",
+"used": 22,
+"en": [
+"kale"
+],
+"pl": [
+"jarmuż"
+]
+},
+{
+"name": "Mustard Seed",
+"used": 22,
+"en": [
+"mustard seed",
+"mustard seeds"
+],
+"pl": []
+},
+{
+"name": "Pine Nut",
+"used": 22,
+"en": [
+"pignoli",
+"pine nut",
+"pine nuts",
+"pinoli",
+"piñone"
+],
+"pl": [
+"orzeszki piniowe",
+"pinia"
+]
+},
+{
+"name": "Sage",
+"used": 22,
+"en": [
+"sage"
+],
+"pl": [
+"szałwia"
+]
+},
+{
+"name": "Tilapia",
+"used": 22,
+"en": [
+"tilapia"
+],
+"pl": []
+},
+{
+"name": "Chile Paste and Sauce",
+"used": 21,
+"en": [
+"chile paste",
+"chile paste and sauce",
+"chili paste",
+"chili sauce",
+"chilli sauce"
+],
+"pl": []
+},
+{
+"name": "Pistachio",
+"used": 21,
+"en": [
+"crushed pistachios",
+"pistachio",
+"pistachios"
+],
+"pl": [
+"pistacja"
+]
+},
+{
+"name": "Sherry",
+"used": 21,
+"en": [
+"sherry"
+],
+"pl": [
+"sherry"
+]
+},
+{
+"name": "Tarragon",
+"used": 21,
+"en": [
+"tarragon"
+],
+"pl": [
+"estragon"
+]
+},
+{
+"name": "Turnip",
+"used": 21,
+"en": [
+"turnip",
+"turnips"
+],
+"pl": [
+"rzepa"
+]
+},
+{
+"name": "Rosewater",
+"used": 20,
+"en": [
+"rose water",
+"rosewater"
+],
+"pl": []
+},
+{
+"name": "Taro Root",
+"used": 20,
+"en": [
+"cocoyam",
+"taro",
+"taro root"
+],
+"pl": []
+},
+{
+"name": "Tea",
+"used": 20,
+"en": [
+"black tea",
+"tea"
+],
+"pl": [
+"herbata"
+]
+},
+{
+"name": "Crab",
+"used": 19,
+"en": [
+"crab",
+"crab meat",
+"crabs"
+],
+"pl": [
+"krab",
+"paluszki krabowe"
+]
+},
+{
+"name": "Lemon Pepper",
+"used": 19,
+"en": [
+"lemon pepper"
+],
+"pl": []
+},
+{
+"name": "Lemongrass",
+"used": 19,
+"en": [
+"lemongrass"
+],
+"pl": [
+"trawa cytrynowa"
+]
+},
+{
+"name": "Marshmallow",
+"used": 19,
+"en": [
+"marshmallow",
+"marshmallow creme",
+"marshmallows"
+],
+"pl": []
+},
+{
+"name": "Puff Pastry",
+"used": 19,
+"en": [
+"puff pastry"
+],
+"pl": [
+"ciasto francuskie"
+]
+},
+{
+"name": "Sweeteners",
+"used": 19,
+"en": [
+"sugar substitute",
+"sweetener",
+"sweeteners"
+],
+"pl": [
+"słodzik"
+]
+},
+{
+"name": "Catfish",
+"used": 18,
+"en": [
+"catfish"
+],
+"pl": [
+"sumokształtne"
+]
+},
+{
+"name": "Duck",
+"used": 18,
+"en": [
+"duck",
+"pekin duckling"
+],
+"pl": [
+"kaczka"
+]
+},
+{
+"name": "Wheat",
+"used": 18,
+"en": [
+"kamut",
+"wheat"
+],
+"pl": [
+"pszenica"
+]
+},
+{
+"name": "Blueberry",
+"used": 17,
+"en": [
+"blueberries",
+"blueberry"
+],
+"pl": [
+"borówka",
+"jagoda"
+]
+},
+{
+"name": "Caraway",
+"used": 17,
+"en": [
+"caraway",
+"caraway seed",
+"caraway seeds"
+],
+"pl": [
+"kminek"
+]
+},
+{
+"name": "Crème Fraiche",
+"used": 17,
+"en": [
+"creme fraiche",
+"crème fraiche",
+"crème fraîche"
+],
+"pl": [
+"crème fraîche"
+]
+},
+{
+"name": "Emmental Cheese",
+"used": 17,
+"en": [
+"emmental",
+"emmental cheese",
+"swiss",
+"swiss cheese"
+],
+"pl": [
+"ementaler",
+"emmentaler"
+]
+},
+{
+"name": "Pandan",
+"used": 17,
+"en": [
+"pandan",
+"screwpine"
+],
+"pl": []
+},
+{
+"name": "Apricot",
+"used": 16,
+"en": [
+"apricot",
+"apricots"
+],
+"pl": [
+"morela"
+]
+},
+{
+"name": "Asparagus",
+"used": 16,
+"en": [
+"asparagus"
+],
+"pl": [
+"szparag"
+]
+},
+{
+"name": "Beet",
+"used": 16,
+"en": [
+"beet",
+"beet root",
+"beetroot",
+"beets"
+],
+"pl": [
+"buraczki",
+"burak",
+"burak ćwikłowy"
+]
+},
+{
+"name": "Fruit",
+"used": 16,
+"en": [
+"fruit"
+],
+"pl": [
+"owoc"
+]
+},
+{
+"name": "Mascarpone Cheese",
+"used": 16,
+"en": [
+"mascarpone",
+"mascarpone cheese"
+],
+"pl": [
+"mascarpone"
+]
+},
+{
+"name": "Mung Bean",
+"used": 16,
+"en": [
+"moong",
+"moong dhal",
+"mung bean",
+"mung beans"
+],
+"pl": []
+},
+{
+"name": "Potash",
+"used": 16,
+"en": [
+"potash"
+],
+"pl": []
+},
+{
+"name": "Squash",
+"used": 16,
+"en": [
+"marrow",
+"squash"
+],
+"pl": [
+"dynia piżmowa",
+"patison"
+]
+},
+{
+"name": "Suet",
+"used": 16,
+"en": [
+"suet"
+],
+"pl": []
+},
+{
+"name": "Cowpea",
+"used": 15,
+"en": [
+"black-eyed bean",
+"black-eyed pea",
+"black-eyed peas",
+"cowpea",
+"honey bean",
+"honey beans"
+],
+"pl": [
+"wspięga wężowata"
+]
+},
+{
+"name": "Gluten",
+"used": 15,
+"en": [
+"gluten",
+"gluten flour"
+],
+"pl": [
+"gluten"
+]
+},
+{
+"name": "Graham Cracker",
+"used": 15,
+"en": [
+"graham cracker",
+"graham crackers"
+],
+"pl": []
+},
+{
+"name": "Hoisin Sauce",
+"used": 15,
+"en": [
+"hoisin sauce"
+],
+"pl": []
+},
+{
+"name": "Jaggery",
+"used": 15,
+"en": [
+"jaggery"
+],
+"pl": []
+},
+{
+"name": "Oyster",
+"used": 15,
+"en": [
+"oyster",
+"oysters"
+],
+"pl": [
+"ostryga"
+]
+},
+{
+"name": "Plum",
+"used": 15,
+"en": [
+"plum",
+"plums"
+],
+"pl": [
+"śliwka"
+]
+},
+{
+"name": "Rolled Oats",
+"used": 15,
+"en": [
+"rolled oats"
+],
+"pl": [
+"górskie płatki owsiane"
+]
+},
+{
+"name": "Star Anise",
+"used": 15,
+"en": [
+"star anise"
+],
+"pl": [
+"badian właściwy"
+]
+},
+{
+"name": "Stockfish",
+"used": 15,
+"en": [
+"stockfish"
+],
+"pl": []
+},
+{
+"name": "Anise",
+"used": 14,
+"en": [
+"anise",
+"anise seed",
+"anise seeds",
+"aniseed"
+],
+"pl": [
+"biedrzeniec anyż"
+]
+},
+{
+"name": "Applesauce",
+"used": 14,
+"en": [
+"apple sauce",
+"applesauce"
+],
+"pl": [
+"mus jabłkowy"
+]
+},
+{
+"name": "Cranberry",
+"used": 14,
+"en": [
+"cranberries",
+"cranberry"
+],
+"pl": [
+"żurawina"
+]
+},
+{
+"name": "Ginger Garlic Paste",
+"used": 14,
+"en": [
+"ginger garlic paste",
+"ginger-garlic paste"
+],
+"pl": []
+},
+{
+"name": "Horseradish",
+"used": 14,
+"en": [
+"horseradish"
+],
+"pl": [
+"chrzan"
+]
+},
+{
+"name": "Iru",
+"used": 14,
+"en": [
+"dawadawa",
+"fermented locust beans",
+"iru"
+],
+"pl": []
+},
+{
+"name": "Liver",
+"used": 14,
+"en": [
+"chicken livers",
+"liver"
+],
+"pl": [
+"wątroba",
+"wątróbka"
+]
+},
+{
+"name": "Macaroni",
+"used": 14,
+"en": [
+"elbow macaroni",
+"macaroni"
+],
+"pl": [
+"kolanka",
+"makaron kolanka"
+]
+},
+{
+"name": "Mackerel",
+"used": 14,
+"en": [
+"mackerel",
+"titus fish"
+],
+"pl": [
+"makrela"
+]
+},
+{
+"name": "Parsnip",
+"used": 14,
+"en": [
+"parsnip",
+"parsnips"
+],
+"pl": [
+"pasternak"
+]
+},
+{
+"name": "Pigeon Pea",
+"used": 14,
+"en": [
+"pigeon pea",
+"pigeon peas",
+"toor",
+"toor dal",
+"toovar",
+"toovar dhal"
+],
+"pl": []
+},
+{
+"name": "Urad Bean",
+"used": 14,
+"en": [
+"black gram",
+"urad",
+"urad bean",
+"urad dal"
+],
+"pl": [
+"fasola mungo"
+]
+},
+{
+"name": "Barley",
+"used": 13,
+"en": [
+"barley"
+],
+"pl": [
+"jęczmień",
+"kasza jęczmienna",
+"kasza pęczak",
+"pęczak"
+]
+},
+{
+"name": "Cognac",
+"used": 13,
+"en": [
+"cognac"
+],
+"pl": [
+"koniak"
+]
+},
+{
+"name": "Crouton",
+"used": 13,
+"en": [
+"crouton",
+"croutons",
+"croûton",
+"croûtons"
+],
+"pl": [
+"kruton"
+]
+},
+{
+"name": "Golden Syrup",
+"used": 13,
+"en": [
+"golden syrup"
+],
+"pl": [
+"golden syrop"
+]
+},
+{
+"name": "Gruyère Cheese",
+"used": 13,
+"en": [
+"gruyere",
+"gruyère",
+"gruyère cheese"
+],
+"pl": [
+"gruyère"
+]
+},
+{
+"name": "Pear",
+"used": 13,
+"en": [
+"pear",
+"pears"
+],
+"pl": [
+"gruszka"
+]
+},
+{
+"name": "Pecorino Romano Cheese",
+"used": 13,
+"en": [
+"pecorino",
+"pecorino romano",
+"pecorino romano cheese",
+"romano cheese"
+],
+"pl": []
+},
+{
+"name": "Pepperoni",
+"used": 13,
+"en": [
+"pepperoni"
+],
+"pl": []
+},
+{
+"name": "Savory",
+"used": 13,
+"en": [
+"savory"
+],
+"pl": []
+},
+{
+"name": "Tahini",
+"used": 13,
+"en": [
+"tahini"
+],
+"pl": [
+"pasta sezamowa",
+"tahini"
+]
+},
+{
+"name": "Almond Extract",
+"used": 12,
+"en": [
+"almond essence",
+"almond extract"
+],
+"pl": []
+},
+{
+"name": "Citric Acid",
+"used": 12,
+"en": [
+"citric acid"
+],
+"pl": []
+},
+{
+"name": "Clam",
+"used": 12,
+"en": [
+"clam",
+"clams"
+],
+"pl": []
+},
+{
+"name": "Coconut Oil",
+"used": 12,
+"en": [
+"coconut oil"
+],
+"pl": [
+"olej kokosowy"
+]
+},
+{
+"name": "Gelatin",
+"used": 12,
+"en": [
+"gelatin",
+"gelatine"
+],
+"pl": [
+"żelatyna"
+]
+},
+{
+"name": "Hot Dog",
+"used": 12,
+"en": [
+"hot dog",
+"hot dogs"
+],
+"pl": [
+"hot dog",
+"parówka"
+]
+},
+{
+"name": "Imitation Whipped Cream",
+"used": 12,
+"en": [
+"cool whip",
+"imitation whipped cream",
+"imitation whipped topping",
+"whipped topping"
+],
+"pl": []
+},
+{
+"name": "Manioc Flour",
+"used": 12,
+"en": [
+"cassava flour",
+"manioc flour"
+],
+"pl": []
+},
+{
+"name": "Orange Flower Water",
+"used": 12,
+"en": [
+"orange blossom water",
+"orange flower water"
+],
+"pl": [
+"woda z kwiatów pomarańczy"
+]
+},
+{
+"name": "Oyster sauce",
+"used": 12,
+"en": [
+"oyster sauce"
+],
+"pl": [
+"sos ostrygowy"
+]
+},
+{
+"name": "Rhubarb",
+"used": 12,
+"en": [
+"rhubarb"
+],
+"pl": [
+"rabarbar"
+]
+},
+{
+"name": "Rice Vinegar",
+"used": 12,
+"en": [
+"rice vinegar"
+],
+"pl": [
+"ocet ryżowy"
+]
+},
+{
+"name": "Soy Bean",
+"used": 12,
+"en": [
+"soy",
+"soy bean",
+"soy beans",
+"soybean",
+"soybeans"
+],
+"pl": [
+"soja"
+]
+},
+{
+"name": "Tripe",
+"used": 12,
+"en": [
+"shaki",
+"tripe"
+],
+"pl": [
+"flaki"
+]
+},
+{
+"name": "Vodka",
+"used": 12,
+"en": [
+"vodka"
+],
+"pl": [
+"wódka"
+]
+},
+{
+"name": "Almond Flour",
+"used": 11,
+"en": [
+"almond flour",
+"almond meal"
+],
+"pl": [
+"mąka migdałowa"
+]
+},
+{
+"name": "Bulgur",
+"used": 11,
+"en": [
+"bulghur",
+"bulgur",
+"bulgur wheat"
+],
+"pl": [
+"bulgur",
+"kasza bulgur"
+]
+},
+{
+"name": "Cod",
+"used": 11,
+"en": [
+"cod"
+],
+"pl": [
+"dorsz"
+]
+},
+{
+"name": "Common Mushroom",
+"used": 11,
+"en": [
+"button mushrooms",
+"common mushroom",
+"cremini mushroom",
+"portobello mushroom",
+"portobello mushrooms",
+"white mushrooms"
+],
+"pl": [
+"pieczarka dwuzarodnikowa"
+]
+},
+{
+"name": "Corn Flour",
+"used": 11,
+"en": [
+"corn flour",
+"corn masa",
+"masa",
+"masa harina"
+],
+"pl": [
+"mąka z kukurydzy"
+]
+},
+{
+"name": "Couscous",
+"used": 11,
+"en": [
+"couscous"
+],
+"pl": [
+"kasza kuskus",
+"kuskus"
+]
+},
+{
+"name": "Juice",
+"used": 11,
+"en": [
+"juice",
+"juiced"
+],
+"pl": []
+},
+{
+"name": "Kefir",
+"used": 11,
+"en": [
+"kefir",
+"kefir grains"
+],
+"pl": [
+"kefir"
+]
+},
+{
+"name": "Pancetta",
+"used": 11,
+"en": [
+"pancetta"
+],
+"pl": [
+"pancetta"
+]
+},
+{
+"name": "Potato Starch",
+"used": 11,
+"en": [
+"potato starch"
+],
+"pl": [
+"mąka ziemniaczana",
+"skrobia ziemniaczana"
+]
+},
+{
+"name": "Shrimp Paste",
+"used": 11,
+"en": [
+"shrimp paste",
+"terasi",
+"trassi"
+],
+"pl": [
+"pasta krewetkowa"
+]
+},
+{
+"name": "Tea Leaves",
+"used": 11,
+"en": [
+"tea leaves"
+],
+"pl": []
+},
+{
+"name": "Venison",
+"used": 11,
+"en": [
+"venison"
+],
+"pl": [
+"mięso z jeleniowatych"
+]
+},
+{
+"name": "Apple Cider",
+"used": 10,
+"en": [
+"apple cider"
+],
+"pl": []
+},
+{
+"name": "Artichoke",
+"used": 10,
+"en": [
+"artichoke",
+"artichoke hearts"
+],
+"pl": [
+"karczoch"
+]
+},
+{
+"name": "Blackberry",
+"used": 10,
+"en": [
+"blackberries",
+"blackberry"
+],
+"pl": [
+"jeżyna"
+]
+},
+{
+"name": "Cake Mix",
+"used": 10,
+"en": [
+"brownie mix",
+"cake mix"
+],
+"pl": []
+},
+{
+"name": "Cracker",
+"used": 10,
+"en": [
+"cracker",
+"crackers"
+],
+"pl": [
+"krakers"
+]
+},
+{
+"name": "Lima Bean",
+"used": 10,
+"en": [
+"butter beans",
+"lima bean",
+"lima beans"
+],
+"pl": []
+},
+{
+"name": "Maraschino Cherry",
+"used": 10,
+"en": [
+"maraschino cherries",
+"maraschino cherry"
+],
+"pl": []
+},
+{
+"name": "Millet",
+"used": 10,
+"en": [
+"millet"
+],
+"pl": [
+"kasza jaglana",
+"proso"
+]
+},
+{
+"name": "Mirin",
+"used": 10,
+"en": [
+"mirin"
+],
+"pl": []
+},
+{
+"name": "Poppy Seed",
+"used": 10,
+"en": [
+"poppy seed",
+"poppy seeds"
+],
+"pl": [
+"mak"
+]
+},
+{
+"name": "Rye",
+"used": 10,
+"en": [
+"rye"
+],
+"pl": [
+"mąka żytnia",
+"żyto"
+]
+},
+{
+"name": "Sake",
+"used": 10,
+"en": [
+"sake",
+"saki"
+],
+"pl": []
+},
+{
+"name": "Salami",
+"used": 10,
+"en": [
+"salami"
+],
+"pl": [
+"salami"
+]
+},
+{
+"name": "Sauerkraut",
+"used": 10,
+"en": [
+"sauerkraut"
+],
+"pl": [
+"kapusta kiszona",
+"kapusta kwaszona",
+"kiszona kapusta"
+]
+},
+{
+"name": "Sorghum",
+"used": 10,
+"en": [
+"guinea corn",
+"sorghum"
+],
+"pl": [
+"sorgo"
+]
+},
+{
+"name": "Tapioca Starch",
+"used": 10,
+"en": [
+"tapioca flour",
+"tapioca starch"
+],
+"pl": []
+},
+{
+"name": "Tequila",
+"used": 10,
+"en": [
+"tequila"
+],
+"pl": []
+},
+{
+"name": "Bitterleaf",
+"used": 9,
+"en": [
+"bitter leaf",
+"bitterleaf"
+],
+"pl": [
+"vernonia amygdalina"
+]
+},
+{
+"name": "Bouquet Garni",
+"used": 9,
+"en": [
+"bouquet garni"
+],
+"pl": [
+"bouquet garni"
+]
+},
+{
+"name": "Breakfast Cereal",
+"used": 9,
+"en": [
+"breakfast cereal",
+"cereal"
+],
+"pl": [
+"płatki śniadaniowe"
+]
+},
+{
+"name": "Corned Beef",
+"used": 9,
+"en": [
+"corned beef"
+],
+"pl": []
+},
+{
+"name": "Galangal",
+"used": 9,
+"en": [
+"galangal",
+"galingale"
+],
+"pl": [
+"galangal"
+]
+},
+{
+"name": "MSG",
+"used": 9,
+"en": [
+"monosodium glutamate",
+"msg"
+],
+"pl": []
+},
+{
+"name": "Matzo Meal",
+"used": 9,
+"en": [
+"matzah meal",
+"matzo meal"
+],
+"pl": []
+},
+{
+"name": "Miso",
+"used": 9,
+"en": [
+"miso"
+],
+"pl": []
+},
+{
+"name": "Nori",
+"used": 9,
+"en": [
+"gim",
+"nori"
+],
+"pl": [
+"nori"
+]
+},
+{
+"name": "Nutella",
+"used": 9,
+"en": [
+"nutella"
+],
+"pl": []
+},
+{
+"name": "Phyllo Dough",
+"used": 9,
+"en": [
+"filo",
+"filo pastry",
+"phyllo",
+"phyllo dough",
+"phyllo pastry"
+],
+"pl": [
+"ciasto filo",
+"filo"
+]
+},
+{
+"name": "Potato Flour",
+"used": 9,
+"en": [
+"potato flour"
+],
+"pl": []
+},
+{
+"name": "Scotch Bonnet Chile",
+"used": 9,
+"en": [
+"scotch bonnet chile",
+"scotch bonnet peppers"
+],
+"pl": []
+},
+{
+"name": "Tempeh",
+"used": 9,
+"en": [
+"tempeh"
+],
+"pl": []
+},
+{
+"name": "Annatto",
+"used": 8,
+"en": [
+"annatto"
+],
+"pl": [
+"annato"
+]
+},
+{
+"name": "Arugula",
+"used": 8,
+"en": [
+"arugula",
+"rocket"
+],
+"pl": [
+"rukola"
+]
+},
+{
+"name": "Chard",
+"used": 8,
+"en": [
+"chard",
+"swiss chard"
+],
+"pl": [
+"burak liściowy"
+]
+},
+{
+"name": "Fava Bean",
+"used": 8,
+"en": [
+"broad bean",
+"broad beans",
+"fava bean",
+"fava beans",
+"ful"
+],
+"pl": [
+"bób"
+]
+},
+{
+"name": "Fluted Pumpkin",
+"used": 8,
+"en": [
+"fluted pumpkin",
+"ugu",
+"ugwu"
+],
+"pl": []
+},
+{
+"name": "Grape",
+"used": 8,
+"en": [
+"grape",
+"grapes"
+],
+"pl": [
+"winogrono"
+]
+},
+{
+"name": "Hard Cider",
+"used": 8,
+"en": [
+"cider",
+"hard cider"
+],
+"pl": []
+},
+{
+"name": "Kaffir Lime",
+"used": 8,
+"en": [
+"kaffir lime",
+"kaffir lime leaf",
+"kaffir lime leaves"
+],
+"pl": [
+"papeda"
+]
+},
+{
+"name": "Liquid Smoke",
+"used": 8,
+"en": [
+"liquid smoke"
+],
+"pl": []
+},
+{
+"name": "Nondairy Milk",
+"used": 8,
+"en": [
+"non-dairy milk",
+"nondairy milk",
+"nut milk"
+],
+"pl": []
+},
+{
+"name": "Paneer",
+"used": 8,
+"en": [
+"paneer"
+],
+"pl": []
+},
+{
+"name": "Ponmo",
+"used": 8,
+"en": [
+"cow skin",
+"kanda",
+"kpomo",
+"ponmo"
+],
+"pl": []
+},
+{
+"name": "Radish",
+"used": 8,
+"en": [
+"radish",
+"radishes"
+],
+"pl": [
+"rzodkiewka"
+]
+},
+{
+"name": "Smoked Salmon",
+"used": 8,
+"en": [
+"smoked salmon"
+],
+"pl": [
+"wędzony łosoś",
+"łosoś wędzony"
+]
+},
+{
+"name": "Vermicelli",
+"used": 8,
+"en": [
+"vermicelli"
+],
+"pl": [
+"wermiszel"
+]
+},
+{
+"name": "Water Chestnut",
+"used": 8,
+"en": [
+"water chestnut",
+"water chestnuts"
+],
+"pl": []
+},
+{
+"name": "Bok Choy",
+"used": 7,
+"en": [
+"bok choi",
+"bok choy",
+"pac choi",
+"pak choi",
+"pak choy"
+],
+"pl": [
+"kapusta pak choi",
+"pak choi"
+]
+},
+{
+"name": "Bourbon",
+"used": 7,
+"en": [
+"bourbon"
+],
+"pl": [
+"burbon"
+]
+},
+{
+"name": "Celery Seed",
+"used": 7,
+"en": [
+"celery seed"
+],
+"pl": []
+},
+{
+"name": "Chicory",
+"used": 7,
+"en": [
+"chicory",
+"endive",
+"frisee",
+"radicchio"
+],
+"pl": [
+"cykoria endywia"
+]
+},
+{
+"name": "Chorizo",
+"used": 7,
+"en": [
+"chorizo",
+"chorizos"
+],
+"pl": [
+"chorizo"
+]
+},
+{
+"name": "Citrus",
+"used": 7,
+"en": [
+"citrus"
+],
+"pl": []
+},
+{
+"name": "Coffee Liqueur",
+"used": 7,
+"en": [
+"coffee liqueur"
+],
+"pl": []
+},
+{
+"name": "Culantro",
+"used": 7,
+"en": [
+"culantro"
+],
+"pl": [
+"eryngium foetidum"
+]
+},
+{
+"name": "Haddock",
+"used": 7,
+"en": [
+"haddock"
+],
+"pl": [
+"plamiak"
+]
+},
+{
+"name": "Juniper Berry",
+"used": 7,
+"en": [
+"juniper berries",
+"juniper berry"
+],
+"pl": []
+},
+{
+"name": "Lobster",
+"used": 7,
+"en": [
+"lobster"
+],
+"pl": [
+"homar"
+]
+},
+{
+"name": "Marmalade",
+"used": 7,
+"en": [],
+"pl": []
+},
+{
+"name": "Mixed Herbs",
+"used": 7,
+"en": [
+"mixed herbs"
+],
+"pl": []
+},
+{
+"name": "Nigella",
+"used": 7,
+"en": [
+"nigella",
+"nigella seeds"
+],
+"pl": []
+},
+{
+"name": "Nutritional Yeast",
+"used": 7,
+"en": [
+"nutritional yeast",
+"nutritional yeast flakes"
+],
+"pl": []
+},
+{
+"name": "Orange Juice",
+"used": 7,
+"en": [
+"orange juice"
+],
+"pl": [
+"sok pomarańczowy"
+]
+},
+{
+"name": "Pimento",
+"used": 7,
+"en": [
+"pimento",
+"pimentos"
+],
+"pl": []
+},
+{
+"name": "Scallop",
+"used": 7,
+"en": [
+"scallop",
+"scallops"
+],
+"pl": [
+"przegrzebki"
+]
+},
+{
+"name": "Spelt",
+"used": 7,
+"en": [
+"spelt"
+],
+"pl": []
+},
+{
+"name": "Sprinkles",
+"used": 7,
+"en": [
+"jimmies",
+"sprinkles"
+],
+"pl": []
+},
+{
+"name": "Sriracha",
+"used": 7,
+"en": [
+"sriracha"
+],
+"pl": []
+},
+{
+"name": "Textured Vegetable Protein",
+"used": 7,
+"en": [
+"textured vegetable protein",
+"tvp"
+],
+"pl": []
+},
+{
+"name": "Ugba",
+"used": 7,
+"en": [
+"ugba",
+"ukana",
+"ukpaka"
+],
+"pl": []
+},
+{
+"name": "Vermouth",
+"used": 7,
+"en": [
+"vermouth"
+],
+"pl": []
+},
+{
+"name": "White Radish",
+"used": 7,
+"en": [
+"daikon",
+"white radish"
+],
+"pl": []
+},
+{
+"name": "Agave Syrup",
+"used": 6,
+"en": [
+"agave nectar",
+"agave syrup"
+],
+"pl": []
+},
+{
+"name": "Alcoholic Beverages",
+"used": 6,
+"en": [
+"alcohol",
+"alcoholic beverages",
+"alcoholic drink",
+"alcoholic drinks"
+],
+"pl": []
+},
+{
+"name": "Bamboo Shoot",
+"used": 6,
+"en": [
+"bamboo shoot",
+"bamboo shoots"
+],
+"pl": []
+},
+{
+"name": "Bonito Flakes",
+"used": 6,
+"en": [
+"bonito flakes",
+"katsuobushi"
+],
+"pl": []
+},
+{
+"name": "Ogiri",
+"used": 6,
+"en": [
+"ogiri"
+],
+"pl": []
+},
+{
+"name": "Oil Palm Fruit",
+"used": 6,
+"en": [
+"oil palm fruit",
+"palm nuts"
+],
+"pl": []
+},
+{
+"name": "Port Wine",
+"used": 6,
+"en": [
+"port",
+"port wine"
+],
+"pl": []
+},
+{
+"name": "Rabbit",
+"used": 6,
+"en": [
+"rabbit"
+],
+"pl": [
+"królik"
+]
+},
+{
+"name": "Scent Leaf",
+"used": 6,
+"en": [
+"efirin",
+"scent leaf",
+"scent leaves"
+],
+"pl": []
+},
+{
+"name": "Squid",
+"used": 6,
+"en": [
+"calamari",
+"squid"
+],
+"pl": [
+"kalmar",
+"kałamarnica"
+]
+},
+{
+"name": "Szechuan Pepper",
+"used": 6,
+"en": [
+"szechuan pepper",
+"whole sichuan peppers"
+],
+"pl": []
+},
+{
+"name": "Utazi",
+"used": 6,
+"en": [
+"utazi"
+],
+"pl": []
+},
+{
+"name": "Watercress",
+"used": 6,
+"en": [
+"watercress"
+],
+"pl": [
+"rukiew wodna"
+]
+},
+{
+"name": "Wheat Germ",
+"used": 6,
+"en": [
+"wheat germ"
+],
+"pl": []
+},
+{
+"name": "Xanthan Gum",
+"used": 6,
+"en": [
+"xanthan gum"
+],
+"pl": [
+"guma ksantanowa"
+]
+},
+{
+"name": "Yeast Extract",
+"used": 6,
+"en": [
+"marmite",
+"yeast extract"
+],
+"pl": []
+},
+{
+"name": "Arrowroot",
+"used": 5,
+"en": [
+"arrowroot"
+],
+"pl": []
+},
+{
+"name": "Bison",
+"used": 5,
+"en": [
+"bison"
+],
+"pl": [
+"bizon"
+]
+},
+{
+"name": "Brie Cheese",
+"used": 5,
+"en": [
+"brie",
+"brie cheese"
+],
+"pl": [
+"brie",
+"camembert"
+]
+},
+{
+"name": "Buckwheat",
+"used": 5,
+"en": [
+"buckwheat"
+],
+"pl": [
+"gryka",
+"kasza gryczana"
+]
+},
+{
+"name": "Butternut Squash",
+"used": 5,
+"en": [
+"butternut pumpkin",
+"butternut squash"
+],
+"pl": []
+},
+{
+"name": "Candlenut",
+"used": 5,
+"en": [
+"candlenut",
+"candlenuts"
+],
+"pl": [
+"tung molukański"
+]
+},
+{
+"name": "Custard Powder",
+"used": 5,
+"en": [
+"custard powder"
+],
+"pl": []
+},
+{
+"name": "Fig",
+"used": 5,
+"en": [
+"fig",
+"figs"
+],
+"pl": [
+"figa"
+]
+},
+{
+"name": "Grapefruit",
+"used": 5,
+"en": [
+"grapefruit"
+],
+"pl": [
+"grapefruit",
+"grejpfrut"
+]
+},
+{
+"name": "Hominy",
+"used": 5,
+"en": [
+"hominy",
+"hominy recipe"
+],
+"pl": []
+},
+{
+"name": "Hummus",
+"used": 5,
+"en": [
+"hummus"
+],
+"pl": [
+"hummus"
+]
+},
+{
+"name": "Jute",
+"used": 5,
+"en": [
+"ewedu",
+"jute"
+],
+"pl": []
+},
+{
+"name": "Kirsch",
+"used": 5,
+"en": [
+"kirsch",
+"kirschwasser"
+],
+"pl": []
+},
+{
+"name": "Konbu",
+"used": 5,
+"en": [
+"dashima",
+"dasima",
+"kombu",
+"konbu"
+],
+"pl": []
+},
+{
+"name": "Linguine",
+"used": 5,
+"en": [
+"linguine"
+],
+"pl": []
+},
+{
+"name": "Madeira Wine",
+"used": 5,
+"en": [
+"madeira",
+"madeira wine"
+],
+"pl": []
+},
+{
+"name": "Marzipan",
+"used": 5,
+"en": [
+"marzipan"
+],
+"pl": []
+},
+{
+"name": "Mussel",
+"used": 5,
+"en": [
+"mussel",
+"mussels"
+],
+"pl": [
+"małże",
+"omułki"
+]
+},
+{
+"name": "Mustard Greens",
+"used": 5,
+"en": [
+"mustard greens"
+],
+"pl": [
+"kapusta sitowata"
+]
+},
+{
+"name": "Pandan Essence",
+"used": 5,
+"en": [
+"pandan essence",
+"pandan paste"
+],
+"pl": []
+},
+{
+"name": "Pesto",
+"used": 5,
+"en": [
+"pesto"
+],
+"pl": [
+"pesto"
+]
+},
+{
+"name": "Pomegranate",
+"used": 5,
+"en": [
+"pomegranate"
+],
+"pl": [
+"granat"
+]
+},
+{
+"name": "Provolone Cheese",
+"used": 5,
+"en": [
+"provolone",
+"provolone cheese"
+],
+"pl": []
+},
+{
+"name": "Roselle",
+"used": 5,
+"en": [
+"ashwe",
+"hibiscus",
+"ishapa",
+"roselle",
+"yakuwa",
+"zobo"
+],
+"pl": []
+},
+{
+"name": "Rutabaga",
+"used": 5,
+"en": [
+"rutabaga",
+"swede"
+],
+"pl": []
+},
+{
+"name": "Spirits",
+"used": 5,
+"en": [
+"spirit",
+"spirits"
+],
+"pl": []
+},
+{
+"name": "Sumac",
+"used": 5,
+"en": [
+"sumac",
+"sumak"
+],
+"pl": [
+"sumak"
+]
+},
+{
+"name": "Watermelon",
+"used": 5,
+"en": [
+"watermelon"
+],
+"pl": [
+"arbuz"
+]
+},
+{
+"name": "Afang",
+"used": 4,
+"en": [
+"afang",
+"okazi"
+],
+"pl": [
+"gnetum africanum"
+]
+},
+{
+"name": "Aji Amarillo",
+"used": 4,
+"en": [
+"aji amarillo"
+],
+"pl": []
+},
+{
+"name": "Alfalfa Sprouts",
+"used": 4,
+"en": [
+"alfalfa",
+"alfalfa sprouts"
+],
+"pl": []
+},
+{
+"name": "Amchoor",
+"used": 4,
+"en": [
+"amchoor",
+"amchur",
+"mango powder"
+],
+"pl": []
+},
+{
+"name": "Ashanti Pepper",
+"used": 4,
+"en": [
+"ashanti pepper",
+"uziza"
+],
+"pl": []
+},
+{
+"name": "Azuki Bean",
+"used": 4,
+"en": [
+"adzuki",
+"adzuki bean",
+"adzuki beans",
+"azuki",
+"azuki bean"
+],
+"pl": []
+},
+{
+"name": "Baobab",
+"used": 4,
+"en": [
+"baobab"
+],
+"pl": []
+},
+{
+"name": "Brussels Sprout",
+"used": 4,
+"en": [
+"brussels sprout",
+"brussels sprouts"
+],
+"pl": [
+"brukselka"
+]
+},
+{
+"name": "Celery Root",
+"used": 4,
+"en": [
+"celery root"
+],
+"pl": [
+"selery zwyczajne"
+]
+},
+{
+"name": "Chaat Masala",
+"used": 4,
+"en": [
+"chaat masala"
+],
+"pl": []
+},
+{
+"name": "Corn Flakes",
+"used": 4,
+"en": [
+"corn flakes",
+"cornflakes"
+],
+"pl": [
+"płatki kukurydziane"
+]
+},
+{
+"name": "Game",
+"used": 4,
+"en": [
+"game"
+],
+"pl": []
+},
+{
+"name": "Gochujang",
+"used": 4,
+"en": [
+"gochujang"
+],
+"pl": [
+"gochujang"
+]
+},
+{
+"name": "Goose",
+"used": 4,
+"en": [
+"goose"
+],
+"pl": [
+"gęsina",
+"gęś"
+]
+},
+{
+"name": "Grains",
+"used": 4,
+"en": [
+"cereal grain",
+"grain",
+"grains"
+],
+"pl": []
+},
+{
+"name": "Grape Leaf",
+"used": 4,
+"en": [
+"grape leaf",
+"grape leaves"
+],
+"pl": []
+},
+{
+"name": "Instant Noodles",
+"used": 4,
+"en": [
+"instant noodles"
+],
+"pl": []
+},
+{
+"name": "Kiwifruit",
+"used": 4,
+"en": [
+"kiwifruit"
+],
+"pl": []
+},
+{
+"name": "Locust Bean",
+"used": 4,
+"en": [
+"locust bean",
+"locust beans"
+],
+"pl": []
+},
+{
+"name": "Malt",
+"used": 4,
+"en": [
+"malt"
+],
+"pl": []
+},
+{
+"name": "Marsala Wine",
+"used": 4,
+"en": [
+"marsala wine"
+],
+"pl": []
+},
+{
+"name": "Matcha",
+"used": 4,
+"en": [
+"matcha"
+],
+"pl": []
+},
+{
+"name": "Pectin",
+"used": 4,
+"en": [
+"pectin"
+],
+"pl": []
+},
+{
+"name": "Prosciutto",
+"used": 4,
+"en": [
+"prosciutto"
+],
+"pl": [
+"pršut"
+]
+},
+{
+"name": "Quinoa",
+"used": 4,
+"en": [
+"quinoa"
+],
+"pl": [
+"komosa ryżowa",
+"quinoa"
+]
+},
+{
+"name": "Saltine Cracker",
+"used": 4,
+"en": [
+"saltine cracker",
+"saltines",
+"soda cracker"
+],
+"pl": []
+},
+{
+"name": "Schmaltz",
+"used": 4,
+"en": [
+"chicken fat",
+"schmaltz"
+],
+"pl": []
+},
+{
+"name": "Seaweed",
+"used": 4,
+"en": [
+"seaweed"
+],
+"pl": [
+"makroglony"
+]
+},
+{
+"name": "Snow Pea",
+"used": 4,
+"en": [
+"snow pea",
+"snow peas"
+],
+"pl": []
+},
+{
+"name": "Soda Pop",
+"used": 4,
+"en": [
+"soda",
+"soda pop"
+],
+"pl": []
+},
+{
+"name": "Sorrel",
+"used": 4,
+"en": [
+"sorrel"
+],
+"pl": []
+},
+{
+"name": "Sunflower Seeds",
+"used": 4,
+"en": [
+"sunflower seeds"
+],
+"pl": []
+},
+{
+"name": "Tandoori Masala",
+"used": 4,
+"en": [
+"tandoori masala"
+],
+"pl": []
+},
+{
+"name": "Treacle",
+"used": 4,
+"en": [
+"dark treacle",
+"light treacle",
+"treacle"
+],
+"pl": []
+},
+{
+"name": "Truffle",
+"used": 4,
+"en": [
+"truffle",
+"truffles"
+],
+"pl": [
+"trufla"
+]
+},
+{
+"name": "Almond Oil",
+"used": 3,
+"en": [
+"almond oil"
+],
+"pl": []
+},
+{
+"name": "Aquafaba",
+"used": 3,
+"en": [
+"aquafaba"
+],
+"pl": [
+"aquafaba"
+]
+},
+{
+"name": "Bagoong Alamang",
+"used": 3,
+"en": [
+"bagoong alamang"
+],
+"pl": []
+},
+{
+"name": "Banana Blossom",
+"used": 3,
+"en": [
+"banana blossom"
+],
+"pl": []
+},
+{
+"name": "Bengali Five-Spice Mix (Panch Puran)",
+"used": 3,
+"en": [
+"bengali five-spice mix (panch puran)",
+"panch puran"
+],
+"pl": []
+},
+{
+"name": "Bitter Melon",
+"used": 3,
+"en": [
+"bitter melon"
+],
+"pl": []
+},
+{
+"name": "Calabash Nutmeg",
+"used": 3,
+"en": [
+"calabash nutmeg",
+"ehu",
+"ehuru"
+],
+"pl": [
+"monodora myristica"
+]
+},
+{
+"name": "Calamansi",
+"used": 3,
+"en": [
+"calamansi"
+],
+"pl": [
+"kalamondin"
+]
+},
+{
+"name": "Cannabis",
+"used": 3,
+"en": [
+"cannabis",
+"marijuana",
+"sinsemilla"
+],
+"pl": [
+"marihuana"
+]
+},
+{
+"name": "Crumb Crust",
+"used": 3,
+"en": [
+"crumb crust"
+],
+"pl": []
+},
+{
+"name": "Digestive Biscuit",
+"used": 3,
+"en": [
+"digestive biscuits"
+],
+"pl": []
+},
+{
+"name": "Durian",
+"used": 3,
+"en": [
+"durian"
+],
+"pl": [
+"durian"
+]
+},
+{
+"name": "Eel",
+"used": 3,
+"en": [
+"eel"
+],
+"pl": []
+},
+{
+"name": "Egusi Seed",
+"used": 3,
+"en": [
+"egusi seed"
+],
+"pl": []
+},
+{
+"name": "Glucose",
+"used": 3,
+"en": [
+"glucose"
+],
+"pl": []
+},
+{
+"name": "Gluten-Free Flour",
+"used": 3,
+"en": [
+"gluten free, wheat free flour",
+"gluten-free flour"
+],
+"pl": []
+},
+{
+"name": "Gorgonzola Cheese",
+"used": 3,
+"en": [
+"gorgonzola",
+"gorgonzola cheese"
+],
+"pl": []
+},
+{
+"name": "Herring",
+"used": 3,
+"en": [
+"herring"
+],
+"pl": [
+"śledź"
+]
+},
+{
+"name": "Imitation Crab",
+"used": 3,
+"en": [
+"crabstick",
+"imitation crab"
+],
+"pl": []
+},
+{
+"name": "Jackfruit",
+"used": 3,
+"en": [
+"jackfruit"
+],
+"pl": []
+},
+{
+"name": "Kimchi",
+"used": 3,
+"en": [
+"kimchi"
+],
+"pl": []
+},
+{
+"name": "Lingonberry",
+"used": 3,
+"en": [
+"cowberry",
+"lingonberry"
+],
+"pl": []
+},
+{
+"name": "Liquid Seasoning",
+"used": 3,
+"en": [
+"liquid seasoning",
+"maggi sauce"
+],
+"pl": []
+},
+{
+"name": "Mahi-mahi",
+"used": 3,
+"en": [
+"mahi mahi",
+"mahi-mahi"
+],
+"pl": []
+},
+{
+"name": "Oat Milk",
+"used": 3,
+"en": [
+"oat milk"
+],
+"pl": []
+},
+{
+"name": "Orzo",
+"used": 3,
+"en": [
+"orzo"
+],
+"pl": []
+},
+{
+"name": "Panla",
+"used": 3,
+"en": [
+"panla"
+],
+"pl": []
+},
+{
+"name": "Papaya",
+"used": 3,
+"en": [
+"papaya"
+],
+"pl": []
+},
+{
+"name": "Pepperoncini",
+"used": 3,
+"en": [
+"pepperoncini"
+],
+"pl": []
+},
+{
+"name": "Processed Cheese",
+"used": 3,
+"en": [
+"american cheese",
+"processed",
+"processed cheese"
+],
+"pl": []
+},
+{
+"name": "Quince",
+"used": 3,
+"en": [
+"quince"
+],
+"pl": []
+},
+{
+"name": "Sardine",
+"used": 3,
+"en": [
+"sardine",
+"sardines"
+],
+"pl": [
+"sardynka",
+"sardynki"
+]
+},
+{
+"name": "Sev",
+"used": 3,
+"en": [
+"sev"
+],
+"pl": []
+},
+{
+"name": "Snail",
+"used": 3,
+"en": [
+"snail",
+"snails"
+],
+"pl": []
+},
+{
+"name": "Sourdough Starter",
+"used": 3,
+"en": [
+"sourdough starter"
+],
+"pl": []
+},
+{
+"name": "Tapioca Pearls",
+"used": 3,
+"en": [
+"tapioca pearls"
+],
+"pl": []
+},
+{
+"name": "Teff",
+"used": 3,
+"en": [
+"lovegrass",
+"teff",
+"teff flour"
+],
+"pl": [
+"miłka abisyńska"
+]
+},
+{
+"name": "Tomatillo",
+"used": 3,
+"en": [
+"tomatillo",
+"tomatillos"
+],
+"pl": [
+"miechunka pomidorowa"
+]
+},
+{
+"name": "Trout",
+"used": 3,
+"en": [
+"trout"
+],
+"pl": [
+"pstrąg"
+]
+},
+{
+"name": "Udon",
+"used": 3,
+"en": [
+"udon",
+"udon noodles"
+],
+"pl": [
+"udon"
+]
+},
+{
+"name": "Velveeta Cheese",
+"used": 3,
+"en": [
+"velveeta",
+"velveeta cheese"
+],
+"pl": []
+},
+{
+"name": "Wakame",
+"used": 3,
+"en": [
+"miyeok",
+"wakame"
+],
+"pl": []
+},
+{
+"name": "Wasabi",
+"used": 3,
+"en": [
+"wasabi"
+],
+"pl": [
+"chrzan japoński"
+]
+},
+{
+"name": "Water Spinach",
+"used": 3,
+"en": [
+"kangkong",
+"kangkung",
+"water spinach"
+],
+"pl": []
+},
+{
+"name": "Waterleaf",
+"used": 3,
+"en": [
+"waterleaf"
+],
+"pl": []
+},
+{
+"name": "Za'atar",
+"used": 3,
+"en": [
+"za'atar"
+],
+"pl": [
+"zatar"
+]
+},
+{
+"name": "Acorn Squash",
+"used": 2,
+"en": [
+"acorn squash"
+],
+"pl": []
+},
+{
+"name": "Agar",
+"used": 2,
+"en": [
+"agar"
+],
+"pl": []
+},
+{
+"name": "Ajwain",
+"used": 2,
+"en": [
+"ajwain"
+],
+"pl": [
+"adżwan"
+]
+},
+{
+"name": "Ají Dulce",
+"used": 2,
+"en": [
+"ají dulce"
+],
+"pl": []
+},
+{
+"name": "Akpi",
+"used": 2,
+"en": [
+"akpi",
+"djansang"
+],
+"pl": []
+},
+{
+"name": "Almond Butter",
+"used": 2,
+"en": [
+"almond butter"
+],
+"pl": []
+},
+{
+"name": "Asian Pear",
+"used": 2,
+"en": [
+"asian pear"
+],
+"pl": []
+},
+{
+"name": "Atama",
+"used": 2,
+"en": [
+"atama"
+],
+"pl": []
+},
+{
+"name": "Bambara Bean",
+"used": 2,
+"en": [
+"bambara bean"
+],
+"pl": []
+},
+{
+"name": "Barberry",
+"used": 2,
+"en": [
+"barberries",
+"barberry"
+],
+"pl": []
+},
+{
+"name": "Bitter Bean",
+"used": 2,
+"en": [
+"bitter bean",
+"petai",
+"stink bean"
+],
+"pl": [
+"parkia wspaniała"
+]
+},
+{
+"name": "Black Cardamom",
+"used": 2,
+"en": [
+"black cardamom"
+],
+"pl": []
+},
+{
+"name": "Breading",
+"used": 2,
+"en": [
+"breading"
+],
+"pl": []
+},
+{
+"name": "Broccoli Rabe",
+"used": 2,
+"en": [
+"broccoli rabe"
+],
+"pl": []
+},
+{
+"name": "Carp",
+"used": 2,
+"en": [
+"carp"
+],
+"pl": []
+},
+{
+"name": "Caviar",
+"used": 2,
+"en": [
+"caviar"
+],
+"pl": [
+"kawior"
+]
+},
+{
+"name": "Chayote",
+"used": 2,
+"en": [
+"chayote"
+],
+"pl": [
+"sicyos edulis"
+]
+},
+{
+"name": "Chervil",
+"used": 2,
+"en": [
+"chervil"
+],
+"pl": []
+},
+{
+"name": "Clotted Cream",
+"used": 2,
+"en": [
+"clotted cream"
+],
+"pl": [
+"clotted cream"
+]
+},
+{
+"name": "Dulce de Leche",
+"used": 2,
+"en": [
+"dulce de leche"
+],
+"pl": []
+},
+{
+"name": "Fireweed",
+"used": 2,
+"en": [
+"fireweed"
+],
+"pl": [
+"wierzbówka kiprzyca"
+]
+},
+{
+"name": "Fructose",
+"used": 2,
+"en": [
+"fructose"
+],
+"pl": []
+},
+{
+"name": "Garden Egg",
+"used": 2,
+"en": [
+"garden egg",
+"garden eggs"
+],
+"pl": []
+},
+{
+"name": "Grains of Paradise",
+"used": 2,
+"en": [
+"grains of paradise"
+],
+"pl": []
+},
+{
+"name": "Guar Gum",
+"used": 2,
+"en": [
+"guar gum"
+],
+"pl": [
+"guma guar"
+]
+},
+{
+"name": "Hake",
+"used": 2,
+"en": [
+"hake"
+],
+"pl": []
+},
+{
+"name": "Hops",
+"used": 2,
+"en": [
+"hops"
+],
+"pl": []
+},
+{
+"name": "Iguana",
+"used": 2,
+"en": [
+"iguana"
+],
+"pl": []
+},
+{
+"name": "Jicama",
+"used": 2,
+"en": [
+"jicama"
+],
+"pl": []
+},
+{
+"name": "Kelp",
+"used": 2,
+"en": [
+"kelp"
+],
+"pl": []
+},
+{
+"name": "Kidney",
+"used": 2,
+"en": [
+"kidney",
+"kidneys"
+],
+"pl": []
+},
+{
+"name": "Kohlrabi",
+"used": 2,
+"en": [
+"kohlrabi"
+],
+"pl": [
+"kalarepa"
+]
+},
+{
+"name": "Licorice",
+"used": 2,
+"en": [
+"banga stick",
+"licorice",
+"liquorice",
+"oburunbebe"
+],
+"pl": []
+},
+{
+"name": "Macadamia",
+"used": 2,
+"en": [
+"macadamia",
+"macadamia nut"
+],
+"pl": []
+},
+{
+"name": "Mexican Mint",
+"used": 2,
+"en": [
+"mexican mint"
+],
+"pl": []
+},
+{
+"name": "Nectarine",
+"used": 2,
+"en": [
+"nectarine"
+],
+"pl": []
+},
+{
+"name": "Nettle",
+"used": 2,
+"en": [
+"nettle",
+"nettles"
+],
+"pl": []
+},
+{
+"name": "Nigerian Brown Bean",
+"used": 2,
+"en": [
+"nigerian brown bean"
+],
+"pl": []
+},
+{
+"name": "Octopus",
+"used": 2,
+"en": [
+"octopus"
+],
+"pl": []
+},
+{
+"name": "Okara",
+"used": 2,
+"en": [
+"okara"
+],
+"pl": []
+},
+{
+"name": "Ostrich",
+"used": 2,
+"en": [
+"ostrich"
+],
+"pl": []
+},
+{
+"name": "Passion Fruit",
+"used": 2,
+"en": [
+"passion fruit"
+],
+"pl": []
+},
+{
+"name": "Pastrami",
+"used": 2,
+"en": [
+"pastrami"
+],
+"pl": [
+"pastrami"
+]
+},
+{
+"name": "Periwinkle (mollusc)",
+"used": 2,
+"en": [
+"periwinkle (mollusc)",
+"periwinkles"
+],
+"pl": []
+},
+{
+"name": "Porcini Mushroom",
+"used": 2,
+"en": [
+"cepe",
+"porcini mushroom",
+"porcini mushrooms",
+"steinpilz"
+],
+"pl": []
+},
+{
+"name": "Quail",
+"used": 2,
+"en": [
+"quail"
+],
+"pl": []
+},
+{
+"name": "Ramen Noodle",
+"used": 2,
+"en": [
+"ramen noodle"
+],
+"pl": []
+},
+{
+"name": "Rice Wafer",
+"used": 2,
+"en": [
+"rice paper",
+"rice wafer"
+],
+"pl": []
+},
+{
+"name": "Roe",
+"used": 2,
+"en": [
+"roe"
+],
+"pl": []
+},
+{
+"name": "Rosehip",
+"used": 2,
+"en": [
+"rosehip",
+"rosehips"
+],
+"pl": []
+},
+{
+"name": "Sago",
+"used": 2,
+"en": [
+"sago"
+],
+"pl": []
+},
+{
+"name": "Salt cod",
+"used": 2,
+"en": [
+"salt cod"
+],
+"pl": []
+},
+{
+"name": "Sausage Casing",
+"used": 2,
+"en": [
+"sausage casing"
+],
+"pl": []
+},
+{
+"name": "Shatkora",
+"used": 2,
+"en": [
+"hatxora",
+"shatkora"
+],
+"pl": []
+},
+{
+"name": "Shellfish",
+"used": 2,
+"en": [
+"shellfish"
+],
+"pl": []
+},
+{
+"name": "Snap Pea",
+"used": 2,
+"en": [
+"snap pea"
+],
+"pl": []
+},
+{
+"name": "Sour Mix",
+"used": 2,
+"en": [
+"sour mix"
+],
+"pl": []
+},
+{
+"name": "Tangerine",
+"used": 2,
+"en": [],
+"pl": []
+},
+{
+"name": "Tiger Nut",
+"used": 2,
+"en": [
+"tiger nut",
+"tiger nuts"
+],
+"pl": []
+},
+{
+"name": "Tongue",
+"used": 2,
+"en": [
+"tongue"
+],
+"pl": []
+},
+{
+"name": "Vegemite",
+"used": 2,
+"en": [
+"vegemite"
+],
+"pl": [
+"vegemite"
+]
+},
+{
+"name": "Achi",
+"used": 1,
+"en": [
+"achi"
+],
+"pl": []
+},
+{
+"name": "Acorn",
+"used": 1,
+"en": [
+"acorn"
+],
+"pl": [
+"żołądź"
+]
+},
+{
+"name": "African Pear",
+"used": 1,
+"en": [
+"african pear"
+],
+"pl": []
+},
+{
+"name": "African Star Apple",
+"used": 1,
+"en": [
+"african star apple"
+],
+"pl": []
+},
+{
+"name": "Aidan Fruit",
+"used": 1,
+"en": [
+"aidan fruit",
+"prekese",
+"uyayak"
+],
+"pl": [
+"tetrapleura tetraptera"
+]
+},
+{
+"name": "Akamu Paste",
+"used": 1,
+"en": [
+"akamu paste"
+],
+"pl": []
+},
+{
+"name": "Almond Paste",
+"used": 1,
+"en": [
+"almond paste"
+],
+"pl": []
+},
+{
+"name": "Amaranth",
+"used": 1,
+"en": [
+"amaranth"
+],
+"pl": [
+"szarłat"
+]
+},
+{
+"name": "Anchovy Paste",
+"used": 1,
+"en": [
+"anchovy paste"
+],
+"pl": []
+},
+{
+"name": "Baharat",
+"used": 1,
+"en": [
+"baharat"
+],
+"pl": [
+"baharat"
+]
+},
+{
+"name": "Baker's Ammonia",
+"used": 1,
+"en": [
+"baker's ammonia",
+"horn salt"
+],
+"pl": []
+},
+{
+"name": "Biltong",
+"used": 1,
+"en": [
+"biltong"
+],
+"pl": [
+"książka kucharska/biltong"
+]
+},
+{
+"name": "Brassicas",
+"used": 1,
+"en": [
+"brassicas"
+],
+"pl": []
+},
+{
+"name": "Brown Rice Syrup",
+"used": 1,
+"en": [
+"brown rice syrup"
+],
+"pl": []
+},
+{
+"name": "Buffaloberry",
+"used": 1,
+"en": [
+"buffaloberry"
+],
+"pl": []
+},
+{
+"name": "Cane Syrup",
+"used": 1,
+"en": [
+"cane syrup"
+],
+"pl": []
+},
+{
+"name": "Cheese Curds",
+"used": 1,
+"en": [
+"cheese curds"
+],
+"pl": []
+},
+{
+"name": "Chestnut",
+"used": 1,
+"en": [
+"chestnut"
+],
+"pl": [
+"kasztan"
+]
+},
+{
+"name": "Chia Seed",
+"used": 1,
+"en": [
+"chia seed"
+],
+"pl": []
+},
+{
+"name": "Cottonseed",
+"used": 1,
+"en": [
+"cottonseed"
+],
+"pl": []
+},
+{
+"name": "Crab Apple",
+"used": 1,
+"en": [
+"crab apple"
+],
+"pl": []
+},
+{
+"name": "Dabeli Masala",
+"used": 1,
+"en": [
+"dabeli masala"
+],
+"pl": []
+},
+{
+"name": "Deli Meat",
+"used": 1,
+"en": [
+"deli meat"
+],
+"pl": []
+},
+{
+"name": "Douchi",
+"used": 1,
+"en": [
+"douchi"
+],
+"pl": []
+},
+{
+"name": "Elephant Grass",
+"used": 1,
+"en": [
+"elephant grass"
+],
+"pl": []
+},
+{
+"name": "Fiddlehead",
+"used": 1,
+"en": [
+"fiddlehead",
+"fiddleheads"
+],
+"pl": []
+},
+{
+"name": "Frangipane",
+"used": 1,
+"en": [
+"frangipane"
+],
+"pl": []
+},
+{
+"name": "Frog",
+"used": 1,
+"en": [
+"frog"
+],
+"pl": []
+},
+{
+"name": "Giblets",
+"used": 1,
+"en": [
+"giblets"
+],
+"pl": []
+},
+{
+"name": "Gnocchi",
+"used": 1,
+"en": [
+"gnocchi"
+],
+"pl": [
+"gnocchi"
+]
+},
+{
+"name": "Guava",
+"used": 1,
+"en": [
+"guava"
+],
+"pl": []
+},
+{
+"name": "Hawthorn",
+"used": 1,
+"en": [
+"haw",
+"hawberry",
+"hawthorn"
+],
+"pl": []
+},
+{
+"name": "Hazelnut Oil",
+"used": 1,
+"en": [
+"hazelnut oil"
+],
+"pl": []
+},
+{
+"name": "Horse",
+"used": 1,
+"en": [
+"horse"
+],
+"pl": []
+},
+{
+"name": "Huckleberry",
+"used": 1,
+"en": [
+"huckleberry"
+],
+"pl": []
+},
+{
+"name": "Kansui",
+"used": 1,
+"en": [
+"kansui"
+],
+"pl": []
+},
+{
+"name": "Kaong",
+"used": 1,
+"en": [
+"kaong"
+],
+"pl": []
+},
+{
+"name": "Laver",
+"used": 1,
+"en": [
+"laver"
+],
+"pl": []
+},
+{
+"name": "Leavening Agent",
+"used": 1,
+"en": [
+"leavening agent"
+],
+"pl": []
+},
+{
+"name": "Limewater",
+"used": 1,
+"en": [
+"limewater"
+],
+"pl": []
+},
+{
+"name": "Moringa",
+"used": 1,
+"en": [
+"moringa",
+"zogale"
+],
+"pl": []
+},
+{
+"name": "Mortadella",
+"used": 1,
+"en": [
+"mortadella"
+],
+"pl": []
+},
+{
+"name": "Nata de Coco",
+"used": 1,
+"en": [
+"nata de coco"
+],
+"pl": []
+},
+{
+"name": "Oat Flour",
+"used": 1,
+"en": [
+"oat flour"
+],
+"pl": []
+},
+{
+"name": "Oha",
+"used": 1,
+"en": [
+"oha"
+],
+"pl": []
+},
+{
+"name": "Okoho",
+"used": 1,
+"en": [
+"ager",
+"okoho"
+],
+"pl": []
+},
+{
+"name": "Palmyra Palm Fruit",
+"used": 1,
+"en": [
+"palmyra palm fruit"
+],
+"pl": []
+},
+{
+"name": "Parsley Root",
+"used": 1,
+"en": [
+"parsley root"
+],
+"pl": []
+},
+{
+"name": "Pawpaw",
+"used": 1,
+"en": [
+"pawpaw"
+],
+"pl": []
+},
+{
+"name": "Pickling Salt",
+"used": 1,
+"en": [
+"pickling salt"
+],
+"pl": []
+},
+{
+"name": "Pike",
+"used": 1,
+"en": [
+"pike"
+],
+"pl": []
+},
+{
+"name": "Pompano",
+"used": 1,
+"en": [
+"pompano"
+],
+"pl": []
+},
+{
+"name": "Prickly Pear",
+"used": 1,
+"en": [
+"prickly pear"
+],
+"pl": []
+},
+{
+"name": "Pumpkin Purée",
+"used": 1,
+"en": [
+"pumpkin purée"
+],
+"pl": []
+},
+{
+"name": "Pumpkin Seed",
+"used": 1,
+"en": [
+"pumpkin seed"
+],
+"pl": [
+"pestki dyni"
+]
+},
+{
+"name": "Reblochon Cheese",
+"used": 1,
+"en": [
+"reblochon",
+"reblochon cheese"
+],
+"pl": []
+},
+{
+"name": "Samphire",
+"used": 1,
+"en": [
+"samphire"
+],
+"pl": []
+},
+{
+"name": "Seasoned Flour",
+"used": 1,
+"en": [
+"seasoned flour"
+],
+"pl": []
+},
+{
+"name": "Serrano Chili",
+"used": 1,
+"en": [
+"serrano chili"
+],
+"pl": []
+},
+{
+"name": "Sesame Leaf",
+"used": 1,
+"en": [
+"karkashi",
+"sesame leaf"
+],
+"pl": []
+},
+{
+"name": "Shiso",
+"used": 1,
+"en": [
+"shiso"
+],
+"pl": []
+},
+{
+"name": "Soba",
+"used": 1,
+"en": [
+"soba"
+],
+"pl": []
+},
+{
+"name": "Spek",
+"used": 1,
+"en": [
+"spek"
+],
+"pl": []
+},
+{
+"name": "Spirulina",
+"used": 1,
+"en": [
+"spirulina"
+],
+"pl": []
+},
+{
+"name": "Suya Spice",
+"used": 1,
+"en": [
+"suya spice"
+],
+"pl": []
+},
+{
+"name": "Sweetfish",
+"used": 1,
+"en": [
+"sweetfish"
+],
+"pl": []
+},
+{
+"name": "Tater Tots",
+"used": 1,
+"en": [
+"tater tots"
+],
+"pl": []
+},
+{
+"name": "Thai Chili Paste",
+"used": 1,
+"en": [
+"nam prik pao",
+"thai chile paste",
+"thai chili paste"
+],
+"pl": []
+},
+{
+"name": "Ube",
+"used": 1,
+"en": [
+"ube"
+],
+"pl": []
+},
+{
+"name": "Wild Rice",
+"used": 1,
+"en": [
+"wild rice"
+],
+"pl": [
+"zizania wodna"
+]
+},
+{
+"name": "Yardlong Bean",
+"used": 1,
+"en": [
+"yardlong bean"
+],
+"pl": []
+},
+{
+"name": "Yellowtail",
+"used": 1,
+"en": [
+"hamachi",
+"yellowtail"
+],
+"pl": []
+},
+{
+"name": "Acesulfame",
+"used": 0,
+"en": [
+"ace-k",
+"acesulfame",
+"acesulfame potassium"
+],
+"pl": []
+},
+{
+"name": "Adobo Seasoning",
+"used": 0,
+"en": [
+"adobo",
+"adobo seasoning"
+],
+"pl": []
+},
+{
+"name": "Aspartame",
+"used": 0,
+"en": [
+"aspartame"
+],
+"pl": [
+"aspartam"
+]
+},
+{
+"name": "Bafa (Cape Verdean Seafood Stew)",
+"used": 0,
+"en": [
+"bafa (cape verdean seafood stew)"
+],
+"pl": []
+},
+{
+"name": "Barbecue Sauce",
+"used": 0,
+"en": [
+"barbecue sauce",
+"bbq sauce"
+],
+"pl": [
+"sos barbecue",
+"sos bbq"
+]
+},
+{
+"name": "Bilberry",
+"used": 0,
+"en": [
+"bilberry"
+],
+"pl": []
+},
+{
+"name": "Biscuit",
+"used": 0,
+"en": [
+"biscuit",
+"digestive biscuit"
+],
+"pl": [
+"herbatnik"
+]
+},
+{
+"name": "Blackcurrant",
+"used": 0,
+"en": [
+"blackcurrant"
+],
+"pl": [
+"czarna porzeczka"
+]
+},
+{
+"name": "Blood",
+"used": 0,
+"en": [
+"blood"
+],
+"pl": []
+},
+{
+"name": "Blue Cheese",
+"used": 0,
+"en": [
+"blue",
+"blue cheese"
+],
+"pl": [
+"gorgonzola",
+"ser pleśniowy",
+"ser z niebieską pleśnią"
+]
+},
+{
+"name": "Breadfruit",
+"used": 0,
+"en": [
+"breadfruit"
+],
+"pl": [
+"chlebowiec właściwy"
+]
+},
+{
+"name": "Broccoflower",
+"used": 0,
+"en": [
+"broccoflower",
+"romanesco broccoli"
+],
+"pl": []
+},
+{
+"name": "Broccolini",
+"used": 0,
+"en": [
+"broccolini"
+],
+"pl": []
+},
+{
+"name": "Béchamel Sauce",
+"used": 0,
+"en": [
+"bechamel",
+"bechamel sauce",
+"béchamel",
+"béchamel sauce",
+"white sauce"
+],
+"pl": [
+"beszamel",
+"sos beszamelowy"
+]
+},
+{
+"name": "Cajun Seasoning",
+"used": 0,
+"en": [
+"cajun seasoning",
+"cajun spice",
+"creole seasoning"
+],
+"pl": []
+},
+{
+"name": "Calabaza",
+"used": 0,
+"en": [
+"calabaza",
+"calabaza squash"
+],
+"pl": []
+},
+{
+"name": "Camembert Cheese",
+"used": 0,
+"en": [
+"camembert",
+"camembert cheese"
+],
+"pl": []
+},
+{
+"name": "Caramel",
+"used": 0,
+"en": [
+"caramel",
+"caramel sauce"
+],
+"pl": [
+"kajmak",
+"karmel"
+]
+},
+{
+"name": "Celeriac",
+"used": 0,
+"en": [
+"celeriac"
+],
+"pl": [
+"seler korzeniowy"
+]
+},
+{
+"name": "Chanterelle",
+"used": 0,
+"en": [
+"chanterelle"
+],
+"pl": [
+"pieprznik jadalny (kurka)"
+]
+},
+{
+"name": "Cherimoya",
+"used": 0,
+"en": [
+"cherimoya",
+"custard apple",
+"sherbet fruit"
+],
+"pl": [
+"czerymoja"
+]
+},
+{
+"name": "Chokeberry",
+"used": 0,
+"en": [
+"chokeberry"
+],
+"pl": []
+},
+{
+"name": "Cloudberry",
+"used": 0,
+"en": [
+"cloudberry"
+],
+"pl": []
+},
+{
+"name": "Coconut Milk",
+"used": 0,
+"en": [
+"coconut cream",
+"coconut milk"
+],
+"pl": [
+"mleczko kokosowe",
+"mleko kokosowe"
+]
+},
+{
+"name": "Cola",
+"used": 0,
+"en": [
+"coke",
+"cola"
+],
+"pl": [
+"coca-cola",
+"cola"
+]
+},
+{
+"name": "Conch",
+"used": 0,
+"en": [
+"conch"
+],
+"pl": []
+},
+{
+"name": "Condiments",
+"used": 0,
+"en": [
+"condiments"
+],
+"pl": []
+},
+{
+"name": "Cornbread",
+"used": 0,
+"en": [
+"cornbread"
+],
+"pl": []
+},
+{
+"name": "Cornelian Cherry",
+"used": 0,
+"en": [
+"cornelian cherry"
+],
+"pl": []
+},
+{
+"name": "Court-bouillon",
+"used": 0,
+"en": [
+"court-bouillon"
+],
+"pl": []
+},
+{
+"name": "Croissant",
+"used": 0,
+"en": [
+"croissant"
+],
+"pl": [
+"croissant",
+"rogal",
+"rogalik"
+]
+},
+{
+"name": "Crème de Menthe",
+"used": 0,
+"en": [
+"crème de menthe"
+],
+"pl": []
+},
+{
+"name": "Cumian",
+"used": 0,
+"en": [
+"cumian"
+],
+"pl": []
+},
+{
+"name": "Currant",
+"used": 0,
+"en": [
+"currant"
+],
+"pl": [
+"porzeczka"
+]
+},
+{
+"name": "Curry Paste",
+"used": 0,
+"en": [
+"curry paste",
+"green curry paste",
+"red curry paste",
+"thai curry paste"
+],
+"pl": [
+"czerwona pasta curry",
+"pasta curry",
+"zielona pasta curry"
+]
+},
+{
+"name": "Dairy",
+"used": 0,
+"en": [
+"dairy",
+"dairy product"
+],
+"pl": [
+"nabiał"
+]
+},
+{
+"name": "Dandelion",
+"used": 0,
+"en": [
+"dandelion"
+],
+"pl": [
+"mniszek pospolity"
+]
+},
+{
+"name": "Dashi",
+"used": 0,
+"en": [
+"dashi"
+],
+"pl": []
+},
+{
+"name": "Dog",
+"used": 0,
+"en": [],
+"pl": []
+},
+{
+"name": "Dulse",
+"used": 0,
+"en": [
+"dulse"
+],
+"pl": []
+},
+{
+"name": "Dumpling Wrapper",
+"used": 0,
+"en": [
+"dumpling wrapper",
+"gyoza wrapper",
+"wonton wrapper"
+],
+"pl": []
+},
+{
+"name": "Editan",
+"used": 0,
+"en": [
+"editan"
+],
+"pl": []
+},
+{
+"name": "Eel Sauce",
+"used": 0,
+"en": [
+"eel sauce"
+],
+"pl": []
+},
+{
+"name": "Erythritol",
+"used": 0,
+"en": [
+"erythritol"
+],
+"pl": []
+},
+{
+"name": "Feijoa",
+"used": 0,
+"en": [
+"feijoa"
+],
+"pl": []
+},
+{
+"name": "Foie Gras",
+"used": 0,
+"en": [
+"foie gras"
+],
+"pl": [
+"pasztet strasburski"
+]
+},
+{
+"name": "Fonio",
+"used": 0,
+"en": [
+"fonio"
+],
+"pl": []
+},
+{
+"name": "French Fries",
+"used": 0,
+"en": [
+"chips",
+"french fries",
+"fries"
+],
+"pl": [
+"frytki"
+]
+},
+{
+"name": "Gem Squash",
+"used": 0,
+"en": [
+"gem squash"
+],
+"pl": []
+},
+{
+"name": "Genger",
+"used": 0,
+"en": [
+"genger"
+],
+"pl": []
+},
+{
+"name": "Gin",
+"used": 0,
+"en": [
+"gin"
+],
+"pl": [
+"gin"
+]
+},
+{
+"name": "Glass Noodle",
+"used": 0,
+"en": [
+"cellophane noodle",
+"glass noodle"
+],
+"pl": []
+},
+{
+"name": "Goat Cheese",
+"used": 0,
+"en": [
+"goat cheese",
+"goats cheese"
+],
+"pl": [
+"kozi ser",
+"ser kozi"
+]
+},
+{
+"name": "Gooseberry",
+"used": 0,
+"en": [
+"gooseberry"
+],
+"pl": []
+},
+{
+"name": "Graham Flour",
+"used": 0,
+"en": [
+"graham flour"
+],
+"pl": []
+},
+{
+"name": "Grains of Selim",
+"used": 0,
+"en": [
+"grains of selim",
+"uda seed"
+],
+"pl": []
+},
+{
+"name": "Guacamole",
+"used": 0,
+"en": [
+"guacamole"
+],
+"pl": [
+"guacamole"
+]
+},
+{
+"name": "Guinea Pig",
+"used": 0,
+"en": [
+"guinea pig"
+],
+"pl": []
+},
+{
+"name": "Hagfish",
+"used": 0,
+"en": [
+"hagfish"
+],
+"pl": []
+},
+{
+"name": "Halibut",
+"used": 0,
+"en": [
+"halibut"
+],
+"pl": [
+"halibut"
+]
+},
+{
+"name": "Halloumi Cheese",
+"used": 0,
+"en": [
+"halloumi",
+"halloumi cheese"
+],
+"pl": [
+"halloumi"
+]
+},
+{
+"name": "Heart of Palm",
+"used": 0,
+"en": [
+"heart of palm"
+],
+"pl": []
+},
+{
+"name": "Ho Fun",
+"used": 0,
+"en": [
+"ho fun"
+],
+"pl": []
+},
+{
+"name": "Hollandaise Sauce",
+"used": 0,
+"en": [
+"hollandaise",
+"hollandaise sauce"
+],
+"pl": [
+"sos holenderski"
+]
+},
+{
+"name": "Horned Melon",
+"used": 0,
+"en": [
+"african horned melon",
+"horned melon",
+"kiwano melon"
+],
+"pl": []
+},
+{
+"name": "Huacatay",
+"used": 0,
+"en": [
+"huacatay",
+"peruvian black mint"
+],
+"pl": []
+},
+{
+"name": "Hyssop",
+"used": 0,
+"en": [
+"hyssop"
+],
+"pl": []
+},
+{
+"name": "Ice",
+"used": 0,
+"en": [
+"crushed ice",
+"ice",
+"ice cube",
+"shaved ice"
+],
+"pl": [
+"kostki lodu",
+"lód"
+]
+},
+{
+"name": "Isomalt",
+"used": 0,
+"en": [
+"isomalt"
+],
+"pl": [
+"izomalt"
+]
+},
+{
+"name": "Italian Seasoning",
+"used": 0,
+"en": [
+"italian seasoning",
+"mixed italian herbs"
+],
+"pl": [
+"przyprawa włoska",
+"zioła włoskie"
+]
+},
+{
+"name": "Ivy gourd",
+"used": 0,
+"en": [
+"ivy gourd",
+"kundru",
+"scarlet gourd",
+"tindora"
+],
+"pl": [
+"coccinia grandis"
+]
+},
+{
+"name": "Jjolmyeon Noodle",
+"used": 0,
+"en": [
+"jjolmyeon noodle"
+],
+"pl": []
+},
+{
+"name": "Kangaroo",
+"used": 0,
+"en": [
+"kangaroo"
+],
+"pl": [
+"kangurowate"
+]
+},
+{
+"name": "Kasha",
+"used": 0,
+"en": [
+"kasha"
+],
+"pl": []
+},
+{
+"name": "Kielbasa",
+"used": 0,
+"en": [
+"kielbasa"
+],
+"pl": []
+},
+{
+"name": "Kumquat",
+"used": 0,
+"en": [
+"kumquat"
+],
+"pl": []
+},
+{
+"name": "Lagos Spinach",
+"used": 0,
+"en": [
+"lagos spinach"
+],
+"pl": []
+},
+{
+"name": "Longan",
+"used": 0,
+"en": [
+"longan"
+],
+"pl": []
+},
+{
+"name": "Lox",
+"used": 0,
+"en": [
+"lox"
+],
+"pl": []
+},
+{
+"name": "Lychee",
+"used": 0,
+"en": [
+"lychee"
+],
+"pl": []
+},
+{
+"name": "Mahogany Seed",
+"used": 0,
+"en": [
+"akparata",
+"mahogany seed"
+],
+"pl": []
+},
+{
+"name": "Malabar Spinach",
+"used": 0,
+"en": [
+"amunututu",
+"malabar spinach"
+],
+"pl": []
+},
+{
+"name": "Marugbo",
+"used": 0,
+"en": [
+"eweta",
+"marugbo"
+],
+"pl": []
+},
+{
+"name": "Medlar",
+"used": 0,
+"en": [
+"medlar"
+],
+"pl": []
+},
+{
+"name": "Melon",
+"used": 0,
+"en": [
+"cantaloupe",
+"casaba melon",
+"christmas melon",
+"crenshaw melon",
+"honeydew",
+"honeydew melon",
+"melon",
+"musk melon",
+"persian melon",
+"santa claus melon",
+"sharlyn melon"
+],
+"pl": []
+},
+{
+"name": "Modified Food Starch",
+"used": 0,
+"en": [
+"modified food starch"
+],
+"pl": []
+},
+{
+"name": "Muenster Cheese",
+"used": 0,
+"en": [
+"muenster",
+"muenster cheese"
+],
+"pl": [
+"munster"
+]
+},
+{
+"name": "Mustard Oil",
+"used": 0,
+"en": [
+"mustard oil"
+],
+"pl": []
+},
+{
+"name": "Nopales",
+"used": 0,
+"en": [
+"cactus pad",
+"cactus paddle",
+"cactus paddles",
+"cactus pads",
+"edible cactus",
+"nopales",
+"nopalitos"
+],
+"pl": []
+},
+{
+"name": "Ogbono",
+"used": 0,
+"en": [
+"ogbono"
+],
+"pl": []
+},
+{
+"name": "Okpehe",
+"used": 0,
+"en": [
+"gbaaye",
+"okpehe"
+],
+"pl": []
+},
+{
+"name": "Organ Meat",
+"used": 0,
+"en": [
+"offal",
+"organ meat"
+],
+"pl": []
+},
+{
+"name": "Palm Kernel Oil",
+"used": 0,
+"en": [
+"palm kernel oil"
+],
+"pl": []
+},
+{
+"name": "Pan Masala",
+"used": 0,
+"en": [
+"pan masala"
+],
+"pl": []
+},
+{
+"name": "Pepino",
+"used": 0,
+"en": [
+"pepino"
+],
+"pl": []
+},
+{
+"name": "Perry",
+"used": 0,
+"en": [
+"perry"
+],
+"pl": []
+},
+{
+"name": "Persimmon",
+"used": 0,
+"en": [
+"persimmon"
+],
+"pl": []
+},
+{
+"name": "Pie Crust",
+"used": 0,
+"en": [
+"pastry crust",
+"pastry dough",
+"pastry shell",
+"pie crust",
+"pie dough",
+"pie shell",
+"shortcrust pastry"
+],
+"pl": [
+"ciasto kruche",
+"kruche ciasto"
+]
+},
+{
+"name": "Pita",
+"used": 0,
+"en": [
+"pita"
+],
+"pl": [
+"pita"
+]
+},
+{
+"name": "Pizza Dough",
+"used": 0,
+"en": [
+"pizza base",
+"pizza crust",
+"pizza dough"
+],
+"pl": [
+"ciasto na pizzę",
+"spód do pizzy"
+]
+},
+{
+"name": "Policy/Ingredient template",
+"used": 0,
+"en": [
+"policy/ingredient template"
+],
+"pl": []
+},
+{
+"name": "Pomelo",
+"used": 0,
+"en": [
+"pomelo",
+"pummelo"
+],
+"pl": []
+},
+{
+"name": "Popcorn",
+"used": 0,
+"en": [
+"popcorn",
+"popcorn kernel"
+],
+"pl": [
+"popcorn"
+]
+},
+{
+"name": "Potato Chip",
+"used": 0,
+"en": [],
+"pl": []
+},
+{
+"name": "Potato Chips",
+"used": 0,
+"en": [
+"crisps",
+"potato chip",
+"potato chips"
+],
+"pl": [
+"chipsy"
+]
+},
+{
+"name": "Pumpkin Pie Spice",
+"used": 0,
+"en": [
+"pumpkin pie spice"
+],
+"pl": []
+},
+{
+"name": "Pumpkin Soufflé Casserole",
+"used": 0,
+"en": [
+"pumpkin soufflé casserole"
+],
+"pl": []
+},
+{
+"name": "Rambutan",
+"used": 0,
+"en": [
+"rambutan"
+],
+"pl": []
+},
+{
+"name": "Ras el Hanout",
+"used": 0,
+"en": [
+"ras el hanout"
+],
+"pl": []
+},
+{
+"name": "Red Leicester Cheese",
+"used": 0,
+"en": [
+"red leicester",
+"red leicester cheese"
+],
+"pl": []
+},
+{
+"name": "Rennet",
+"used": 0,
+"en": [
+"rennet"
+],
+"pl": []
+},
+{
+"name": "Runner Bean",
+"used": 0,
+"en": [
+"runner bean"
+],
+"pl": []
+},
+{
+"name": "Salad Dressing",
+"used": 0,
+"en": [
+"italian dressing",
+"ranch dressing",
+"salad dressing",
+"vinaigrette"
+],
+"pl": [
+"sos do sałatki",
+"winegret"
+]
+},
+{
+"name": "Salsify",
+"used": 0,
+"en": [
+"salsify",
+"scorzonera"
+],
+"pl": []
+},
+{
+"name": "Sapote",
+"used": 0,
+"en": [
+"sapote"
+],
+"pl": []
+},
+{
+"name": "Savoy Cabbage",
+"used": 0,
+"en": [
+"savoy cabbage"
+],
+"pl": [
+"kapusta włoska"
+]
+},
+{
+"name": "Sea Cucumber",
+"used": 0,
+"en": [
+"sea cucumber"
+],
+"pl": []
+},
+{
+"name": "Shirataki",
+"used": 0,
+"en": [
+"shirataki"
+],
+"pl": []
+},
+{
+"name": "Skate",
+"used": 0,
+"en": [
+"skate"
+],
+"pl": []
+},
+{
+"name": "Smoke Wood Chips",
+"used": 0,
+"en": [
+"hickory chips",
+"mesquite chips",
+"smoke wood chips",
+"wood chips"
+],
+"pl": []
+},
+{
+"name": "Snoek",
+"used": 0,
+"en": [
+"snoek"
+],
+"pl": []
+},
+{
+"name": "Somen",
+"used": 0,
+"en": [
+"somen"
+],
+"pl": []
+},
+{
+"name": "Spaghetti Squash",
+"used": 0,
+"en": [
+"spaghetti squash"
+],
+"pl": []
+},
+{
+"name": "Star Fruit",
+"used": 0,
+"en": [
+"star fruit"
+],
+"pl": []
+},
+{
+"name": "Stinging Nettle",
+"used": 0,
+"en": [
+"stinging nettle"
+],
+"pl": []
+},
+{
+"name": "Stomach Sweetbread",
+"used": 0,
+"en": [
+"stomach sweetbread"
+],
+"pl": []
+},
+{
+"name": "Strutto",
+"used": 0,
+"en": [
+"strutto"
+],
+"pl": []
+},
+{
+"name": "Sugarcane",
+"used": 0,
+"en": [
+"sugarcane"
+],
+"pl": []
+},
+{
+"name": "Sulfur Dioxide",
+"used": 0,
+"en": [
+"sulfur dioxide",
+"sulphur dioxide"
+],
+"pl": []
+},
+{
+"name": "Sunchoke",
+"used": 0,
+"en": [
+"jerusalem artichoke",
+"sunchoke"
+],
+"pl": []
+},
+{
+"name": "Sunflower Seed",
+"used": 0,
+"en": [
+"sunflower seed"
+],
+"pl": [
+"pestki słonecznika",
+"słonecznik"
+]
+},
+{
+"name": "Sweetbread",
+"used": 0,
+"en": [
+"neck sweetbread",
+"sweetbread"
+],
+"pl": []
+},
+{
+"name": "Sweetbread II",
+"used": 0,
+"en": [
+"sweetbread ii"
+],
+"pl": []
+},
+{
+"name": "Taco Seasoning",
+"used": 0,
+"en": [
+"taco seasoning"
+],
+"pl": []
+},
+{
+"name": "Tallow",
+"used": 0,
+"en": [
+"tallow"
+],
+"pl": []
+},
+{
+"name": "Tamarillo",
+"used": 0,
+"en": [
+"tamarillo"
+],
+"pl": []
+},
+{
+"name": "Teriyaki Sauce",
+"used": 0,
+"en": [
+"teriyaki",
+"teriyaki sauce"
+],
+"pl": [
+"sos teriyaki",
+"teriyaki"
+]
+},
+{
+"name": "The Trinity",
+"used": 0,
+"en": [
+"the trinity"
+],
+"pl": []
+},
+{
+"name": "Tigernut",
+"used": 0,
+"en": [
+"tigernut"
+],
+"pl": [
+"cibora jadalna"
+]
+},
+{
+"name": "Tomato Sauce",
+"used": 0,
+"en": [
+"marinara",
+"pasta sauce",
+"tomato sauce"
+],
+"pl": [
+"sos do makaronu",
+"sos pomidorowy"
+]
+},
+{
+"name": "Triticale",
+"used": 0,
+"en": [
+"triticale"
+],
+"pl": [
+"pszenżyto"
+]
+},
+{
+"name": "Ugli Fruit",
+"used": 0,
+"en": [
+"ugli fruit"
+],
+"pl": []
+},
+{
+"name": "Ujuju",
+"used": 0,
+"en": [
+"ujuju"
+],
+"pl": []
+},
+{
+"name": "Uma Leaf",
+"used": 0,
+"en": [
+"uma leaf"
+],
+"pl": []
+},
+{
+"name": "Wax Apple",
+"used": 0,
+"en": [
+"wax apple"
+],
+"pl": [
+"czapetka samarangijska"
+]
+},
+{
+"name": "Wensleydale Cheese",
+"used": 0,
+"en": [
+"wensleydale",
+"wensleydale cheese"
+],
+"pl": [
+"wensleydale"
+]
+},
+{
+"name": "Whiskey",
+"used": 0,
+"en": [
+"whiskey",
+"whisky"
+],
+"pl": [
+"whisky"
+]
+},
+{
+"name": "White Bulgarian cheese",
+"used": 0,
+"en": [
+"white bulgarian cheese"
+],
+"pl": []
+},
+{
+"name": "Yu Choy",
+"used": 0,
+"en": [
+"choy sum",
+"edible rape",
+"green choy sum",
+"white choy sum",
+"yu choy"
+],
+"pl": []
+}
+]

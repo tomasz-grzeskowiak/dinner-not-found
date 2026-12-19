@@ -1,0 +1,360 @@
+[
+ {
+  "id": 1,
+  "lang": "en",
+  "text": "eggs milk flour butter",
+  "ok": true,
+  "read_as": "en",
+  "missed": [],
+  "added": [],
+  "unknown": []
+ },
+ {
+  "id": 2,
+  "lang": "en",
+  "text": "So I bought too many peaches and there's also ricotta and some honey",
+  "ok": true,
+  "read_as": "en",
+  "missed": [],
+  "added": [],
+  "unknown": [
+   "bought",
+   "too",
+   "many"
+  ]
+ },
+ {
+  "id": 3,
+  "lang": "en",
+  "text": "Half a pack of bacon, 3 eggs, parmesan, spaghetti",
+  "ok": true,
+  "read_as": "en",
+  "missed": [],
+  "added": [],
+  "unknown": []
+ },
+ {
+  "id": 4,
+  "lang": "en",
+  "text": "cauliflower + curry powder + natural yogurt",
+  "ok": true,
+  "read_as": "en",
+  "missed": [],
+  "added": [],
+  "unknown": [
+   "natural"
+  ]
+ },
+ {
+  "id": 5,
+  "lang": "en",
+  "text": "we have pumpkin, lentils, cumin and no cream",
+  "ok": true,
+  "read_as": "en",
+  "missed": [],
+  "added": [],
+  "unknown": []
+ },
+ {
+  "id": 6,
+  "lang": "en",
+  "text": "A whole chicken, lemons, fresh thyme and baby potatoes",
+  "ok": true,
+  "read_as": "en",
+  "missed": [],
+  "added": [],
+  "unknown": [
+   "baby"
+  ]
+ },
+ {
+  "id": 7,
+  "lang": "en",
+  "text": "asparagus, hollandaise, poached eggs",
+  "ok": false,
+  "read_as": "en",
+  "missed": [
+   "Hollandaise Sauce"
+  ],
+  "added": [],
+  "unknown": [
+   "hollandaise",
+   "poached"
+  ]
+ },
+ {
+  "id": 8,
+  "lang": "en",
+  "text": "tofu, pak choi, ginger and some leftover rice noodles",
+  "ok": false,
+  "read_as": "en",
+  "missed": [
+   "Bok Choy"
+  ],
+  "added": [],
+  "unknown": [
+   "pak",
+   "choi"
+  ]
+ },
+ {
+  "id": 9,
+  "lang": "en",
+  "text": "Is there anything I can do with beetroot and goat cheese?",
+  "ok": true,
+  "read_as": "en",
+  "missed": [],
+  "added": [],
+  "unknown": [
+   "anything"
+  ]
+ },
+ {
+  "id": 10,
+  "lang": "en",
+  "text": "red cabbage, apple, a little red wine vinegar",
+  "ok": true,
+  "read_as": "en",
+  "missed": [],
+  "added": [],
+  "unknown": []
+ },
+ {
+  "id": 11,
+  "lang": "en",
+  "text": "brussel sprouts, chestnuts, pancetta",
+  "ok": true,
+  "read_as": "en",
+  "missed": [],
+  "added": [],
+  "unknown": []
+ },
+ {
+  "id": 12,
+  "lang": "en",
+  "text": "ground pork, cabbage, soy sauce, dumpling wrappers",
+  "ok": false,
+  "read_as": "en",
+  "missed": [
+   "Dumpling Wrapper"
+  ],
+  "added": [],
+  "unknown": [
+   "dumpling",
+   "wrappers"
+  ]
+ },
+ {
+  "id": 13,
+  "lang": "en",
+  "text": "my kids only eat pasta, peas and cheese",
+  "ok": true,
+  "read_as": "en",
+  "missed": [],
+  "added": [],
+  "unknown": [
+   "eat"
+  ]
+ },
+ {
+  "id": 14,
+  "lang": "en",
+  "text": "stale croissants, dark chocolate, cream",
+  "ok": false,
+  "read_as": "en",
+  "missed": [
+   "Croissant"
+  ],
+  "added": [],
+  "unknown": [
+   "croissants"
+  ]
+ },
+ {
+  "id": 15,
+  "lang": "en",
+  "text": "ran out of eggs but I do have bananas, yoghurt and oats",
+  "ok": true,
+  "read_as": "en",
+  "missed": [],
+  "added": [],
+  "unknown": [
+   "ran"
+  ]
+ },
+ {
+  "id": 16,
+  "lang": "pl",
+  "text": "jajka mleko mąka masło",
+  "ok": true,
+  "read_as": "pl",
+  "missed": [],
+  "added": [],
+  "unknown": []
+ },
+ {
+  "id": 17,
+  "lang": "pl",
+  "text": "Kupiłam za dużo śliwek, jest też cynamon i kruszonka",
+  "ok": true,
+  "read_as": "pl",
+  "missed": [],
+  "added": [],
+  "unknown": [
+   "kupiłam",
+   "też",
+   "kruszonka"
+  ]
+ },
+ {
+  "id": 18,
+  "lang": "pl",
+  "text": "makaron, śmietanka 30%, łosoś wędzony, szpinak",
+  "ok": true,
+  "read_as": "pl",
+  "missed": [],
+  "added": [],
+  "unknown": []
+ },
+ {
+  "id": 19,
+  "lang": "pl",
+  "text": "kalafior, bułka tarta i masełko",
+  "ok": false,
+  "read_as": "pl",
+  "missed": [
+   "Butter"
+  ],
+  "added": [],
+  "unknown": [
+   "masełko"
+  ]
+ },
+ {
+  "id": 20,
+  "lang": "pl",
+  "text": "mam dynię, soczewicę i kumin, ale brak śmietany",
+  "ok": true,
+  "read_as": "pl",
+  "missed": [],
+  "added": [],
+  "unknown": []
+ },
+ {
+  "id": 21,
+  "lang": "pl",
+  "text": "cały kurczak, cytryny, tymianek, młode ziemniaki",
+  "ok": true,
+  "read_as": "pl",
+  "missed": [],
+  "added": [],
+  "unknown": [
+   "cały",
+   "młode"
+  ]
+ },
+ {
+  "id": 22,
+  "lang": "pl",
+  "text": "szparagi i jajka, bez boczku",
+  "ok": true,
+  "read_as": "pl",
+  "missed": [],
+  "added": [],
+  "unknown": []
+ },
+ {
+  "id": 23,
+  "lang": "pl",
+  "text": "wołowina na gulasz, cebule, papryka w proszku, kminek",
+  "ok": true,
+  "read_as": "pl",
+  "missed": [],
+  "added": [],
+  "unknown": [
+   "gulasz"
+  ]
+ },
+ {
+  "id": 24,
+  "lang": "pl",
+  "text": "czy z buraków i koziego sera da się coś zrobić",
+  "ok": true,
+  "read_as": "pl",
+  "missed": [],
+  "added": [],
+  "unknown": [
+   "coś"
+  ]
+ },
+ {
+  "id": 25,
+  "lang": "pl",
+  "text": "kapusta kiszona, grzyby suszone, groch",
+  "ok": true,
+  "read_as": "pl",
+  "missed": [],
+  "added": [],
+  "unknown": []
+ },
+ {
+  "id": 26,
+  "lang": "pl",
+  "text": "dwa jabłka, gruszka, garść orzechów włoskich, miód",
+  "ok": true,
+  "read_as": "pl",
+  "missed": [],
+  "added": [],
+  "unknown": []
+ },
+ {
+  "id": 27,
+  "lang": "pl",
+  "text": "mięso mielone wieprzowe, ryż, kapusta, przecier",
+  "ok": false,
+  "read_as": "pl",
+  "missed": [
+   "Tomato Paste"
+  ],
+  "added": [],
+  "unknown": [
+   "wieprzowe",
+   "przecier"
+  ]
+ },
+ {
+  "id": 28,
+  "lang": "pl",
+  "text": "dzieci jedzą tylko makaron z serem i groszek",
+  "ok": true,
+  "read_as": "pl",
+  "missed": [],
+  "added": [],
+  "unknown": [
+   "jedzą"
+  ]
+ },
+ {
+  "id": 29,
+  "lang": "pl",
+  "text": "ugotowałam za dużo kaszy jaglanej, mam też rodzynki i mleko",
+  "ok": true,
+  "read_as": "pl",
+  "missed": [],
+  "added": [],
+  "unknown": [
+   "ugotowałam",
+   "też"
+  ]
+ },
+ {
+  "id": 30,
+  "lang": "pl",
+  "text": "skończyły mi się jajka, ale mam banany, jogurt i płatki owsiane",
+  "ok": true,
+  "read_as": "pl",
+  "missed": [],
+  "added": [],
+  "unknown": []
+ }
+]

@@ -1,0 +1,57 @@
+# "A: B | C" means: if a recipe asks for A, having B or C is good enough. Own judgement, kept short on purpose.
+Flour: Wheat Flour | Whole Wheat Flour
+Wheat Flour: Flour
+Cheese: Cheddar Cheese | Emmental Cheese | Gruyère Cheese | Monterey Jack Cheese | Mozzarella Cheese | Parmesan Cheese | Provolone Cheese | Feta Cheese | Goat Cheese | Blue Cheese | Brie Cheese | Camembert Cheese | Gorgonzola Cheese
+Cheddar Cheese: Cheese | Monterey Jack Cheese | Emmental Cheese
+Monterey Jack Cheese: Cheese | Cheddar Cheese
+Emmental Cheese: Cheese | Gruyère Cheese | Cheddar Cheese
+Gruyère Cheese: Cheese | Emmental Cheese
+Pecorino Romano Cheese: Parmesan Cheese
+Pasta: Spaghetti | Macaroni | Linguine | Vermicelli | Noodle
+Spaghetti: Pasta | Linguine
+Linguine: Pasta | Spaghetti
+Macaroni: Pasta
+Noodle: Pasta | Spaghetti
+Mushroom: Common Mushroom
+Common Mushroom: Mushroom
+Oats: Rolled Oats
+Rolled Oats: Oats
+Meat: Beef | Pork | Lamb and Mutton | Veal | Chicken | Turkey
+Fish: Cod | Salmon | Haddock | Tilapia | Catfish | Mackerel | Trout | Halibut | Hake
+Cod: Haddock | Fish | Hake
+Tilapia: Cod | Fish
+Pulses: Common Bean | Lentil | Chickpea | Pea
+Dal: Lentil
+Broth and Stock: Dehydrated Broth
+Dehydrated Broth: Broth and Stock
+Butter: Clarified Butter | Margarine
+Margarine: Butter
+Clarified Butter: Butter
+Shortening: Butter | Lard
+Sour Cream: Crème Fraiche
+Crème Fraiche: Sour Cream
+Onion: Shallot
+Shallot: Onion
+Chiles: Jalapeño | Habanero | Chile Flakes | Cayenne Pepper
+Jalapeño: Chiles
+Habanero: Chiles
+Chile Flakes: Chiles | Cayenne Pepper | Chili Powder
+Cayenne Pepper: Chile Flakes | Chili Powder
+Squash: Butternut Squash | Pumpkin
+Butternut Squash: Squash | Pumpkin
+Pumpkin: Butternut Squash | Squash
+Pancetta: Bacon
+Vegetable: Carrot | Celery | Broccoli | Cauliflower | Zucchini | Bell Pepper | Green Bean | Pea | Spinach | Cabbage | Leek
+Fruit: Apple | Pear | Banana | Peach | Strawberry | Blueberry | Raspberry | Orange | Plum
+Nuts and Seeds: Almond | Walnut | Hazelnut | Cashew | Pecan | Peanut | Pistachio
+Herbs and Spices: Parsley | Thyme | Basil | Oregano | Rosemary | Dill
+Lemon: Lime
+Lime: Lemon
+Vinegar: Rice Vinegar
+Fruit Preserves: Marmalade
+Nondairy Milk: Milk
+Sugar: Brown Sugar
+Brown Sugar: Sugar
+Cornstarch: Potato Starch
+Potato Starch: Cornstarch
+Orange Juice: Orange

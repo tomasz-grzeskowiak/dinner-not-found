@@ -1,0 +1,10 @@
+Recipe data for "404: Dinner not found"
+
+Recipes marked "wikibooks" come from the Wikibooks Cookbook, https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents
+They were written by its contributors and are available under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Changes: wiki markup, pictures and footnotes were removed, and each ingredient line got a standard name.
+Each recipe carries the address of its original page, where the history lists its authors.
+
+Recipes marked "public-domain" come from Public Domain Recipes, https://github.com/ronaldl29/public-domain-recipes (Unlicense).
+
+The data files as a whole are available under CC BY-SA 4.0.
