@@ -19,7 +19,7 @@ One dish invented by AI for the visitor's own fridge, checked by a program and l
 |---|---|
 | What everybody sees | Saved cards, dealt ahead of time by the AI in Chrome and labelled "Dealt earlier". They work in every browser and on a phone |
 | Live cards | An extra for visitors whose Chrome has the model (Prompt API, Gemini Nano). No server, no key, the fridge never leaves the computer |
-| When it appears | After a click on "Deal the wild card", below the real recipes. Never mixed with them |
+| When it appears | After a click on "Deal the wild card", below the real recipes. It opens in the place of a recipe, never mixed with them |
 | Style | Serious and cookable |
 | Cooking the dishes | Maybe later. A place for a "Cooked once" note is prepared, the site does not wait for it |
 
@@ -27,7 +27,7 @@ One dish invented by AI for the visitor's own fridge, checked by a program and l
 
 Chrome 148 or newer on a computer (Windows, macOS, Linux, Chromebook Plus), 22 GB of free disk space, and either more than 4 GB of graphics memory or 16 GB of RAM ([Chrome docs](https://developer.chrome.com/docs/ai/prompt-api)). It does not work on phones, and Firefox and Safari do not have it. That is why the saved cards come first: many visitors would otherwise see nothing.
 
-- **Chrome has the model**: one click deals a card
+- **Chrome has the model**: the saved card opens at once, and one more click invents a new one
 - **Chrome can download it**: the page first says that the download is several GB, and starts only after a second click
 - **Any other browser**: the page says so in one sentence and shows only the saved cards
 
@@ -47,9 +47,11 @@ Polish input works, because ingredients are turned into English names before the
 - Raw meat, fish and eggs go through a step with heat
 - The dish is not a real recipe again: the same ingredients under a similar name. The closest real recipe is linked on the card
 
-Safe cooking temperatures are fixed text from [foodsafety.gov](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures), never written by the model. The card also says what a program cannot check: taste.
+Safe cooking temperatures are fixed text from the [FDA](https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling), never written by the model. The card also says what a program cannot check: taste.
 
 Why a form: a simple check of free text rejected 354 of 500 real recipes from this book, because "serve with rice" names food that is not on the list, and "mix all ingredients" names none.
+
+Changed during practice: filling in the form took the model 31 to 111 s. It now writes a short text with fixed lines, and the program turns that into the form.
 
 ### Trial before building
 
@@ -67,10 +69,10 @@ If it fails: the AI writes about 40 dish patterns ahead of time ("vegetable + eg
 ### Steps
 
 1. The check and its 20 planted mistakes: done, `node trial/wild/check.ts`
-2. Trial with the model: 30 fridges, result in `TRIAL.md`. Not run yet. `node trial/wild/run.ts practice`, then `trial`, with http://localhost:5193/ open in Chrome
-3. The saved cards on the page
-4. Live cards: download question, waiting, blank card. Only if the trial passes
-5. Tests, README, publishing
+2. Trial with the model: done. First trial: 20 of 30, limit 24 not reached. Second trial with a corrected check and 30 new fridges: 25 of 30, limit reached, see [TRIAL.md](TRIAL.md)
+3. The saved cards on the page: done, 45 cards, `node scripts/build-cards.ts`
+4. Live cards: done, with the download question, waiting and the blank card. Checked in a real Chrome with `node trial/wild/live.ts`
+5. Tests and README: done
 
 Left out on purpose: other browsers' models, a server with a paid model, more recipes.
 

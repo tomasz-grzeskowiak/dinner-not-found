@@ -48,3 +48,120 @@ node trial/coverage.ts
 First-run results, with the first version of the parser and the dictionary, are in `trial/first/`.
 
 The model is not part of the project. To repeat its runs, install `@huggingface/transformers`, put `multilingual-e5-small` in `models/`, and run `node trial/run_model.ts 0.93 trial/fresh.json`.
+
+# Wild card, first trial: result (19 December 2026)
+
+**Question:** can the AI built into Chrome invent one serious dish from your fridge, and can a program tell a good one from a bad one?
+
+**Answer: not yet. 20 of 30 fridges got a dish that passed the check within two tries. The limit was 24.** The speed is good enough, and most rejections were mistakes of the check, not of the AI.
+
+| Limit, written before the trial | Result | |
+|---|---|---|
+| The check catches all 20 planted mistakes | 20 of 20 | reached |
+| At least 24 of 30 fridges get a dish that passes | **20 of 30** | **not reached** |
+| At most 3 passed dishes have a mistake that would spoil them | 2 found by reading all 20 | reached |
+
+| Fridges | Passed | On the first try |
+|---|---|---|
+| Easy | 5 of 10 | 4 |
+| Ordinary | 7 of 10 | 6 |
+| Awkward | 8 of 10 | 6 |
+
+**Waiting time:** 7.9 s for a typical answer, 21.5 s for the slowest. With the second try, 12.4 s for a typical fridge and 32 s for the slowest. Measured in Chrome 159 on one laptop with an RTX 4070 graphics card. Other computers were not measured.
+
+## The 10 rejected dishes
+
+**Seven were rejected by mistake.** Reading them showed nothing that would spoil the dish:
+
+- "Mince the garlic" was read as minced meat (2 dishes)
+- "the chicken should reach 74°C inside" was read as the oven temperature (2)
+- "stir until a smooth cream forms" was read as the ingredient cream (1)
+- "½ tsp" was read as no amount, although "1/2" works (1)
+- "5 minutes, until cooked through. Add the corn, 3-4 minutes more" counted only the last minutes (1)
+
+**Three had a real mistake:** raw egg in a cold cream sauce, coconut milk made from a coconut, and sugar that is listed but never used.
+
+Counting those seven as passed would give 27, but that is not a result: it is known only after seeing these 30 fridges.
+
+## Mistakes the check let through
+
+- **Mackerel and Cucumber Salad:** the mackerel is never cooked. Mackerel was missing from the list of foods that need heat.
+- **Tuna and Bean Salad:** the beans are rinsed and drained, but never reach the bowl. The check does not look for that.
+
+One more is on the edge: the Lentil and Sausage Bowl lists 100 ml of water, but tells you to cover the lentils by 2 cm. Counting it would make 3, still within the limit.
+
+## What changed during practice
+
+On 8 separate practice fridges, before the first run on the 30:
+
+- The model first filled in a fixed form, which took 31 to 111 s per answer. Now it writes a short plain text and the program reads it.
+- Several rules were loosened because they rejected good dishes. After each change the check still caught 20 of 20 planted mistakes.
+
+## Limits of this trial
+
+- The dishes were read, not cooked. The fridges, the check and the reading all come from the same author.
+- The fridges were written before any model run (`trial/wild/fridges.sha256`). The trial ran once, and `trial.json` records which versions of the prompt and the check it used.
+- These 30 fridges are now known. A better check needs 30 new ones, see the second trial below. **The result of this trial is 20 of 30.**
+
+## Repeat it
+
+```
+node trial/wild/check.ts
+node trial/wild/recheck.ts trial.json trial2.json
+node trial/wild/run.ts practice
+```
+
+The last one needs desktop Chrome with its built-in model, and http://localhost:5193/ open.
+
+# Wild card, second trial: result (19 December 2026)
+
+**Question:** does the same AI reach the limits when the check makes fewer mistakes?
+
+**Answer: yes. 25 of 30 new fridges got a dish that passed the check within two tries. The limit was 24.**
+
+The instructions for the AI and the limits stayed the same. Only the check changed.
+
+| Limit, the same as in the first trial | First trial | Second trial | |
+|---|---|---|---|
+| The check catches all 20 planted mistakes | 20 of 20 | 20 of 20, and 12 of 12 new ones | reached |
+| At least 24 of 30 fridges get a dish that passes | 20 of 30 | **25 of 30** | **reached** |
+| At most 3 passed dishes have a mistake that would spoil them | 2 | 2 found by reading all 25 | reached |
+
+| Fridges | Passed | On the first try |
+|---|---|---|
+| Easy | 8 of 10 | 7 |
+| Ordinary | 9 of 10 | 6 |
+| Awkward | 8 of 10 | 7 |
+
+**Waiting time:** 6.9 s for a typical answer, 27.3 s for the slowest. With the second try, 11.1 s for a typical fridge and 32.9 s for the slowest. Same laptop and the same Chrome as before.
+
+## What changed in the check
+
+- The wrong rejections listed above were fixed, for example "mince" and the temperature inside the meat.
+- More foods need heat: mackerel, sardine, herring and other fish, but also quinoa, barley and eggplant. Canned, smoked or cooked food is let through if the ingredient list says so.
+- Two new rules: food that is prepared but never added to the dish, and too little water for rice or lentils.
+- 6 good and 12 broken dishes were added to `check.ts`, written as plain text. All 18 are judged correctly.
+
+## The 5 rejected dishes
+
+- **Wrongly rejected, 2:** a pork roast, because the program did not see that the potatoes are in the same dish, and a sardine salad, because the word "tin" was in a step and not in the ingredient list.
+- **Rightly rejected, 2:** an egg stirred into a sauce off the heat, and herring that is neither cooked nor called canned.
+- **A small thing, 1:** oil that is listed but never used.
+
+## Mistakes the check let through
+
+- **Duck and Cherry Barley Bowl:** 20 minutes and 200 ml of water are too little for 100 g of barley. It would stay hard.
+- **Rhubarb and Pork with Oats:** 300 g of rhubarb with nothing sweet. It would be very sour.
+
+Smaller things, not counted: 200 ml of water makes 100 g of couscous too wet, and many dishes use two kinds of oil for no reason.
+
+## Limits of this trial
+
+- The result is one dish above the limit. With other fridges it could be a little lower or higher.
+- The new fridges were written down before the check was changed (`trial/wild/fridges2.sha256`), but by the same author, who knew them while changing it. Fridges from other people would be a fairer test.
+- The dishes were read, not cooked.
+- It ran once, on one laptop. **The result of this trial is 25 of 30.**
+
+## After the trial
+
+Four rules changed before the cards went on the page: the two wrong rejections above are fixed, barley now needs 25 minutes, and "cook the rice according to package directions" counts as cooked. The check now passes 9 of 9 good and catches 15 of 15 broken plain texts. The versions used in the two trials are kept in `trial/wild/versions/`.

@@ -1,0 +1,38 @@
+{
+ "easy": [
+  ["Chicken", "Tomato", "Onion", "Pasta", "Basil"],
+  ["Egg", "Spinach", "Butter", "Bread"],
+  ["Beef", "Potato", "Onion", "Carrot", "Celery"],
+  ["Salmon", "Rice", "Broccoli", "Soy Sauce"],
+  ["Zucchini", "Garlic", "Spaghetti", "Parmesan Cheese"],
+  ["Ham", "Egg", "Cheddar Cheese", "Milk", "Flour"],
+  ["Pork", "Apple", "Onion", "Potato", "Mustard"],
+  ["Mushroom", "Rice", "Onion", "Butter", "Parmesan Cheese"],
+  ["Banana", "Egg", "Milk", "Oats", "Cinnamon"],
+  ["Chicken", "Yogurt", "Cucumber", "Rice", "Garlic"]
+ ],
+ "ordinary": [
+  ["Chickpea", "Eggplant", "Yogurt", "Lemon"],
+  ["Bacon", "Cabbage", "Apple", "Potato"],
+  ["Trout", "Potato", "Green Bean", "Butter"],
+  ["Lentil", "Tomato", "Spinach", "Feta Cheese"],
+  ["Sausage", "Bell Pepper", "Corn", "Rice"],
+  ["Cauliflower", "Cheddar Cheese", "Milk", "Flour"],
+  ["Leek", "Egg", "Potato", "Goat Cheese"],
+  ["Turkey", "Carrot", "Noodle", "Ginger"],
+  ["Shrimp", "Avocado", "Lime", "Tortilla"],
+  ["Lamb and Mutton", "Couscous", "Mint", "Tomato"]
+ ],
+ "awkward": [
+  ["Sardine", "Orange", "Fennel"],
+  ["Parsnip"],
+  ["Duck", "Cherry", "Barley"],
+  ["Kale", "Peach", "Walnut"],
+  ["Turnip", "Blue Cheese"],
+  ["Herring", "Beet", "Apple"],
+  ["Rhubarb", "Pork", "Oats"],
+  ["Pineapple", "Tofu", "Quinoa"],
+  ["Brussels Sprout", "Grape", "Bacon"],
+  ["Celery", "Raisin", "Cottage Cheese"]
+ ]
+}
