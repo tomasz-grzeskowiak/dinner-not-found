@@ -1,0 +1,631 @@
+# The saved wild cards in Polish, in the order of public/data/cards.json. Translated by hand from the English text: same ingredients, amounts and steps.
+#0 Zucchini & Feta Frittata
+Frittata z cukinią i fetą
+- Jajka: 4
+- Cukinia: 200 g
+- Feta: 80 g
+- Sól: 1 szczypta
+- Pieprz: 1/4 łyżeczki
+- Olej: 1 łyżka
+1. Zetrzyj cukinię na tarce.
+2. Pokrusz fetę.
+3. Roztrzep jajka z solą i pieprzem.
+4. Rozgrzej olej na patelni nieprzywierającej na średnim ogniu. Dodaj startą cukinię i smaż 5 minut, aż zmięknie.
+5. Wlej jajka na cukinię. Posyp pokruszoną fetą. Smaż 5–7 minut, aż frittata się zetnie.
+#1 Simple Chicken and Rice Pilaf
+Prosty pilaw z kurczakiem
+- Kurczak: 300 g
+- Ryż: 150 g
+- Cebula: 1/2 średniej
+- Sól: szczypta
+- Pieprz: szczypta
+- Oliwa: 1 łyżka
+- Woda: 300 ml
+1. Drobno posiekaj cebulę.
+2. Rozgrzej łyżkę oliwy na patelni na średnim ogniu. Dodaj cebulę i smaż około 3–4 minut, aż zmięknie.
+3. Dodaj kawałki kurczaka, dopraw solą i pieprzem. Smaż, aż lekko się zrumienią ze wszystkich stron.
+4. Wsyp ryż i wymieszaj, żeby pokrył się oliwą i cebulą. Wlej 300 ml wody. Zagotuj, zmniejsz ogień do małego, przykryj i duś 15–20 minut, aż ryż będzie ugotowany, a płyn się wchłonie.
+#2 Simple Baked Salmon with Potato and Dill
+Prosty pieczony łosoś z ziemniakami i koperkiem
+- Łosoś: 2 filety po 150 g
+- Ziemniaki: 2 średnie (około 300 g)
+- Koperek: 2 łyżki świeżego, posiekanego
+- Śmietana: 4 łyżki
+- Sól: szczypta
+- Pieprz: szczypta
+- Olej: 1 łyżka
+1. Rozgrzej piekarnik do 200°C. Obierz ziemniaki i pokrój w kostkę o boku 1 cm. Wymieszaj z łyżką oleju, solą i pieprzem. Rozłóż na blasze.
+2. Połóż filety łososia na ziemniakach. Dopraw łososia solą i pieprzem.
+3. Piecz 15–20 minut, aż łosoś będzie upieczony w środku i łatwo rozdzieli się widelcem, a ziemniaki będą miękkie.
+4. Wymieszaj śmietanę z koperkiem.
+5. Polej upieczonego łososia i ziemniaki śmietaną z koperkiem.
+#3 Lentil and Vegetable Soup for Two
+Zupa z soczewicy i warzyw dla dwojga
+- Soczewica: 100 g
+- Marchewka: 50 g
+- Seler naciowy: 50 g
+- Bulion: 500 ml
+- Sól: 1/2 łyżeczki
+- Pieprz: szczypta
+- Olej: 1 łyżka
+1. Pokrój marchewkę i seler w drobną kostkę. Rozgrzej olej w garnku na średnim ogniu.
+2. Dodaj marchewkę i seler do garnka i smaż, aż lekko zmiękną.
+3. Dodaj soczewicę i bulion. Zagotuj, zmniejsz ogień i gotuj 20 minut, aż soczewica będzie miękka.
+4. Dopraw do smaku solą i pieprzem. Podawaj na ciepło.
+#4 Pear and Cheddar Salad with Walnut
+Sałatka z gruszką, cheddarem i orzechami włoskimi
+- Gruszka: 1 średnia (około 150 g)
+- Cheddar: 100 g
+- Orzechy włoskie: 30 g
+- Oliwa: 1 łyżka
+- Sól: szczypta
+- Pieprz: szczypta
+1. Pokrój gruszkę w małe kawałki na jeden kęs.
+2. Pokrój cheddar w małe kawałki.
+3. Grubo posiekaj orzechy.
+4. Wymieszaj w misce gruszkę, cheddar i orzechy. Dopraw solą i pieprzem.
+5. Skrop oliwą. Delikatnie wymieszaj.
+#5 Chickpea and Spinach Curry
+Curry z ciecierzycą i szpinakiem
+- Ciecierzyca: 400 g
+- Szpinak: 200 g
+- Pomidory: 200 g
+- Kmin rzymski: 1 łyżeczka
+- Sól: 1/2 łyżeczki
+- Olej: 1 łyżka
+- Oliwa: 1 łyżeczka
+- Woda: 50 ml
+- Pieprz: szczypta
+1. Rozgrzej olej na patelni na średnim ogniu. Dodaj kmin i smaż 30 sekund, aż zacznie pachnieć.
+2. Dodaj ciecierzycę i pokrojone w kostkę pomidory. Dobrze wymieszaj. Dodaj wodę, sól i pieprz. Doprowadź do lekkiego wrzenia.
+3. Dodaj szpinak i mieszaj, aż zwiędnie.
+4. Przed podaniem skrop oliwą.
+#6 Simple Potato and Cheddar Hash
+Proste smażone ziemniaki z cheddarem
+- Jajka: 2 sztuki
+- Ziemniaki: 200 g
+- Cebula: 50 g
+- Cheddar: 50 g
+- Sól: szczypta
+- Pieprz: szczypta
+- Olej: 1 łyżka
+- Oliwa: 1 łyżka
+1. Obierz ziemniaki i cebulę. Pokrój ziemniaki w drobną kostkę (około 1 cm), a cebulę w cienkie plasterki.
+2. Rozgrzej olej i oliwę na patelni na średnim ogniu. Dodaj ziemniaki i cebulę. Smaż około 8–10 minut, mieszając od czasu do czasu, aż ziemniaki się zrumienią i zmiękną.
+3. Wbij jajka na patelnię z ziemniakami i cebulą. Smaż, delikatnie mieszając, aż jajka zetną się tak, jak lubisz.
+4. Zetrzyj cheddar na wierzch. Dopraw do smaku solą i pieprzem. Podawaj od razu.
+#7 Simple Tomato Pasta
+Prosty makaron z pomidorami
+- Makaron: 160 g
+- Pomidory: 200 g
+- Czosnek: 2 ząbki
+- Bazylia: 10 g
+- Parmezan: 30 g
+- Sól: szczypta
+- Olej: 1 łyżka
+- Oliwa: 1 łyżka
+1. Ugotuj makaron al dente według instrukcji na opakowaniu. Przed odcedzeniem odlej 50 ml wody z makaronu.
+2. Obierz pomidory i pokrój na małe kawałki. Drobno posiekaj czosnek.
+3. Rozgrzej olej i oliwę na patelni na średnim ogniu. Dodaj czosnek i smaż około minuty, aż zacznie pachnieć.
+4. Dodaj pomidory i smaż 5 minut, mieszając od czasu do czasu, aż zmiękną. Dopraw solą.
+5. Dodaj ugotowany makaron do pomidorów z czosnkiem. Wymieszaj. Jeśli sos jest za gęsty, dolej trochę odlanej wody z makaronu.
+6. Wmieszaj bazylię i parmezan. Podawaj od razu.
+#8 Roasted Chicken and Potatoes with Thyme
+Pieczony kurczak z ziemniakami i tymiankiem
+- Kurczak: 400 g (pierś lub uda)
+- Ziemniaki: 300 g
+- Marchewka: 100 g
+- Tymianek: 2 gałązki
+- Masło: 20 g
+- Sól: 1 szczypta
+- Pieprz: 1/2 łyżeczki
+- Olej: 1 łyżka
+- Oliwa: 1 łyżka
+1. Rozgrzej piekarnik do 180°C. Obierz ziemniaki i marchewkę, pokrój na kawałki na jeden kęs. Wymieszaj na blasze z łyżką oleju, solą i pieprzem.
+2. Połóż kurczaka na warzywach. Natrzyj go łyżką oliwy, solą, pieprzem i posiekanym tymiankiem z gałązek. Rozłóż na kurczaku małe kawałki masła.
+3. Piecz 30 minut, aż kurczak będzie upieczony w środku, a warzywa miękkie. Sprawdź temperaturę w środku kurczaka: powinna wynosić 74°C.
+4. Przed podaniem odstaw na 2 minuty.
+#9 Beef and Rice Pilaf
+Pilaw z wołowiną
+- Wołowina: 200 g
+- Cebula: 1/2 średniej
+- Papryka: 1/2 średniej
+- Ryż: 100 g
+- Kmin rzymski: 1/2 łyżeczki
+- Sól: 1/2 łyżeczki
+- Olej: 1 łyżka
+- Woda: 200 ml
+1. Pokrój cebulę i paprykę w kostkę. Pokrój wołowinę na małe kawałki.
+2. Rozgrzej olej na patelni na dość dużym ogniu. Dodaj wołowinę i smaż, aż się zrumieni.
+3. Dodaj cebulę i paprykę i smaż około 3 minut, aż zmiękną.
+4. Dodaj kmin, sól i ryż. Wymieszaj.
+5. Wlej wodę, zagotuj, zmniejsz ogień do małego, przykryj i duś 15 minut, aż ryż będzie ugotowany, a płyn się wchłonie.
+#10 Simple Mushroom & Egg Toast
+Prosty tost z grzybami i jajkiem
+- Grzyby: 200 g
+- Jajka: 2 sztuki
+- Masło: 20 g
+- Chleb: 2 kromki
+- Szczypiorek: 1 łyżka
+- Sól: szczypta
+- Pieprz: szczypta
+- Olej: 1 łyżeczka
+1. Pokrój grzyby w cienkie plasterki. Rozgrzej olej na patelni na średnim ogniu. Dodaj grzyby, sól i pieprz. Smaż około 8–10 minut, mieszając od czasu do czasu, aż się zrumienią i zmiękną.
+2. Gdy grzyby się smażą, lekko opiecz kromki chleba.
+3. Rozpuść masło na tej samej patelni z grzybami. Wbij jajka i smaż tak, jak lubisz (około 3–5 minut, jeśli żółtko ma być płynne).
+4. Posyp jajka i grzyby szczypiorkiem.
+5. Podawaj od razu na opieczonym chlebie.
+#11 Simple Apple & Cinnamon Pancakes for Two
+Proste placuszki z jabłkiem i cynamonem dla dwojga
+- Jabłko: 1 średnie (około 150 g)
+- Mąka: 75 g
+- Jajko: 1 duże (około 50 g)
+- Mleko: 120 ml
+- Cynamon: ½ łyżeczki
+- Cukier: 1 łyżka
+- Sól: szczypta
+- Olej: 1 łyżka (na patelnię)
+- Oliwa: odrobina do natłuszczenia
+1. Obierz jabłko, usuń gniazdo nasienne i drobno zetrzyj.
+2. Wymieszaj w misce mąkę, cukier, cynamon i sól.
+3. W drugiej misce dobrze roztrzep jajko z mlekiem.
+4. Delikatnie połącz mokre składniki z suchymi. Dodaj starte jabłko.
+5. Rozgrzej lekko natłuszczoną patelnię na średnim ogniu. Wlej olej. Na każdy placuszek nakładaj ¼ szklanki ciasta. Smaż 2–3 minuty z każdej strony, aż się zezłocą.
+6. Podawaj na ciepło.
+#12 Sautéed Shrimp with Lemon-Garlic Butter
+Smażone krewetki z masłem cytrynowo-czosnkowym
+- Krewetki: 300 g
+- Cytryna: 1/2
+- Czosnek: 2 ząbki
+- Masło: 30 g
+- Pietruszka: 1 łyżka
+- Sól: 1 szczypta
+- Pieprz: szczypta
+- Olej: 1 łyżka
+1. Obierz krewetki i usuń z nich ciemne jelito. Osusz je papierowym ręcznikiem.
+2. Rozgnieć czosnek. Zetrzyj skórkę z cytryny. Grubo posiekaj pietruszkę.
+3. Rozgrzej olej i masło na patelni na średnim ogniu. Dodaj czosnek i smaż około 30 sekund, aż zacznie pachnieć.
+4. Dodaj krewetki i smaż 2–3 minuty z każdej strony, aż będą różowe i gotowe w środku. Dopraw solą i pieprzem.
+5. Wyciśnij na krewetki sok z cytryny. Wmieszaj pietruszkę. Podawaj od razu.
+#13 Cheesy Broccoli Potato Bake
+Zapiekanka z brokułów i ziemniaków z serem
+- Ziemniaki: 300 g
+- Brokuł: 200 g
+- Cheddar: 100 g
+- Śmietanka: 100 ml
+- Musztarda: 1 łyżka
+- Sól: szczypta
+- Pieprz: szczypta
+- Olej: 1 łyżka
+- Oliwa: 1 łyżeczka
+1. Obierz ziemniaki i pokrój w małą, równą kostkę. Wrzuć do garnka z wodą i szczyptą soli i gotuj około 15 minut, aż będą miękkie.
+2. Podziel brokuł na różyczki. Ugotuj go na parze albo w wodzie, około 5–7 minut, aż będzie miękki, ale jędrny.
+3. Odcedź ziemniaki i przełóż do miski. Dodaj brokuł, śmietankę, starty cheddar, musztardę, szczyptę soli i szczyptę pieprzu. Wymieszaj.
+4. Natłuść olejem małe naczynie żaroodporne. Przełóż do niego ziemniaki z brokułem. Skrop łyżeczką oliwy.
+5. Piecz w rozgrzanym piekarniku w 180°C przez 15 minut, aż ser się rozpuści i zacznie bulgotać, a wierzch lekko się zezłoci.
+#14 Leek and Ham Gratin for 2
+Zapiekany por z szynką dla 2 osób
+- Por: 200 g
+- Szynka: 150 g
+- Mleko: 200 ml
+- Mąka: 20 g
+- Sól: szczypta
+- Pieprz: szczypta
+- Olej: 1 łyżka
+- Oliwa: 1 łyżka
+1. Pokrój por w cienkie plasterki i smaż na oleju, aż zmięknie.
+2. Dodaj mąkę do pora i mieszaj przez minutę, aż powstanie zasmażka.
+3. Stopniowo wlewaj mleko, cały czas mieszając trzepaczką, aż powstanie gładki sos. Dopraw solą i pieprzem.
+4. Pokrój szynkę na małe kawałki i wmieszaj do sosu.
+5. Przełóż wszystko do naczynia żaroodpornego. Skrop oliwą. Piecz w rozgrzanym piekarniku w 180°C przez 10 minut, aż się zezłoci.
+#15 Pan-Fried Cod with Peas and Mint
+Smażony dorsz z groszkiem i miętą
+- Dorsz: 250 g
+- Groszek: 200 g
+- Mięta: 10 g
+- Ziemniak: 1 średni (około 150 g)
+- Olej: 1 łyżka
+- Oliwa: 1 łyżka
+- Sól: szczypta
+- Pieprz: szczypta
+- Woda: 2 łyżki
+1. Obierz ziemniaka i pokrój w kostkę o boku 1 cm. Gotuj w wodzie ze szczyptą soli około 15 minut, aż będzie miękki. Odcedź i odstaw.
+2. Rozgrzej łyżkę oleju i łyżkę oliwy na patelni na średnim ogniu. Dopraw dorsza solą i pieprzem.
+3. Smaż dorsza na gorącym tłuszczu około 4 minut z każdej strony, aż będzie gotowy w środku i zacznie się rozdzielać.
+4. Na ostatnie 2 minuty smażenia dorsza dodaj groszek. Krótko podsmaż, aż się zagrzeje.
+5. Grubo posiekaj miętę. Podawaj dorsza z groszkiem i miętą, a obok ugotowanego ziemniaka.
+#16 Quick Turkey & Corn Wraps
+Szybkie tortille z indykiem i kukurydzą
+- Indyk: 200 g
+- Kukurydza: 100 g
+- Tortilla: 2 średnie
+- Limonka: 1/2
+- Jogurt: 3 łyżki
+- Sól: szczypta
+- Pieprz: szczypta
+- Olej: 1 łyżka
+- Oliwa: 1 łyżka
+1. Pokrój indyka na małe kawałki. Dopraw solą i pieprzem.
+2. Rozgrzej łyżkę oleju i łyżkę oliwy na patelni na średnim ogniu. Dodaj indyka i smaż, mieszając od czasu do czasu, aż się zrumieni i będzie gotowy w środku. Dodaj kukurydzę i smaż jeszcze 3–4 minuty.
+3. W małej misce wymieszaj jogurt z sokiem z limonki.
+4. Podgrzej tortille. Nałóż na nie indyka z kukurydzą i polej jogurtem z limonką.
+#17 Roasted Pumpkin and Walnut Bites
+Kawałki pieczonej dyni z orzechami włoskimi
+- Dynia: 300 g
+- Serek śmietankowy: 100 g
+- Orzechy włoskie: 30 g
+- Szałwia: 4–5 listków
+- Sól: 1/2 łyżeczki
+- Czarny pieprz: szczypta
+- Oliwa: 1 łyżka
+1. Rozgrzej piekarnik do 180°C. Obierz dynię i pokrój w kostkę o boku 1,5 cm.
+2. Wymieszaj dynię z oliwą, solą, pieprzem i posiekaną szałwią. Rozłóż na blasze. Piecz 20 minut, aż będzie miękka. W połowie czasu przewróć.
+3. Gdy dynia się piecze, zmiękcz serek śmietankowy.
+4. Grubo posiekaj orzechy.
+5. Na każdy kawałek upieczonej dyni nałóż trochę serka. Posyp orzechami i resztą posiekanej szałwii.
+#18 Simple Tofu and Green Bean Stir-fry
+Proste smażone tofu z fasolką szparagową
+- Tofu: 200 g
+- Fasolka szparagowa: 150 g
+- Masło orzechowe: 2 łyżki
+- Sos sojowy: 1 łyżka
+- Olej: 1 łyżka
+- Sól: szczypta
+- Pieprz: szczypta
+1. Odciśnij z tofu nadmiar wody i pokrój je w kostkę o boku 1 cm. Dopraw solą i pieprzem.
+2. Gotuj fasolkę na parze 5 minut, aż będzie miękka, ale jędrna.
+3. Rozgrzej olej na patelni na średnim ogniu. Dodaj tofu i smaż, mieszając, aż się zezłoci ze wszystkich stron.
+4. Dodaj fasolkę, masło orzechowe i sos sojowy. Smaż 1–2 minuty, mieszając, aż wszystko się połączy i zagrzeje.
+#19 Beet & Orange Salad
+Sałatka z burakiem i pomarańczą
+- Burak: 200 g
+- Pomarańcza: 1 średnia
+- Sól: 1 szczypta
+- Pieprz: 1/4 łyżeczki
+- Oliwa: 1 łyżka
+1. Dokładnie umyj buraka. Gotuj w wodzie około 30–40 minut, aż będzie miękki.
+2. Gdy ostygnie, obierz go i pokrój w cienkie plasterki.
+3. Obierz pomarańczę i podziel na cząstki, usuwając białą skórkę.
+4. Delikatnie wymieszaj buraka i pomarańczę z oliwą, solą i pieprzem.
+#20 Simple Potato and Sauerkraut Hash
+Proste smażone ziemniaki z kapustą kiszoną
+- Ziemniaki: 300 g
+- Kapusta kiszona: 200 g
+- Jabłko: 1 średnie
+- Olej: 1 łyżka
+- Sól: 1/2 łyżeczki
+- Pieprz: 1/4 łyżeczki
+1. Obierz ziemniaki i pokrój w małą kostkę.
+2. Rozgrzej olej na patelni na średnim ogniu. Dodaj ziemniaki, sól i pieprz. Smaż około 10–12 minut, mieszając od czasu do czasu, aż się zrumienią i zmiękną.
+3. Dodaj kapustę i smaż jeszcze 5 minut, mieszając od czasu do czasu, aż się zagrzeje.
+4. Usuń z jabłka gniazdo nasienne i pokrój je w drobną kostkę. Dodaj na patelnię i smaż 2 minuty, aż lekko zmięknie.
+#21 Rosemary-Roasted Pork with Plum
+Wieprzowina pieczona z rozmarynem i śliwką
+- Wieprzowina: 300 g
+- Śliwki: 2 sztuki
+- Rozmaryn: 2 gałązki
+- Sól: 1 łyżeczka
+- Pieprz: 1/2 łyżeczki
+- Olej: 1 łyżka
+- Oliwa: 1 łyżka
+1. Rozgrzej piekarnik do 180°C. Osusz mięso papierowym ręcznikiem.
+2. Pokrój śliwki na cząstki.
+3. Wymieszaj w misce wieprzowinę z olejem, solą i pieprzem. Rozłóż mięso i śliwki na blasze. Dodaj gałązki rozmarynu.
+4. Piecz około 20 minut, aż wieprzowina będzie gotowa w środku, a śliwki zmiękną. Upewnij się, że temperatura w środku mięsa doszła do 70°C.
+#22 Simple Cabbage Stir-fry
+Prosta smażona kapusta
+- Kapusta: 300 g
+- Olej: 2 łyżki
+- Oliwa: 1 łyżka
+- Sól: 1/2 łyżeczki
+- Pieprz: szczypta
+1. Drobno poszatkuj kapustę.
+2. Rozgrzej olej i oliwę na patelni na średnim ogniu.
+3. Dodaj kapustę i smaż 5–7 minut, mieszając, aż lekko zmięknie.
+4. Dopraw do smaku solą i pieprzem. Podawaj od razu.
+#23 Couscous with Grape and Fennel
+Kuskus z winogronami i fenkułem
+- Kuskus: 150 g
+- Winogrona: 100 g
+- Fenkuł: 1/2 bulwy
+- Sól: 1/4 łyżeczki
+- Oliwa: 1 łyżka
+1. Pokrój fenkuł w cienkie plasterki.
+2. Rozgrzej oliwę na patelni na średnim ogniu. Dodaj fenkuł i smaż około 3 minut, mieszając od czasu do czasu, aż zmięknie i lekko się zezłoci.
+3. Przygotuj kuskus według instrukcji na opakowaniu, używając 150 ml wody i szczypty soli.
+4. Spulchnij kuskus widelcem. Delikatnie wmieszaj fenkuł i przekrojone na pół winogrona.
+5. Dopraw solą do smaku.
+#24 Pan-Fried Liver with Pear
+Smażona wątróbka z gruszką
+- Wątróbka: 200 g
+- Gruszka: 1 średnia
+- Cebula: 1/2 średniej
+- Olej: 1 łyżka
+- Oliwa: 1 łyżeczka
+- Sól: 1 szczypta
+- Pieprz: 1 szczypta
+1. Pokrój cebulę w cienkie plasterki. Obierz gruszkę i pokrój na cząstki.
+2. Pokrój wątróbkę na kawałki grubości 1 cm. Dopraw solą i pieprzem.
+3. Rozgrzej olej i oliwę na patelni na średnim ogniu. Dodaj cebulę i smaż, aż się zeszkli.
+4. Dodaj wątróbkę i smaż 3–4 minuty z każdej strony, aż się zrumieni.
+5. Dodaj cząstki gruszki i smaż jeszcze 2 minuty, delikatnie przewracając.
+#25 Simple Pasta with Chicken and Tomato
+Prosty makaron z kurczakiem i pomidorami
+- Kurczak: 200 g
+- Pomidory: 2 średnie (około 300 g)
+- Cebula: 1/2 średniej (około 75 g)
+- Makaron: 100 g
+- Bazylia: 10 g (około 1 łyżki posiekanej)
+- Sól: szczypta
+- Pieprz: szczypta
+- Olej: 1 łyżka
+- Oliwa: 1 łyżka
+- Woda: 100 ml
+1. Ugotuj makaron w osolonej wodzie według instrukcji na opakowaniu. Przed odcedzeniem odlej 50 ml wody z makaronu.
+2. Pokrój cebulę i pomidory w kostkę. Pokrój kurczaka na kawałki wielkości 1 cm.
+3. Rozgrzej olej i oliwę na patelni. Dodaj cebulę i smaż, aż zmięknie. Potem dodaj kurczaka i smaż, aż się zrumieni.
+4. Dodaj pomidory i smaż, aż zmiękną. Dopraw solą i pieprzem. Dodaj bazylię.
+5. Dodaj odcedzony makaron do kurczaka z pomidorami. Wymieszaj. W razie potrzeby dolej trochę odlanej wody z makaronu, żeby powstał lekki sos.
+#26 Simple Spinach and Egg Toast
+Prosty tost ze szpinakiem i jajkiem
+- Jajka: 2 sztuki
+- Szpinak: 100 g
+- Masło: 15 g
+- Chleb: 2 kromki
+- Sól: szczypta
+- Pieprz: szczypta
+1. Dokładnie umyj szpinak.
+2. Rozpuść masło na patelni na średnim ogniu. Dodaj szpinak i smaż około 2–3 minut, aż zwiędnie. Dopraw szczyptą soli i pieprzu.
+3. Wbij jajka na patelnię ze szpinakiem. Smaż tak, jak lubisz. Jeśli wolisz, przewróć je w połowie smażenia.
+4. Opiecz chleb tak, jak lubisz.
+5. Nałóż szpinak z jajkiem na tosty. Jeśli chcesz, dopraw pieprzem.
+#27 Simple Beef and Potato Hash
+Proste smażone ziemniaki z wołowiną
+- Wołowina: 200 g
+- Ziemniaki: 300 g
+- Cebula: 1 średnia
+- Marchewka: 1 średnia
+- Seler naciowy: 1 łodyga
+- Sól: 1 szczypta
+- Pieprz: 1/2 łyżeczki
+- Olej: 1 łyżka
+- Oliwa: 1 łyżka
+1. Obierz ziemniaki i marchewkę. Pokrój ziemniaki w kostkę o boku 1 cm, a marchewkę w plasterki grubości 1 mm. Grubo posiekaj seler. Pokrój cebulę w plasterki.
+2. Rozgrzej olej i oliwę na dużej patelni na średnim ogniu. Dodaj ziemniaki, marchewkę i seler. Smaż 8–10 minut, mieszając od czasu do czasu, aż ziemniaki zaczną mięknąć.
+3. Dodaj cebulę i wołowinę. Dopraw solą i pieprzem. Smaż dalej około 5–7 minut, często mieszając, aż wołowina będzie gotowa w środku i zrumieniona, a cebula miękka.
+#28 Baked Salmon with Broccoli and Rice
+Pieczony łosoś z brokułem i ryżem
+- Łosoś: 2 kawałki (po około 150 g)
+- Brokuł: 200 g
+- Ryż: 100 g (suchego)
+- Sos sojowy: 2 łyżki
+- Olej: 1 łyżka
+- Sól: szczypta
+- Pieprz: szczypta
+1. Rozgrzej piekarnik do 200°C. Ugotuj ryż według instrukcji na opakowaniu. Posyp brokuł szczyptą soli i pieprzu. Rozłóż różyczki brokułu na blasze.
+2. Połóż łososia na tej samej blasze. Posmaruj go łyżką oleju i 2 łyżkami sosu sojowego. Dopraw szczyptą soli i pieprzu.
+3. Piecz łososia z brokułem 15–20 minut, aż łosoś będzie upieczony w środku i łatwo rozdzieli się widelcem, a brokuł będzie miękki, ale jędrny.
+4. Podawaj łososia z ryżem.
+#29 Zucchini and Garlic Spaghetti
+Spaghetti z cukinią i czosnkiem
+- Spaghetti: 200 g
+- Cukinia: 200 g
+- Czosnek: 3 ząbki
+- Parmezan: 30 g
+- Olej: 1 łyżka
+- Oliwa: 1 łyżka
+- Sól: szczypta
+- Pieprz: szczypta
+1. Zagotuj garnek wody ze szczyptą soli. Dodaj spaghetti i ugotuj al dente według instrukcji na opakowaniu.
+2. Gdy makaron się gotuje, pokrój cukinię w cienkie plasterki. Drobno posiekaj czosnek.
+3. Rozgrzej olej i oliwę na dużej patelni na średnim ogniu. Dodaj cukinię i czosnek. Smaż 5 minut, aż cukinia będzie miękka, ale jędrna.
+4. Odcedź spaghetti i zachowaj 2 łyżki wody z makaronu. Dodaj spaghetti do cukinii z czosnkiem. Wymieszaj. W razie potrzeby dolej trochę tej wody, żeby powstał lekki sos.
+5. Dodaj parmezan i znowu wymieszaj. Dopraw do smaku solą i pieprzem. Podawaj od razu.
+#30 Simple Mushroom and Rice Pilaf
+Prosty pilaw z grzybami
+- Grzyby: 250 g
+- Ryż: 150 g
+- Cebula: 1/2 średniej
+- Masło: 20 g
+- Parmezan: 20 g
+- Sól: 1 szczypta
+- Pieprz: 1/4 łyżeczki
+- Oliwa: 1 łyżka
+- Woda: 300 ml
+1. Drobno posiekaj cebulę. Rozgrzej oliwę i masło w rondlu na średnim ogniu. Dodaj cebulę i smaż około 3–4 minut, aż zmięknie.
+2. Dodaj grzyby i smaż około 5–7 minut, mieszając od czasu do czasu, aż się zrumienią i zmiękną.
+3. Opłucz ryż zimną wodą. Dodaj go do rondla razem z wodą, solą i pieprzem. Zagotuj, zmniejsz ogień, przykryj i gotuj 15 minut, aż woda się wchłonie, a ryż będzie ugotowany.
+4. Zdejmij z ognia i wmieszaj parmezan. Przykryj i odstaw na 2 minuty przed podaniem.
+#31 Chicken and Cucumber Rice Bowl
+Miska z ryżem, kurczakiem i ogórkiem
+- Kurczak: 300 g
+- Jogurt: 100 g
+- Ogórek: 1 średni
+- Ryż: 150 g
+- Czosnek: 2 ząbki
+- Sól: 1 szczypta
+- Pieprz: 1/4 łyżeczki
+- Olej: 1 łyżka
+- Oliwa: 1 łyżeczka
+1. Ugotuj ryż według instrukcji na opakowaniu.
+2. Pokrój ogórek w kostkę i drobno posiekaj czosnek.
+3. Pokrój kurczaka na kawałki na jeden kęs. Rozgrzej olej na patelni. Smaż kurczaka około 8–10 minut, aż będzie gotowy w środku. Dopraw solą i pieprzem.
+4. Wymieszaj w misce jogurt, ogórek i czosnek.
+5. Nałóż ryż do miski, na wierzch daj kurczaka i jogurt z ogórkiem. Skrop oliwą.
+#32 Roasted Eggplant & Chickpea Salad with Lemon-Yogurt Dressing
+Sałatka z pieczonym bakłażanem i ciecierzycą w sosie jogurtowo-cytrynowym
+- Bakłażan: 200 g
+- Ciecierzyca: 150 g (z puszki, odcedzona i opłukana)
+- Jogurt: 100 g
+- Cytryna: 1/2
+- Sól: 1/2 łyżeczki
+- Pieprz: szczypta
+- Oliwa: 1 łyżka
+- Olej: 1 łyżeczka
+1. Rozgrzej piekarnik do 200°C. Pokrój bakłażana w kostkę o boku 1 cm. Wymieszaj z łyżką oliwy, solą i pieprzem. Rozłóż na blasze. Piecz 15–20 minut, aż będzie miękki i zrumieniony.
+2. Wymieszaj w misce odcedzoną ciecierzycę, jogurt i sok z 1/2 cytryny. Dopraw solą i pieprzem.
+3. Delikatnie wymieszaj upieczonego bakłażana z ciecierzycą i jogurtem. Jeśli sałatka jest za sucha, dodaj odrobinę oleju.
+#33 Crispy Bacon and Cabbage Hash
+Smażona kapusta z ziemniakami i chrupiącym boczkiem
+- Boczek: 150 g
+- Kapusta: 200 g
+- Ziemniaki: 200 g
+- Olej: 1 łyżka
+- Sól: szczypta
+- Pieprz: szczypta
+1. Pokrój ziemniaki w małą kostkę.
+2. Drobno poszatkuj kapustę. Pokrój boczek w paski.
+3. Rozgrzej olej na patelni na średnim ogniu. Dodaj ziemniaki i smaż 5 minut, mieszając od czasu do czasu.
+4. Dodaj boczek i smaż, aż będzie chrupiący.
+5. Dodaj kapustę i smaż około 5 minut, aż zmięknie. Dopraw solą i pieprzem.
+6. Podawaj od razu.
+#34 Pan-Fried Trout with Potatoes and Green Beans
+Smażony pstrąg z ziemniakami i fasolką szparagową
+- Pstrąg: 2 filety (razem około 200 g)
+- Ziemniaki: 200 g
+- Fasolka szparagowa: 150 g
+- Masło: 20 g
+- Olej: 1 łyżka
+- Sól: szczypta
+- Pieprz: szczypta
+1. Umyj i obierz ziemniaki. Pokrój w kostkę o boku 1 cm. Dopraw solą i pieprzem.
+2. Zagotuj garnek wody. Dodaj ziemniaki i gotuj 10 minut, aż będą miękkie. Odcedź.
+3. Połam fasolkę na krótsze kawałki. Wrzuć na patelnię z łyżką oleju i szczyptą soli. Smaż, aż będzie miękka, ale jędrna.
+4. Osusz filety pstrąga. Rozgrzej łyżkę oleju i 20 g masła na patelni na dość dużym ogniu. Dopraw pstrąga solą i pieprzem.
+5. Smaż filety 2–3 minuty z każdej strony, aż będą gotowe w środku i zaczną się rozdzielać.
+6. Podawaj pstrąga z ziemniakami i fasolką.
+#35 Lentil, Tomato & Spinach Salad with Feta
+Sałatka z soczewicą, pomidorem, szpinakiem i fetą
+- Soczewica: 150 g
+- Pomidor: 1 duży
+- Szpinak: 100 g
+- Feta: 50 g
+- Oliwa: 2 łyżki
+- Sól: szczypta
+- Pieprz: szczypta
+1. Ugotuj soczewicę do miękkości według instrukcji na opakowaniu. Odlej nadmiar wody.
+2. Grubo posiekaj pomidora i szpinak.
+3. Wymieszaj w misce soczewicę, pomidora i szpinak. Dopraw solą i pieprzem.
+4. Pokrusz fetę na sałatkę. Skrop oliwą.
+#36 Sausage and Bell Pepper Rice Bowl
+Miska z ryżem, kiełbasą i papryką
+- Kiełbasa: 200 g
+- Papryka: 1 średnia
+- Kukurydza: 100 g
+- Ryż: 100 g
+- Oliwa: 1 łyżka
+- Sól: 1/2 łyżeczki
+- Pieprz: szczypta
+1. Ugotuj ryż w wodzie według instrukcji na opakowaniu.
+2. Pokrój kiełbasę na kawałki grubości 1 cm. Pokrój paprykę w paski.
+3. Rozgrzej oliwę na patelni na średnim ogniu. Dodaj kiełbasę i smaż, aż się zrumieni.
+4. Dodaj paprykę i kukurydzę i smaż, aż zmiękną.
+5. Dopraw solą i pieprzem. Podawaj kiełbasę z papryką na ugotowanym ryżu.
+#37 Cheesy Cauliflower Bake
+Kalafior zapiekany z serem
+- Kalafior: 400 g
+- Cheddar: 150 g
+- Mleko: 100 ml
+- Mąka: 1 łyżka
+- Sól: 1/2 łyżeczki
+- Pieprz: 1/4 łyżeczki
+- Olej: 1 łyżka
+- Oliwa: 1 łyżeczka
+1. Podziel kalafior na różyczki. Wymieszaj z oliwą, solą i pieprzem. Piecz 20 minut w piekarniku w 200°C, aż będzie miękki.
+2. Wlej mleko do rondla i wmieszaj trzepaczką mąkę, aż masa będzie gładka. Podgrzewaj na średnim ogniu, cały czas mieszając, aż lekko zgęstnieje. Zdejmij z ognia.
+3. Wmieszaj do mleka 100 g cheddara, aż się rozpuści i sos będzie gładki. Dopraw solą i pieprzem.
+4. Przełóż upieczony kalafior do płytkiego naczynia. Polej sosem serowym.
+5. Posyp wierzch pozostałymi 50 g cheddara. Rozgrzej olej na małej patelni, aż zacznie się mienić. Skrop nim ser.
+6. Piecz 5 minut, aż ser się rozpuści i zacznie bulgotać.
+#38 Potato and Leek Hash with Goat Cheese
+Smażone ziemniaki z porem i kozim serem
+- Ziemniaki: 300 g
+- Por: 1 średni
+- Jajka: 2
+- Ser kozi: 50 g
+- Olej: 1 łyżka
+- Oliwa: 1 łyżeczka
+- Sól: szczypta
+- Pieprz: szczypta
+1. Obierz ziemniaki i pokrój w małą kostkę. Umyj por i pokrój w cienkie plasterki, zostawiając białą i jasnozieloną część.
+2. Rozgrzej olej i oliwę na patelni na średnim ogniu. Dodaj ziemniaki i por. Smaż około 8 minut, mieszając od czasu do czasu, aż ziemniaki będą miękkie i zrumienione. Dopraw solą i pieprzem.
+3. Zrób w ziemniakach dwa zagłębienia i wbij do każdego jajko.
+4. Przykryj patelnię i smaż, aż jajka zetną się tak, jak lubisz. Pokrusz kozi ser na wierzch.
+#39 Ginger Turkey Noodles
+Makaron z indykiem i imbirem
+- Indyk: 200 g
+- Marchewka: 100 g
+- Makaron noodle: 100 g
+- Imbir: 1 kawałek wielkości ząbka czosnku
+- Sól: szczypta
+- Pieprz: szczypta
+- Olej: 1 łyżka
+- Oliwa: 1 łyżeczka
+- Woda: 50 ml
+1. Obierz marchewkę i pokrój w cienkie słupki. Obierz imbir i drobno posiekaj.
+2. Ugotuj makaron w wodzie według instrukcji na opakowaniu. Odcedź i odstaw.
+3. Rozgrzej olej i oliwę na patelni. Dodaj imbir i smaż minutę, aż zacznie pachnieć. Dodaj indyka i smaż, aż się zrumieni i będzie gotowy w środku. Dopraw solą i pieprzem.
+4. Dodaj marchewkę i smaż 3 minuty, mieszając od czasu do czasu, aż lekko zmięknie.
+5. Dodaj ugotowany makaron i wymieszaj. Podawaj od razu.
+#40 Roasted Parsnips
+Pieczony pasternak
+- Pasternak: 300 g
+- Olej: 1 łyżka
+- Oliwa: 1 łyżka
+- Sól: 1 szczypta
+- Pieprz: 1/2 łyżeczki
+1. Rozgrzej piekarnik do 200°C. Obierz pasternak. Pokrój w plastry grubości 1,5 cm.
+2. Wymieszaj w misce pasternak z olejem, oliwą, solą i pieprzem.
+3. Rozłóż plastry równo na blasze. Piecz 20 minut, aż będą miękkie i lekko zrumienione. W połowie czasu przewróć.
+#41 Kale and Peach Salad with Walnut
+Sałatka z jarmużem, brzoskwinią i orzechami włoskimi
+- Jarmuż: 150 g
+- Brzoskwinia: 100 g
+- Orzechy włoskie: 30 g
+- Oliwa: 1 łyżka
+- Woda: 1 łyżka
+- Sól: 1 szczypta
+- Pieprz: 1/4 łyżeczki
+1. Umyj i dokładnie osusz jarmuż. Posiekaj na mniejsze kawałki.
+2. Pokrój brzoskwinię na cienkie cząstki.
+3. Grubo posiekaj orzechy.
+4. Wymieszaj w misce jarmuż, brzoskwinię i orzechy.
+5. Wymieszaj trzepaczką oliwę, wodę, sól i pieprz.
+6. Polej sałatkę sosem i delikatnie wymieszaj.
+#42 Roasted Turnip with Blue Cheese
+Pieczona rzepa z serem pleśniowym
+- Rzepa: 300 g
+- Ser pleśniowy: 50 g
+- Sól: 1/2 łyżeczki
+- Pieprz: 1/4 łyżeczki
+- Olej: 1 łyżka
+1. Obierz rzepę i pokrój w kostkę o boku 2,5 cm. Wymieszaj z olejem, solą i pieprzem.
+2. Piecz w rozgrzanym piekarniku w 200°C, aż będzie miękka i lekko zrumieniona. W połowie czasu przewróć.
+3. Pokrusz ser pleśniowy na upieczoną rzepę.
+4. Podawaj od razu.
+#43 Pineapple & Tofu Quinoa Bowl
+Miska z komosą ryżową, ananasem i tofu
+- Tofu: 200 g
+- Komosa ryżowa: 100 g
+- Ananas: 150 g
+- Olej: 1 łyżka
+- Oliwa: 1 łyżeczka
+- Sól: szczypta
+- Pieprz: szczypta
+1. Dokładnie opłucz komosę. Wsyp ją do rondla z 200 ml wody. Zagotuj, zmniejsz ogień do małego, przykryj i gotuj 15–20 minut, aż cała woda się wchłonie.
+2. Odciśnij z tofu nadmiar wody papierowym ręcznikiem. Pokrój w kostkę o boku 1 cm.
+3. Rozgrzej olej na patelni na dość dużym ogniu. Dodaj tofu i smaż, przewracając od czasu do czasu, aż się zezłoci ze wszystkich stron. Dopraw solą i pieprzem.
+4. Pokrój ananasa na małe kawałki na jeden kęs.
+5. Skrop ugotowaną komosę oliwą. Ułóż w misce komosę, tofu i ananasa.
+#44 Brussels Sprouts and Bacon Stir-fry
+Smażona brukselka z boczkiem
+- Brukselka: 250 g
+- Boczek: 100 g
+- Oliwa: 1 łyżka
+- Sól: 1/2 łyżeczki
+- Pieprz: 1/4 łyżeczki
+1. Odetnij końcówki brukselek. Przekrój je na pół, a duże na ćwiartki.
+2. Pokrój boczek na kawałki wielkości 1 cm.
+3. Rozgrzej oliwę na patelni na średnim ogniu. Dodaj boczek i smaż, aż będzie chrupiący. Wyjmij go łyżką cedzakową i odstaw, a tłuszcz zostaw na patelni.
+4. Dodaj brukselkę do tłuszczu na patelni. Smaż 8–10 minut, mieszając, aż będzie miękka, ale jędrna. Dopraw solą i pieprzem.
+5. Dodaj z powrotem chrupiący boczek i wymieszaj. Podawaj od razu.

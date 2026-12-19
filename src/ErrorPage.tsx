@@ -1,4 +1,5 @@
 // The joke: a calm cookbook that suddenly turns into a browser error. The advice in it is real.
+import { t as words } from "./i18n.ts";
 import { useEffect, useRef } from "react";
 
 export type Problem = { code: string; text: string; tips: { text: string; note?: string; act?: () => void }[] };
@@ -20,7 +21,7 @@ export function ErrorPage({ problem, button, onReload }: { problem: Problem; but
         </g>
         <circle cx="20" cy="33" r="2" fill="currentColor" /><circle cx="34" cy="33" r="2" fill="currentColor" />
       </svg>
-      <h1 ref={title} tabIndex={-1}>This dinner can’t be reached</h1>
+      <h1 ref={title} tabIndex={-1}>{words.unreachable}</h1>
       <p>{problem.text}</p>
       {problem.tips.length > 0 && <ul>{problem.tips.map((t) => <li key={t.text}>{t.act ? <button onClick={t.act}>{t.text}</button> : t.text}{t.note && ` (${t.note})`}</li>)}</ul>}
       <p className="code">{problem.code}</p>

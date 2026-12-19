@@ -1,0 +1,428 @@
+# How an ingredient is written on the Polish page, when the first name in names_pl.txt reads oddly or there is none. Own work.
+# Rare foods with no everyday Polish name are left out: they keep their English name.
+Egg: jajka
+Tomato: pomidory
+Potato: ziemniaki
+Mushroom: grzyby
+Almond: migdały
+Walnut: orzechy włoskie
+Shrimp: krewetki
+Olive: oliwki
+Green Bean: fasolka szparagowa
+Pecan: orzechy pekan
+Strawberry: truskawki
+Cashew: nerkowce
+Cherry: wiśnie
+Raspberry: maliny
+Hazelnut: orzechy laskowe
+Pistachio: pistacje
+Pickle: ogórki kiszone
+Blueberry: borówki
+Asparagus: szparagi
+Beet: buraki
+Oyster: ostrygi
+Plum: śliwki
+Apricot: morele
+Blackberry: jeżyny
+Cracker: krakersy
+Grape: winogrona
+Radish: rzodkiewki
+Currant: porzeczki
+Biscuit: herbatniki
+Hot Dog: parówki
+Chestnut: kasztany
+Noodle: makaron noodle
+Zest: skórka z cytrusów
+Squash: dynia
+Baking Soda: soda oczyszczona
+Dough: ciasto
+Herbs and Spices: zioła lub przyprawy
+Vegetable: warzywa
+Seafood: owoce morza
+Curry Leaf: liście curry
+Dal: dal
+Cookie: ciastka
+Cassava: maniok
+Yam: jam
+Corn Syrup: syrop kukurydziany
+Sherry: sherry
+Tea: herbata
+Sweeteners: słodzik
+Catfish: sum
+Wheat: pszenica
+Crème Fraiche: crème fraîche
+Fruit: owoce
+Cowpea: fasolka czarne oczko
+Gluten: gluten
+Star Anise: anyż gwiazdkowy
+Anise: anyż
+Urad Bean: fasola urad
+Cognac: koniak
+Crouton: grzanki
+Golden Syrup: złoty syrop
+Gruyère Cheese: gruyère
+Orange Flower Water: woda z kwiatu pomarańczy
+Tripe: flaki
+Common Mushroom: pieczarki
+Shrimp Paste: pasta krewetkowa
+Venison: dziczyzna
+Sorghum: sorgo
+Bouquet Garni: bouquet garni
+Breakfast Cereal: płatki śniadaniowe
+Galangal: galangal
+Nori: nori
+Annatto: annato
+Chard: botwina
+Fava Bean: bób
+Kaffir Lime: limonka kaffir
+Vermicelli: makaron vermicelli
+Bourbon: burbon
+Chicory: cykoria
+Chorizo: chorizo
+Culantro: kolczasta kolendra
+Haddock: plamiak
+Watercress: rukiew wodna
+Xanthan Gum: guma ksantanowa
+Bison: mięso z bizona
+Candlenut: orzechy kemiri
+Mustard Greens: liście gorczycy
+Sumac: sumak
+Celery Root: seler korzeniowy
+Corn Flakes: płatki kukurydziane
+Gochujang: gochujang
+Prosciutto: prosciutto
+Seaweed: wodorosty
+Truffle: trufle
+Aquafaba: aquafaba
+Calamansi: kalamondin
+Cannabis: konopie
+Durian: durian
+Teff: teff
+Tomatillo: tomatillo
+Udon: makaron udon
+Wasabi: wasabi
+Za'atar: zatar
+Ajwain: ajwain
+Caviar: kawior
+Chayote: kolczoch
+Clotted Cream: clotted cream
+Guar Gum: guma guar
+Pastrami: pastrami
+Vegemite: vegemite
+Acorn: żołędzie
+Amaranth: amarantus
+Baharat: baharat
+Biltong: biltong
+Gnocchi: gnocchi
+Wild Rice: dziki ryż
+Aspartame: aspartam
+Blackcurrant: czarna porzeczka
+Breadfruit: owoc chlebowca
+Chanterelle: kurki
+Cherimoya: czerymoja
+Dairy: nabiał
+Dandelion: mniszek lekarski
+Foie Gras: foie gras
+Isomalt: izomalt
+Kangaroo: mięso z kangura
+Muenster Cheese: ser munster
+Tigernut: migdały ziemne
+Triticale: pszenżyto
+Wensleydale Cheese: ser wensleydale
+Oil and Fat: olej lub tłuszcz
+Shortening: tłuszcz piekarski
+Cooking Spray: olej w sprayu
+Ground Crayfish: mielone raki
+Syrup: syrop
+Okra: okra
+Plantain: plantany
+Monterey Jack Cheese: ser monterey jack
+Chipotle Pepper: papryczka chipotle
+Tamarind: tamaryndowiec
+Asafoetida: asafetyda
+Cream of Tartar: kamień winny
+Dryfish: suszona ryba
+Crawfish: raki
+Onion Powder: cebula w proszku
+Salsa: salsa
+Food Coloring: barwnik spożywczy
+Habanero: habanero
+Berbere: berbere
+Goat: mięso kozie
+Collard Greens: kapusta pastewna
+Fenugreek: kozieradka
+Mustard Seed: gorczyca
+Tilapia: tilapia
+Chile Paste and Sauce: pasta chili
+Rosewater: woda różana
+Taro Root: taro
+Lemon Pepper: pieprz cytrynowy
+Marshmallow: pianki
+Pandan: pandan
+Mung Bean: fasola mung
+Potash: potaż
+Suet: łój
+Graham Cracker: krakersy graham
+Hoisin Sauce: sos hoisin
+Jaggery: jaggery
+Stockfish: sztokfisz
+Ginger Garlic Paste: pasta imbirowo-czosnkowa
+Pigeon Pea: groch gołębi
+Pecorino Romano Cheese: pecorino romano
+Pepperoni: pepperoni
+Savory: cząber
+Almond Extract: aromat migdałowy
+Citric Acid: kwasek cytrynowy
+Clam: małże vongole
+Imitation Whipped Cream: bita śmietana roślinna
+Manioc Flour: mąka z manioku
+Juice: sok
+Tea Leaves: liście herbaty
+Apple Cider: sok jabłkowy
+Cake Mix: ciasto w proszku
+Lima Bean: fasola lima
+Maraschino Cherry: wisienki koktajlowe
+Mirin: mirin
+Sake: sake
+Tapioca Starch: skrobia z tapioki
+Tequila: tequila
+Corned Beef: peklowana wołowina
+MSG: glutaminian sodu
+Matzo Meal: mąka macowa
+Miso: miso
+Nutella: nutella
+Potato Flour: mąka ziemniaczana
+Scotch Bonnet Chile: papryczka scotch bonnet
+Tempeh: tempeh
+Hard Cider: cydr
+Liquid Smoke: dym w płynie
+Nondairy Milk: mleko roślinne
+Paneer: paneer
+Water Chestnut: kasztany wodne
+Celery Seed: nasiona selera
+Citrus: cytrusy
+Coffee Liqueur: likier kawowy
+Juniper Berry: jałowiec
+Marmalade: marmolada
+Mixed Herbs: mieszanka ziół
+Nigella: czarnuszka
+Nutritional Yeast: płatki drożdżowe
+Pimento: papryczki pimento
+Spelt: orkisz
+Sprinkles: posypka cukrowa
+Sriracha: sriracha
+Textured Vegetable Protein: granulat sojowy
+Vermouth: wermut
+White Radish: biała rzodkiew
+Agave Syrup: syrop z agawy
+Alcoholic Beverages: alkohol
+Bamboo Shoot: pędy bambusa
+Bonito Flakes: płatki bonito
+Port Wine: porto
+Szechuan Pepper: pieprz syczuański
+Wheat Germ: zarodki pszenne
+Yeast Extract: ekstrakt drożdżowy
+Arrowroot: maranta
+Butternut Squash: dynia piżmowa
+Custard Powder: budyń waniliowy w proszku
+Hominy: kukurydza hominy
+Jute: juta warzywna
+Kirsch: kirsch
+Konbu: kombu
+Linguine: makaron linguine
+Madeira Wine: madera
+Marzipan: marcepan
+Provolone Cheese: provolone
+Roselle: hibiskus
+Rutabaga: brukiew
+Spirits: mocny alkohol
+Aji Amarillo: papryczka aji amarillo
+Alfalfa Sprouts: kiełki lucerny
+Amchoor: mango w proszku
+Azuki Bean: fasola azuki
+Baobab: baobab
+Chaat Masala: chaat masala
+Grains: zboże
+Grape Leaf: liście winogron
+Instant Noodles: zupka chińska
+Kiwifruit: kiwi
+Locust Bean: mączka chleba świętojańskiego
+Malt: słód
+Marsala Wine: marsala
+Matcha: matcha
+Pectin: pektyna
+Saltine Cracker: krakersy solone
+Schmaltz: smalec drobiowy
+Snow Pea: groszek cukrowy
+Soda Pop: napój gazowany
+Sorrel: szczaw
+Sunflower Seeds: pestki słonecznika
+Tandoori Masala: przyprawa tandoori
+Treacle: ciemna melasa
+Almond Oil: olej migdałowy
+Banana Blossom: kwiat bananowca
+Bengali Five-Spice Mix (Panch Puran): panch phoron
+Bitter Melon: przepękla
+Crumb Crust: spód z ciastek
+Digestive Biscuit: herbatniki digestive
+Eel: węgorz
+Egusi Seed: nasiona egusi
+Glucose: glukoza
+Gluten-Free Flour: mąka bezglutenowa
+Gorgonzola Cheese: gorgonzola
+Imitation Crab: paluszki krabowe
+Jackfruit: jackfruit
+Kimchi: kimchi
+Lingonberry: borówka brusznica
+Liquid Seasoning: maggi
+Mahi-mahi: mahi-mahi
+Oat Milk: mleko owsiane
+Orzo: makaron orzo
+Papaya: papaja
+Pepperoncini: pepperoncini
+Processed Cheese: ser topiony
+Quince: pigwa
+Sev: sev
+Snail: ślimaki
+Sourdough Starter: zakwas
+Tapioca Pearls: perły tapioki
+Velveeta Cheese: ser velveeta
+Wakame: wakame
+Water Spinach: szpinak wodny
+Acorn Squash: dynia żołędziowa
+Agar: agar
+Almond Butter: masło migdałowe
+Asian Pear: gruszka azjatycka
+Barberry: berberys
+Black Cardamom: czarny kardamon
+Breading: panierka
+Broccoli Rabe: rapini
+Carp: karp
+Chervil: trybula
+Dulce de Leche: kajmak
+Fructose: fruktoza
+Hake: morszczuk
+Hops: chmiel
+Jicama: jicama
+Kelp: listownica
+Kidney: cynaderki
+Licorice: lukrecja
+Macadamia: orzechy makadamia
+Nectarine: nektarynka
+Nettle: pokrzywa
+Octopus: ośmiornica
+Okara: okara
+Ostrich: mięso strusia
+Passion Fruit: marakuja
+Porcini Mushroom: borowiki
+Quail: przepiórka
+Ramen Noodle: makaron ramen
+Rice Wafer: papier ryżowy
+Roe: ikra
+Rosehip: dzika róża
+Sago: sago
+Salt cod: solony dorsz
+Sausage Casing: jelita do kiełbas
+Shellfish: skorupiaki
+Snap Pea: groszek cukrowy w strąkach
+Tangerine: mandarynki
+Tiger Nut: migdały ziemne
+Tongue: ozorek
+Almond Paste: masa migdałowa
+Anchovy Paste: pasta anchois
+Baker's Ammonia: amoniak do pieczenia
+Brassicas: kapustne
+Brown Rice Syrup: syrop ryżowy
+Cane Syrup: syrop z trzciny cukrowej
+Chia Seed: nasiona chia
+Deli Meat: wędlina
+Frog: żabie udka
+Giblets: podroby drobiowe
+Guava: gujawa
+Hawthorn: głóg
+Hazelnut Oil: olej z orzechów laskowych
+Horse: konina
+Leavening Agent: środek spulchniający
+Moringa: moringa
+Mortadella: mortadela
+Nata de Coco: nata de coco
+Oat Flour: mąka owsiana
+Parsley Root: korzeń pietruszki
+Pickling Salt: sól do przetworów
+Pike: szczupak
+Prickly Pear: opuncja
+Pumpkin Purée: purée z dyni
+Reblochon Cheese: reblochon
+Samphire: soliród
+Seasoned Flour: mąka z przyprawami
+Serrano Chili: papryczka serrano
+Sesame Leaf: liście pachnotki
+Shiso: shiso
+Soba: makaron soba
+Spek: speck
+Spirulina: spirulina
+Tater Tots: krokieciki ziemniaczane
+Thai Chili Paste: tajska pasta chili
+Ube: ube
+Yardlong Bean: fasolnik chiński
+Acesulfame: acesulfam
+Bilberry: jagody
+Blood: krew
+Broccolini: broccolini
+Cajun Seasoning: przyprawa cajun
+Camembert Cheese: camembert
+Chokeberry: aronia
+Cloudberry: malina moroszka
+Condiments: dodatki
+Cornbread: chleb kukurydziany
+Cornelian Cherry: dereń
+Crème de Menthe: likier miętowy
+Dashi: dashi
+Dumpling Wrapper: ciasto na pierożki
+Erythritol: erytrytol
+Fonio: fonio
+Glass Noodle: makaron sojowy
+Gooseberry: agrest
+Graham Flour: mąka graham
+Heart of Palm: serca palmowe
+Ho Fun: szeroki makaron ryżowy
+Hyssop: hyzop
+Kasha: kasza gryczana prażona
+Kielbasa: polska kiełbasa
+Kumquat: kumkwat
+Longan: longan
+Lox: solony łosoś
+Lychee: liczi
+Medlar: nieszpułka
+Melon: melon
+Modified Food Starch: skrobia modyfikowana
+Mustard Oil: olej gorczycowy
+Organ Meat: podroby
+Palm Kernel Oil: olej z pestek palmy
+Perry: perry
+Persimmon: kaki
+Pomelo: pomelo
+Potato Chip: chipsy ziemniaczane
+Pumpkin Pie Spice: przyprawa do ciasta dyniowego
+Rambutan: rambutan
+Ras el Hanout: ras el hanout
+Red Leicester Cheese: ser red leicester
+Rennet: podpuszczka
+Runner Bean: fasola wielokwiatowa
+Salsify: salsefia
+Sea Cucumber: strzykwa
+Shirataki: makaron shirataki
+Skate: płaszczka
+Smoke Wood Chips: zrębki do wędzenia
+Somen: makaron somen
+Spaghetti Squash: dynia makaronowa
+Star Fruit: karambola
+Stinging Nettle: pokrzywa zwyczajna
+Sugarcane: trzcina cukrowa
+Sunchoke: topinambur
+Sweetbread: grasica
+Taco Seasoning: przyprawa do taco
+Tallow: łój wołowy
+Tamarillo: tamarillo
+The Trinity: cebula, seler i papryka
+White Bulgarian cheese: biały ser bułgarski

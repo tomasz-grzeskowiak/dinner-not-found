@@ -1,5 +1,6 @@
 // Suggestions while typing, for the last thing in the box.
 import type { Book } from "./data.ts";
+import { lang } from "./i18n.ts";
 import { plain } from "./words.ts";
 
 export type Suggestion = { id: number; word: string; from: number };
@@ -13,7 +14,8 @@ export function suggest(book: Book, text: string, taken: number[], max = 6): Sug
     const out: (Suggestion & { exact: number })[] = [];
     book.items.forEach((item, id) => {
       if (!item.used || taken.includes(id)) return;
-      const hits = [...item.en, ...item.pl].filter((w) => plain(w).startsWith(part)).sort((a, b) => a.length - b.length);
+      const fits = (words: string[]) => words.filter((w) => plain(w).startsWith(part)).sort((a, b) => a.length - b.length);
+      const hits = lang === "pl" ? [...fits(item.pl), ...fits(item.en)] : fits([...item.en, ...item.pl]);
       if (hits[0]) out.push({ id, word: hits[0], from, exact: plain(hits[0]) === part.trim() ? 1 : 0 });
     });
     if (out.length) return out.sort((a, b) => b.exact - a.exact || book.items[b.id].used - book.items[a.id].used).slice(0, max).map(({ id, word, from }) => ({ id, word, from }));

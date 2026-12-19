@@ -1,4 +1,5 @@
 import { Parser, type Ingredient } from "./parse.ts";
+import type { Lang } from "./i18n.ts";
 import { makeDeck, type Deck } from "./wild.ts";
 import { readIndex, Search, type Entry } from "./search.ts";
 
@@ -7,13 +8,17 @@ export type Recipe = {
   lines: { text: string; any: number[]; all: boolean; optional: boolean; group?: string }[];
   steps: { title: string; list: string[] }[]; notes: string[];
 };
-export type Book = { items: Ingredient[]; labels: string[]; entries: Entry[]; byId: Map<string, Entry>; parser: Parser; search: Search; chunk: number };
-type RawItems = { items: [string, number, string[], string[], string][]; standsIn: Record<string, string[]> };
+/** `labels` are the names in the language of the page, `names` has them in both. */
+export type Book = { items: Ingredient[]; labels: string[]; names: Record<Lang, string[]>; entries: Entry[]; byId: Map<string, Entry>; parser: Parser; search: Search; chunk: number };
+type RawItems = { items: [string, number, string[], string[], string, string?][]; standsIn: Record<string, string[]> };
 
 export function makeBook(raw: RawItems, index: { chunk: number; recipes: Parameters<typeof readIndex>[0] }): Book {
   const items = raw.items.map(([name, used, en, pl]) => ({ name, used, en, pl })), entries = readIndex(index.recipes);
-  return { items, labels: raw.items.map((x) => x[4]), entries, byId: new Map(entries.map((e) => [e.id, e])), parser: new Parser(items), search: new Search(entries, items, raw.standsIn), chunk: index.chunk };
+  const names = { en: raw.items.map((x) => x[4]), pl: raw.items.map((x) => x[5] ?? x[4]) };
+  return { items, labels: names.en, names, entries, byId: new Map(entries.map((e) => [e.id, e])), parser: new Parser(items), search: new Search(entries, items, raw.standsIn), chunk: index.chunk };
 }
+
+export const inLang = (book: Book, lang: Lang): Book => ({ ...book, labels: book.names[lang] });
 
 const get = async (path: string) => {
   const r = await fetch(import.meta.env.BASE_URL + "data/" + path);
