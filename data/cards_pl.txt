@@ -1,4 +1,4 @@
-# The saved wild cards in Polish, in the order of public/data/cards.json. Translated by hand from the English text: same ingredients, amounts and steps.
+# The saved wild cards in Polish, in the order of public/data/cards.json. Translated from the English text: same ingredients, amounts and steps.
 #0 Zucchini & Feta Frittata
 Frittata z cukinią i fetą
 - Jajka: 4
