@@ -30,9 +30,13 @@ Mostly. That question was tested before the page was built, with a limit set in 
 
 ## In Polish too
 
-The switch is in the top right corner, and a browser set to Polish gets the Polish page at once. Translated by hand: the page, the names of 640 ingredients and the 45 saved wild cards. Rare foods such as fluted pumpkin keep their English names.
+The switch is in the top right corner, and a browser set to Polish gets the Polish page at once. Translated in advance: the page, the names of 640 ingredients and the 45 saved wild cards. Rare foods such as fluted pumpkin keep their English names.
 
-The recipes stay in English, because there are 870,000 words of them. In Chrome one click translates a recipe on your own device, with the original one click away. The page says that it is a machine translation.
+![The Polish page with a saved wild card: baked salmon with broccoli and rice](docs/polish.jpg)
+
+The recipes stay in English, because there are 870,000 words of them. In Chrome one click translates a recipe on your own device, with the original one click away. The page says that it is a machine translation. In a browser without a translator, or if it fails, the recipe stays in English with a tip.
+
+**Not checked in a real Chrome yet:** the translate button. It was tested only with a stand-in for the translator, including one that fails and one that never answers. How good the translated recipes are is not known.
 
 ## The wild card
 

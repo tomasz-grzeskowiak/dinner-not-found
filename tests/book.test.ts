@@ -6,6 +6,7 @@ import { inLang, makeBook } from "../src/data.ts";
 import { firstLang, form, setLang, wrong } from "../src/i18n.ts";
 import { recall, remember } from "../src/memory.ts";
 import { indexForm, sameWord } from "../src/words.ts";
+import { canTranslate, patient } from "../src/translate.ts";
 import { broken, good } from "../trial/wild/cards.ts";
 import { suggest } from "../src/suggest.ts";
 import { deal } from "../src/live.ts";
@@ -192,6 +193,20 @@ describe("the Polish page", () => {
       const card = readCard(c.text, c.fridge, book);
       expect([c.pl.lines.length, c.pl.steps.length]).toEqual([card.ingredients.length, card.steps.length]);
     }
+  });
+  it("a broken translator means no, never a crash", async () => {
+    const api = (availability: () => Promise<string>) => ({ availability, create: async () => ({ translate: async (s: string) => s }) });
+    expect(await canTranslate(api(async () => "downloadable"))).toBe(true);
+    expect(await canTranslate(api(async () => "unavailable"))).toBe(false);
+    expect(await canTranslate(undefined)).toBe(false);
+    expect(await canTranslate(api(() => { throw new Error("at once"); }))).toBe(false);
+    expect(await canTranslate(api(async () => { throw new Error("later"); }))).toBe(false);
+    expect(await canTranslate(api(() => new Promise(() => {})), 20)).toBe(false);
+  });
+  it("a translation that hangs is given up, a slow download is not", async () => {
+    await expect(patient(() => new Promise(() => {}), 20)).rejects.toThrow();
+    const slow = patient(async (alive) => { for (let i = 0; i < 5; i++) { await new Promise((r) => setTimeout(r, 20)); alive(); } return "done"; }, 60);
+    expect(await slow).toBe("done");
   });
   it("what was wrong with a blank card is said in Polish", () => {
     const name = (f: string) => inLang(book, "pl").labels[book.search.idOf(f)!];
