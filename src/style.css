@@ -1,0 +1,126 @@
+:root { --ink: #183328; --soft: #4b6357; --rule: #cbd6cf; --wash: #edf3ef; --pen: #ffe95c; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--ink); font: 400 1.1875rem/1.45 "EB Garamond Variable", Georgia, serif; }
+h1, h2, h3, h4, p, ul, ol { margin: 0; padding: 0; font-weight: inherit; }
+ul { list-style: none; }
+a { color: inherit; text-underline-offset: 0.15em; text-decoration-thickness: 1px; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; padding: 0; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+[tabindex="-1"]:focus { outline: none; }
+mark { background: var(--pen); color: inherit; padding: 0.02em 0.18em; margin: 0 -0.1em; border-radius: 0.15em 0.4em 0.2em 0.35em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+small { font-size: 0.9em; color: var(--soft); font-style: italic; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.loading { padding: 3rem; }
+
+.book { max-width: 82rem; margin: 0 auto; padding: 0 clamp(1.125rem, 4vw, 3.5rem); }
+header { padding: 1.5rem 0 1rem; }
+.logo a { font-size: 1.3125rem; font-weight: 500; text-decoration: none; }
+.logo a:hover { text-decoration: underline; }
+.book > main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); }
+.left { padding: 1.25rem clamp(1.5rem, 3.5vw, 3.25rem) 4rem 0; }
+.right { border-left: 1px solid var(--rule); padding-left: clamp(1.5rem, 3.5vw, 3.25rem); }
+h1 { font-size: clamp(2.125rem, 4.2vw, 3.125rem); line-height: 1.08; letter-spacing: -0.01em; }
+
+/* The fridge: a line to write on */
+.fridge { position: relative; margin-top: 1.125rem; }
+.line { display: flex; align-items: flex-end; gap: 1rem; }
+.line input { flex: 1; min-width: 0; border: 0; border-bottom: 2px solid var(--ink); border-radius: 0; background: none; padding: 0.25rem 0; font-size: 1.5rem; }
+.line input:focus { outline: none; box-shadow: 0 2px 0 var(--ink); }
+.line input::placeholder { color: var(--soft); font-style: italic; opacity: 1; }
+.line button { flex: none; background: var(--ink); color: #fff; padding: 0.5rem 1.125rem; border-radius: 0.25rem; min-height: 2.75rem; }
+.line button:hover { background: #28513f; }
+.fridge ul { position: absolute; z-index: 2; top: calc(100% + 2px); left: 0; right: 0; background: #fff; border: 1px solid var(--ink); }
+.fridge li { padding: 0.4375rem 0.75rem; cursor: pointer; }
+.fridge li[aria-selected="true"], .fridge li:hover { background: var(--wash); }
+.have { display: flex; flex-wrap: wrap; gap: 0.375rem 1.25rem; margin-top: 1.125rem; font-size: 1.3125rem; }
+.have button { min-width: 1.75rem; min-height: 1.75rem; color: var(--soft); line-height: 1; }
+.have button:hover { color: var(--ink); }
+.unknown { margin-top: 0.75rem; font-style: italic; }
+.shelves { border: 0; margin: 1.75rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+.shelves label { position: relative; cursor: pointer; }
+.shelves input { position: absolute; opacity: 0; }
+.shelves span { display: block; padding: 0.25rem 0; color: var(--soft); border-bottom: 2px solid transparent; }
+.shelves input:checked + span { color: var(--ink); border-color: var(--ink); }
+.shelves label:hover span { color: var(--ink); }
+.shelves input:focus-visible + span { outline: 2px solid var(--ink); outline-offset: 3px; }
+.count { margin-top: 0.625rem; color: var(--soft); }
+
+/* The index */
+.index section { margin-top: 1.625rem; }
+.index h2, .see { font-size: 1.3125rem; }
+.index section ul { margin-top: 0.375rem; }
+.index li a { display: flex; justify-content: space-between; align-items: baseline; gap: 1.25rem; padding: 0.25rem 0.5rem 0.25rem 1.25rem; text-decoration: none; line-height: 1.3; }
+.index li a:hover, .index li a[aria-current] { background: var(--wash); }
+.dish { text-wrap: pretty; }
+.with { color: var(--soft); }
+.need { text-align: right; font-style: italic; max-width: 46%; }
+.need.none { font-style: normal; font-weight: 600; white-space: nowrap; }
+.more { margin: 0.25rem 0 0 1.25rem; padding: 0.25rem 0; text-align: left; }
+.more, .try button { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
+.see { margin-top: 1.25rem; }
+.intro { margin-top: 1.5rem; max-width: 34rem; text-wrap: pretty; }
+.try { margin-top: 0.625rem; }
+.try button { text-align: left; }
+.contents { padding: 1.25rem 0 4rem; }
+.contents h2 { font-size: 1.5rem; }
+.letters { columns: 9rem; column-gap: 2rem; margin-top: 0.75rem; }
+.letters section { margin-bottom: 1rem; }
+.letters h3 { font-size: 1.3125rem; font-weight: 600; break-after: avoid; }
+.letters button { padding: 0.125rem 0; text-align: left; }
+.letters button:hover { text-decoration: underline; text-underline-offset: 0.15em; }
+
+/* The recipe: ingredients in the narrow column, steps in the wide one */
+article { position: sticky; top: 0; max-height: 100vh; overflow-y: auto; padding: 1.25rem 0.75rem 4rem 0.25rem; scrollbar-width: thin; scrollbar-color: var(--rule) transparent; }
+article h2 { font-size: clamp(2rem, 3.4vw, 2.625rem); line-height: 1.1; letter-spacing: -0.01em; text-wrap: balance; }
+.back { display: none; }
+.sub { color: var(--soft); font-size: 1.3125rem; line-height: 1.3; margin-top: 0.25rem; }
+.verdict { font-size: 1.3125rem; font-style: italic; margin-top: 0.625rem; }
+.note { margin-top: 1rem; max-width: 38rem; text-wrap: pretty; }
+.facts { margin-top: 0.75rem; color: var(--soft); }
+.columns { display: grid; grid-template-columns: minmax(8.5rem, 0.8fr) minmax(0, 1.5fr); gap: 1.75rem; margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); overflow-wrap: break-word; }
+.what li { margin-bottom: 0.5rem; line-height: 1.35; }
+.what small { display: block; }
+.columns h4 { font-weight: 600; margin: 0 0 0.375rem; }
+.columns div + div > h4 { margin-top: 1rem; }
+.how ol { list-style: none; counter-reset: step; }
+.how ol li { counter-increment: step; position: relative; margin-bottom: 0.75rem; padding-left: 1.625rem; }
+.how ol li::before { content: counter(step); position: absolute; left: 0; font-weight: 600; }
+.notes { margin-top: 1.5rem; }
+.notes li { margin-bottom: 0.5rem; }
+.others, .source { margin-top: 1.5rem; color: var(--soft); font-size: 1.0625rem; }
+footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 3rem; color: var(--soft); font-size: 1.0625rem; }
+footer p { max-width: 46rem; }
+footer p + p { margin-top: 0.5rem; }
+
+/* The error page looks like a browser, not like the book */
+body.error { background: #f3f4f6; }
+.crash { max-width: 37rem; margin: 0 auto; padding: 14vh 1.5rem 3rem; color: #4a5058; font: 400 1rem/1.6 system-ui, "Segoe UI", sans-serif; }
+.crash h1 { color: #1f2328; font-size: 1.625rem; font-weight: 500; letter-spacing: 0; line-height: 1.25; margin: 1.5rem 0 0.75rem; }
+.crash ul { list-style: disc; padding-left: 1.375rem; margin-top: 0.25rem; }
+.crash li button { color: #1557c0; text-decoration: underline; text-align: left; }
+.crash .code { margin-top: 1.25rem; font-size: 0.8125rem; }
+.crash .reload { margin-top: 1.75rem; background: #1557c0; color: #fff; border-radius: 1.25rem; padding: 0.5625rem 1.25rem; }
+.crash .reload:hover { background: #0f4499; }
+.crash :focus-visible { outline-color: #1557c0; }
+
+@media (max-width: 899px) {
+  .book > main { grid-template-columns: minmax(0, 1fr); }
+  .left { padding: 1.25rem 0 2rem; }
+  .right { border: 0; padding: 0; }
+  .open .left { display: none; }
+  article { position: static; max-height: none; overflow: visible; padding: 0 0 3rem; }
+  .back { display: block; padding: 0.625rem 0; margin-bottom: 0.75rem; text-decoration: underline; text-underline-offset: 0.15em; }
+  .index li a { padding: 0.5rem 0 0.5rem 0.75rem; }
+  .letters button { padding: 0.3125rem 0; }
+}
+@media (max-width: 520px) {
+  .columns { grid-template-columns: minmax(0, 1fr); }
+  .line input { font-size: 1.3125rem; }
+}
+@media print {
+  header, footer, .left, .back, .others { display: none; }
+  .book > main { display: block; }
+  .right { border: 0; padding: 0; }
+  article { position: static; max-height: none; overflow: visible; }
+}

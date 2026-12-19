@@ -1,0 +1,399 @@
+[
+ {
+  "id": 1,
+  "lang": "en",
+  "text": "I have a leek, some crème fraîche and smoked salmon",
+  "expected": [
+   [
+    "Leek"
+   ],
+   [
+    "Crème Fraiche"
+   ],
+   [
+    "Smoked Salmon",
+    "Salmon"
+   ]
+  ]
+ },
+ {
+  "id": 2,
+  "lang": "en",
+  "text": "one sad carrot, celery sticks, the end of a block of butter",
+  "expected": [
+   [
+    "Carrot"
+   ],
+   [
+    "Celery"
+   ],
+   [
+    "Butter"
+   ]
+  ]
+ },
+ {
+  "id": 3,
+  "lang": "en",
+  "text": "we've got turkey mince, sweetcorn and tortillas",
+  "expected": [
+   [
+    "Turkey"
+   ],
+   [
+    "Corn"
+   ],
+   [
+    "Tortilla"
+   ]
+  ]
+ },
+ {
+  "id": 4,
+  "lang": "en",
+  "text": "tomatos, mozarella, basil",
+  "expected": [
+   [
+    "Tomato"
+   ],
+   [
+    "Mozzarella Cheese"
+   ],
+   [
+    "Basil"
+   ]
+  ]
+ },
+ {
+  "id": 5,
+  "lang": "en",
+  "text": "cooked rice, eggs, frozen peas, sesame oil. No soy sauce.",
+  "expected": [
+   [
+    "Rice"
+   ],
+   [
+    "Egg"
+   ],
+   [
+    "Pea"
+   ],
+   [
+    "Sesame Oil"
+   ]
+  ]
+ },
+ {
+  "id": 6,
+  "lang": "en",
+  "text": "broccoli and blue cheese",
+  "expected": [
+   [
+    "Broccoli"
+   ],
+   [
+    "Blue Cheese"
+   ]
+  ]
+ },
+ {
+  "id": 7,
+  "lang": "en",
+  "text": "I don't have any onions or garlic, but there is a butternut squash and sage",
+  "expected": [
+   [
+    "Butternut Squash",
+    "Squash"
+   ],
+   [
+    "Sage"
+   ]
+  ]
+ },
+ {
+  "id": 8,
+  "lang": "en",
+  "text": "pears, walnuts, honey, goat's cheese",
+  "expected": [
+   [
+    "Pear"
+   ],
+   [
+    "Walnut"
+   ],
+   [
+    "Honey"
+   ],
+   [
+    "Goat Cheese"
+   ]
+  ]
+ },
+ {
+  "id": 9,
+  "lang": "en",
+  "text": "ham hock, split peas, mustard",
+  "expected": [
+   [
+    "Ham"
+   ],
+   [
+    "Pea",
+    "Split Pea"
+   ],
+   [
+    "Mustard"
+   ]
+  ]
+ },
+ {
+  "id": 10,
+  "lang": "en",
+  "text": "leftover roast lamb, couscous, mint and a pomegranate",
+  "expected": [
+   [
+    "Lamb and Mutton"
+   ],
+   [
+    "Couscous"
+   ],
+   [
+    "Mint"
+   ],
+   [
+    "Pomegranate"
+   ]
+  ]
+ },
+ {
+  "id": 11,
+  "lang": "en",
+  "text": "a can of tuna, mayo, gherkins, bread rolls",
+  "expected": [
+   [
+    "Tuna"
+   ],
+   [
+    "Mayonnaise"
+   ],
+   [
+    "Pickle"
+   ],
+   [
+    "Bread"
+   ]
+  ]
+ },
+ {
+  "id": 12,
+  "lang": "en",
+  "text": "What do I do with half a bottle of buttermilk and some blueberries",
+  "expected": [
+   [
+    "Buttermilk"
+   ],
+   [
+    "Blueberry"
+   ]
+  ]
+ },
+ {
+  "id": 13,
+  "lang": "pl",
+  "text": "mam w lodówce resztki pieczonego kurczaka, por i śmietanę 18%",
+  "expected": [
+   [
+    "Chicken"
+   ],
+   [
+    "Leek"
+   ],
+   [
+    "Sour Cream",
+    "Cream"
+   ]
+  ]
+ },
+ {
+  "id": 14,
+  "lang": "pl",
+  "text": "kasza gryczana, kiszona kapusta i wędzony boczek",
+  "expected": [
+   [
+    "Buckwheat"
+   ],
+   [
+    "Sauerkraut"
+   ],
+   [
+    "Bacon"
+   ]
+  ]
+ },
+ {
+  "id": 15,
+  "lang": "pl",
+  "text": "trzy jajka na twardo, majonez, rzodkiewka i szczypiorek",
+  "expected": [
+   [
+    "Egg"
+   ],
+   [
+    "Mayonnaise"
+   ],
+   [
+    "Radish"
+   ],
+   [
+    "Chive"
+   ]
+  ]
+ },
+ {
+  "id": 16,
+  "lang": "pl",
+  "text": "zalega mi pęto kiełbasy, dwie papryki i cukinia",
+  "expected": [
+   [
+    "Sausage"
+   ],
+   [
+    "Bell Pepper"
+   ],
+   [
+    "Zucchini"
+   ]
+  ]
+ },
+ {
+  "id": 17,
+  "lang": "pl",
+  "text": "filety z dorsza, koper, masło; ziemniaków brak",
+  "expected": [
+   [
+    "Cod"
+   ],
+   [
+    "Dill"
+   ],
+   [
+    "Butter"
+   ]
+  ]
+ },
+ {
+  "id": 18,
+  "lang": "pl",
+  "text": "wiśnie z kompotu, twaróg i bułka tarta",
+  "expected": [
+   [
+    "Cherry"
+   ],
+   [
+    "Cottage Cheese"
+   ],
+   [
+    "Bread Crumbs"
+   ]
+  ]
+ },
+ {
+  "id": 19,
+  "lang": "pl",
+  "text": "kalafor, ser zolty, mleko",
+  "expected": [
+   [
+    "Cauliflower"
+   ],
+   [
+    "Cheese"
+   ],
+   [
+    "Milk"
+   ]
+  ]
+ },
+ {
+  "id": 20,
+  "lang": "pl",
+  "text": "brokuły, makaron pełnoziarnisty i ser pleśniowy",
+  "expected": [
+   [
+    "Broccoli"
+   ],
+   [
+    "Pasta"
+   ],
+   [
+    "Blue Cheese"
+   ]
+  ]
+ },
+ {
+  "id": 21,
+  "lang": "pl",
+  "text": "jest dynia, mleczko kokosowe i pasta curry",
+  "expected": [
+   [
+    "Pumpkin"
+   ],
+   [
+    "Coconut Milk",
+    "Coconut"
+   ],
+   [
+    "Curry Powder",
+    "Curry Paste",
+    "Curry"
+   ]
+  ]
+ },
+ {
+  "id": 22,
+  "lang": "pl",
+  "text": "papryka wędzona, fasola z puszki, cebule dwie",
+  "expected": [
+   [
+    "Paprika"
+   ],
+   [
+    "Common Bean"
+   ],
+   [
+    "Onion"
+   ]
+  ]
+ },
+ {
+  "id": 23,
+  "lang": "pl",
+  "text": "garść szpinaku, feta, ciasto filo",
+  "expected": [
+   [
+    "Spinach"
+   ],
+   [
+    "Feta Cheese"
+   ],
+   [
+    "Phyllo Dough"
+   ]
+  ]
+ },
+ {
+  "id": 24,
+  "lang": "pl",
+  "text": "śledzie w occie, buraczki i jabłko",
+  "expected": [
+   [
+    "Herring"
+   ],
+   [
+    "Beet"
+   ],
+   [
+    "Apple"
+   ]
+  ]
+ }
+]

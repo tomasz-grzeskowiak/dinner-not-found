@@ -1,0 +1,100 @@
+# How an ingredient is written on the page, when its Wikibooks title reads oddly. British spelling.
+Egg: eggs
+Zucchini: courgette
+Eggplant: aubergine
+Cilantro: fresh coriander
+Coriander: ground coriander
+Arugula: rocket
+Beet: beetroot
+Shrimp: prawns
+Chiles: chillies
+Chile Flakes: chilli flakes
+Chili Powder: chilli powder
+Chile Paste and Sauce: chilli paste
+Common Bean: beans
+Broth and Stock: stock
+Dehydrated Broth: stock cube
+Fruit Preserves: jam
+Lamb and Mutton: lamb
+Oil and Fat: oil or fat
+Vegetable Oil: oil
+Herbs and Spices: herbs or spices
+Nuts and Seeds: nuts
+Maple Syrup and Sugar: maple syrup
+Clarified Butter: ghee
+Zest: citrus zest
+Fruit: fruit
+Vegetable: vegetables
+Green Onion: spring onions
+Baking Soda: bicarbonate of soda
+Cornstarch: cornflour
+Corn: sweetcorn
+Bread Crumbs: breadcrumbs
+Worcestershire Sauce: Worcestershire sauce
+Parmesan Cheese: Parmesan
+Monterey Jack Cheese: Monterey Jack
+Emmental Cheese: Emmental
+Gruyère Cheese: Gruyère
+Cheddar Cheese: cheddar
+Mozzarella Cheese: mozzarella
+Feta Cheese: feta
+Brie Cheese: brie
+Camembert Cheese: camembert
+Mascarpone Cheese: mascarpone
+Pecorino Romano Cheese: pecorino
+Provolone Cheese: provolone
+Gorgonzola Cheese: gorgonzola
+Halloumi Cheese: halloumi
+Pulses: pulses
+Nondairy Milk: plant milk
+Condensed Milk: condensed milk
+Potato: potatoes
+Tomato: tomatoes
+Onion: onions
+Carrot: carrots
+Mushroom: mushrooms
+Common Mushroom: mushrooms
+Pea: peas
+Chickpea: chickpeas
+Lentil: lentils
+Apple: apples
+Banana: bananas
+Olive: olives
+Raisin: raisins
+Caper: capers
+Almond: almonds
+Walnut: walnuts
+Peanut: peanuts
+Hazelnut: hazelnuts
+Pecan: pecans
+Cashew: cashews
+Green Bean: green beans
+Noodle: noodles
+Anchovy: anchovies
+Clove: cloves
+Shallot: shallots
+Strawberry: strawberries
+Cherry: cherries
+Blueberry: blueberries
+Raspberry: raspberries
+Cranberry: cranberries
+Sausage: sausages
+Brussels Sprout: Brussels sprouts
+Date: dates
+Plum: plums
+Peach: peaches
+Pear: pears
+Pickle: gherkins
+Tortilla: tortillas
+Bean Sprout: bean sprouts
+Cajun Seasoning: Cajun seasoning
+Italian Seasoning: Italian seasoning
+Cracker: crackers
+Biscuit: biscuits
+Grape: grapes
+Radish: radishes
+Fig: figs
+Apricot: apricots
+Oyster: oysters
+Mussel: mussels
+Beet: beetroot

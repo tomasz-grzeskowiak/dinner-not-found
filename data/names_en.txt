@@ -1,0 +1,70 @@
+# Everyday English names that Wikibooks pages and redirects do not cover. Own work.
+Bell Pepper: bell pepper|red pepper|green pepper|yellow pepper|orange pepper|peppers|capsicum|sweet pepper
+Pepper: pepper|black pepper|white pepper|ground pepper
+Coconut Milk: coconut milk|coconut cream
+Chiles: chilli|chili|chillies|chile|chilli pepper|hot pepper
+Cheese: cheese|gouda|yellow cheese
+Common Bean: kidney bean|black bean|white bean|pinto bean|cannellini bean|butter bean|beans|baked beans
+Beef: beef|minced beef|ground beef|mince|steak
+Pork: pork|pork chop|pork belly
+Chicken: chicken|chicken breast|chicken thigh|rotisserie chicken
+Bread: bread|toast|baguette|bun|roll
+Mushroom: mushroom|chestnut mushroom|button mushroom|portobello
+Pasta: pasta|penne|fusilli|tagliatelle
+Fruit Preserves: jam|marmalade
+Milk: milk
+Cream: cream|double cream|single cream|heavy cream|whipping cream
+Broth and Stock: stock|broth|chicken stock|beef stock|vegetable stock|bouillon
+Dehydrated Broth: stock cube|bouillon cube
+Tomato: tomato|cherry tomato|tinned tomato|chopped tomato|canned tomato
+Tomato Paste: tomato paste|tomato puree
+Shrimp: shrimp|prawn|king prawn
+Sausage: sausage
+Pickle: pickle|gherkin|pickled cucumber
+Lettuce: lettuce|iceberg|romaine
+Green Bean: green bean|french bean|string bean
+Pea: pea|frozen pea|green pea
+Beet: beet|beetroot
+Arugula: arugula|rocket
+Lentil: lentil|red lentil|green lentil
+Tomato Sauce: tomato sauce|pasta sauce|marinara
+Oats: oats|oat|porridge oats|oatmeal
+Cottage Cheese: cottage cheese|quark|farmer cheese
+Goat Cheese: goat cheese|goats cheese
+Mayonnaise: mayonnaise|mayo
+Phyllo Dough: phyllo|filo|filo pastry
+Yogurt: yogurt|yoghurt|greek yogurt
+Ketchup: ketchup|tomato ketchup
+Orange: orange|clementine|satsuma|mandarin|tangerine
+# Found in the recipes but without a Wikibooks ingredient page, or under another name
+Barbecue Sauce: barbecue sauce|bbq sauce
+Curry Paste: curry paste|red curry paste|green curry paste|thai curry paste
+Italian Seasoning: italian seasoning|mixed italian herbs
+Ice: ice|ice cube|crushed ice|shaved ice
+Pie Crust: pie crust|shortcrust pastry|pastry crust|pie shell|pie dough|pastry shell|pastry dough
+Pizza Dough: pizza dough|pizza base|pizza crust
+Hollandaise Sauce: hollandaise|hollandaise sauce
+Dumpling Wrapper: dumpling wrapper|wonton wrapper|gyoza wrapper
+Croissant: croissant
+Cola: cola|coke
+Béchamel Sauce: béchamel|bechamel|béchamel sauce|bechamel sauce|white sauce
+Whiskey: whiskey|whisky
+Gin: gin
+Guacamole: guacamole
+Popcorn: popcorn|popcorn kernel
+Halibut: halibut
+Bok Choy: bok choy|pak choi|pak choy
+Cajun Seasoning: cajun seasoning|cajun spice|creole seasoning
+Adobo Seasoning: adobo|adobo seasoning
+Teriyaki Sauce: teriyaki|teriyaki sauce
+Taco Seasoning: taco seasoning
+Caramel: caramel|caramel sauce
+Biscuit: biscuit|digestive biscuit
+Cornbread: cornbread
+Dashi: dashi
+Potato Chips: potato chip|crisps
+French Fries: fries|french fries|chips
+Salad Dressing: salad dressing|italian dressing|ranch dressing|vinaigrette
+Smoke Wood Chips: hickory chips|mesquite chips|wood chips
+Plum: plum
+Sourdough Starter: sourdough starter

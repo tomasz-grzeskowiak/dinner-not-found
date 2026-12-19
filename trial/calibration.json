@@ -1,0 +1,386 @@
+{
+ "table": [
+  {
+   "threshold": 0.84,
+   "food_right": 6,
+   "food_wrong": 14,
+   "other_taken_for_food": 30
+  },
+  {
+   "threshold": 0.85,
+   "food_right": 6,
+   "food_wrong": 13,
+   "other_taken_for_food": 30
+  },
+  {
+   "threshold": 0.86,
+   "food_right": 6,
+   "food_wrong": 13,
+   "other_taken_for_food": 30
+  },
+  {
+   "threshold": 0.87,
+   "food_right": 6,
+   "food_wrong": 12,
+   "other_taken_for_food": 28
+  },
+  {
+   "threshold": 0.88,
+   "food_right": 6,
+   "food_wrong": 8,
+   "other_taken_for_food": 21
+  },
+  {
+   "threshold": 0.89,
+   "food_right": 6,
+   "food_wrong": 6,
+   "other_taken_for_food": 13
+  },
+  {
+   "threshold": 0.9,
+   "food_right": 5,
+   "food_wrong": 5,
+   "other_taken_for_food": 9
+  },
+  {
+   "threshold": 0.91,
+   "food_right": 5,
+   "food_wrong": 4,
+   "other_taken_for_food": 4
+  },
+  {
+   "threshold": 0.92,
+   "food_right": 4,
+   "food_wrong": 3,
+   "other_taken_for_food": 1
+  },
+  {
+   "threshold": 0.93,
+   "food_right": 4,
+   "food_wrong": 2,
+   "other_taken_for_food": 0
+  },
+  {
+   "threshold": 0.94,
+   "food_right": 3,
+   "food_wrong": 2,
+   "other_taken_for_food": 0
+  },
+  {
+   "threshold": 0.95,
+   "food_right": 2,
+   "food_wrong": 1,
+   "other_taken_for_food": 0
+  },
+  {
+   "threshold": 0.96,
+   "food_right": 1,
+   "food_wrong": 1,
+   "other_taken_for_food": 0
+  }
+ ],
+ "food": [
+  {
+   "word": "passata",
+   "score": 0.997,
+   "alias": "passata",
+   "name": "Tomato"
+  },
+  {
+   "word": "scampi",
+   "score": 0.86,
+   "alias": "akpi",
+   "name": "Akpi"
+  },
+  {
+   "word": "pork mince",
+   "score": 0.919,
+   "alias": "mince",
+   "name": "Beef"
+  },
+  {
+   "word": "clementine",
+   "score": 0.878,
+   "alias": "linguine",
+   "name": "Linguine"
+  },
+  {
+   "word": "gnocchi",
+   "score": 0.998,
+   "alias": "gnocchi",
+   "name": "Gnocchi"
+  },
+  {
+   "word": "edamame",
+   "score": 0.908,
+   "alias": "atama",
+   "name": "Atama"
+  },
+  {
+   "word": "streaky rashers",
+   "score": 0.845,
+   "alias": "steaks",
+   "name": "Beef"
+  },
+  {
+   "word": "sirloin",
+   "score": 0.875,
+   "alias": "syrup",
+   "name": "Syrup"
+  },
+  {
+   "word": "drumsticks",
+   "score": 0.881,
+   "alias": "crabstick",
+   "name": "Imitation Crab"
+  },
+  {
+   "word": "ciabatta",
+   "score": 0.878,
+   "alias": "batat",
+   "name": "Sweet Potato"
+  },
+  {
+   "word": "polędwica",
+   "score": 0.877,
+   "alias": "polenta",
+   "name": "Cornmeal"
+  },
+  {
+   "word": "mandarynki",
+   "score": 0.957,
+   "alias": "mandarynka",
+   "name": "Orange"
+  },
+  {
+   "word": "makrela wędzona",
+   "score": 0.923,
+   "alias": "papryka wędzona",
+   "name": "Paprika"
+  },
+  {
+   "word": "oscypek",
+   "score": 0.88,
+   "alias": "rzodkiewka",
+   "name": "Radish"
+  },
+  {
+   "word": "fasolnik",
+   "score": 0.948,
+   "alias": "fasolka",
+   "name": "Green Bean"
+  },
+  {
+   "word": "ciecierzyca konserwowa",
+   "score": 0.945,
+   "alias": "ciecierzyca",
+   "name": "Chickpea"
+  },
+  {
+   "word": "indycze udziec",
+   "score": 0.89,
+   "alias": "pierś z indyka",
+   "name": "Turkey"
+  },
+  {
+   "word": "kluski",
+   "score": 0.899,
+   "alias": "kurki",
+   "name": "Mushroom"
+  },
+  {
+   "word": "bataty pieczone",
+   "score": 0.915,
+   "alias": "batat",
+   "name": "Sweet Potato"
+  },
+  {
+   "word": "cykoria",
+   "score": 0.932,
+   "alias": "cykoria endywia",
+   "name": "Chicory"
+  }
+ ],
+ "other": [
+  {
+   "word": "kitchen",
+   "score": 0.901,
+   "alias": "cottage",
+   "name": "Cottage Cheese"
+  },
+  {
+   "word": "sunday",
+   "score": 0.89,
+   "alias": "date",
+   "name": "Date"
+  },
+  {
+   "word": "hungry",
+   "score": 0.889,
+   "alias": "milk",
+   "name": "Milk"
+  },
+  {
+   "word": "children",
+   "score": 0.897,
+   "alias": "chickens",
+   "name": "Chicken"
+  },
+  {
+   "word": "quickly",
+   "score": 0.891,
+   "alias": "date",
+   "name": "Date"
+  },
+  {
+   "word": "birthday",
+   "score": 0.913,
+   "alias": "date",
+   "name": "Date"
+  },
+  {
+   "word": "neighbour",
+   "score": 0.865,
+   "alias": "cottage",
+   "name": "Cottage Cheese"
+  },
+  {
+   "word": "expensive",
+   "score": 0.866,
+   "alias": "black",
+   "name": "Pepper"
+  },
+  {
+   "word": "cheap",
+   "score": 0.878,
+   "alias": "chocolate",
+   "name": "Chocolate"
+  },
+  {
+   "word": "train",
+   "score": 0.878,
+   "alias": "grain",
+   "name": "Grains"
+  },
+  {
+   "word": "oven",
+   "score": 0.888,
+   "alias": "onion",
+   "name": "Onion"
+  },
+  {
+   "word": "weekend",
+   "score": 0.879,
+   "alias": "date",
+   "name": "Date"
+  },
+  {
+   "word": "recipe",
+   "score": 0.919,
+   "alias": "seafood recipes",
+   "name": "Seafood"
+  },
+  {
+   "word": "healthy",
+   "score": 0.884,
+   "alias": "vegetables",
+   "name": "Vegetable"
+  },
+  {
+   "word": "guests",
+   "score": 0.878,
+   "alias": "dates",
+   "name": "Date"
+  },
+  {
+   "word": "kuchnia",
+   "score": 0.906,
+   "alias": "mięso",
+   "name": "Meat"
+  },
+  {
+   "word": "niedziela",
+   "score": 0.905,
+   "alias": "wędlina",
+   "name": "Meat"
+  },
+  {
+   "word": "szybko",
+   "score": 0.876,
+   "alias": "chuck",
+   "name": "Beef"
+  },
+  {
+   "word": "dzieci",
+   "score": 0.885,
+   "alias": "ciasto",
+   "name": "Dough"
+  },
+  {
+   "word": "goście",
+   "score": 0.901,
+   "alias": "gęś",
+   "name": "Goose"
+  },
+  {
+   "word": "tani",
+   "score": 0.906,
+   "alias": "tuna",
+   "name": "Tuna"
+  },
+  {
+   "word": "pomysł",
+   "score": 0.875,
+   "alias": "wędlina",
+   "name": "Meat"
+  },
+  {
+   "word": "garnek",
+   "score": 0.914,
+   "alias": "granat",
+   "name": "Pomegranate"
+  },
+  {
+   "word": "patelnia",
+   "score": 0.883,
+   "alias": "plantain",
+   "name": "Plantain"
+  },
+  {
+   "word": "sobota",
+   "score": 0.925,
+   "alias": "soba",
+   "name": "Soba"
+  },
+  {
+   "word": "promocja",
+   "score": 0.876,
+   "alias": "pomarańcza",
+   "name": "Orange"
+  },
+  {
+   "word": "sklep",
+   "score": 0.89,
+   "alias": "czekolada",
+   "name": "Chocolate"
+  },
+  {
+   "word": "zdrowe",
+   "score": 0.888,
+   "alias": "mięso",
+   "name": "Meat"
+  },
+  {
+   "word": "dieta",
+   "score": 0.881,
+   "alias": "date",
+   "name": "Date"
+  },
+  {
+   "word": "wieczór",
+   "score": 0.881,
+   "alias": "wątróbka",
+   "name": "Liver"
+  }
+ ]
+}

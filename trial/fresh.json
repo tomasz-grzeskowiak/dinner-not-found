@@ -1,0 +1,513 @@
+[
+ {
+  "id": 1,
+  "lang": "en",
+  "text": "eggs milk flour butter",
+  "expected": [
+   [
+    "Egg"
+   ],
+   [
+    "Milk"
+   ],
+   [
+    "Flour",
+    "Wheat Flour"
+   ],
+   [
+    "Butter"
+   ]
+  ]
+ },
+ {
+  "id": 2,
+  "lang": "en",
+  "text": "So I bought too many peaches and there's also ricotta and some honey",
+  "expected": [
+   [
+    "Peach"
+   ],
+   [
+    "Ricotta"
+   ],
+   [
+    "Honey"
+   ]
+  ]
+ },
+ {
+  "id": 3,
+  "lang": "en",
+  "text": "Half a pack of bacon, 3 eggs, parmesan, spaghetti",
+  "expected": [
+   [
+    "Bacon"
+   ],
+   [
+    "Egg"
+   ],
+   [
+    "Parmesan Cheese"
+   ],
+   [
+    "Spaghetti",
+    "Pasta"
+   ]
+  ]
+ },
+ {
+  "id": 4,
+  "lang": "en",
+  "text": "cauliflower + curry powder + natural yogurt",
+  "expected": [
+   [
+    "Cauliflower"
+   ],
+   [
+    "Curry Powder"
+   ],
+   [
+    "Yogurt"
+   ]
+  ]
+ },
+ {
+  "id": 5,
+  "lang": "en",
+  "text": "we have pumpkin, lentils, cumin and no cream",
+  "expected": [
+   [
+    "Pumpkin"
+   ],
+   [
+    "Lentil"
+   ],
+   [
+    "Cumin"
+   ]
+  ]
+ },
+ {
+  "id": 6,
+  "lang": "en",
+  "text": "A whole chicken, lemons, fresh thyme and baby potatoes",
+  "expected": [
+   [
+    "Chicken"
+   ],
+   [
+    "Lemon"
+   ],
+   [
+    "Thyme"
+   ],
+   [
+    "Potato"
+   ]
+  ]
+ },
+ {
+  "id": 7,
+  "lang": "en",
+  "text": "asparagus, hollandaise, poached eggs",
+  "expected": [
+   [
+    "Asparagus"
+   ],
+   [
+    "Egg"
+   ],
+   [
+    "Hollandaise Sauce",
+    "Hollandaise"
+   ]
+  ]
+ },
+ {
+  "id": 8,
+  "lang": "en",
+  "text": "tofu, pak choi, ginger and some leftover rice noodles",
+  "expected": [
+   [
+    "Tofu"
+   ],
+   [
+    "Bok Choy"
+   ],
+   [
+    "Ginger"
+   ],
+   [
+    "Noodle",
+    "Rice Noodle"
+   ]
+  ]
+ },
+ {
+  "id": 9,
+  "lang": "en",
+  "text": "Is there anything I can do with beetroot and goat cheese?",
+  "expected": [
+   [
+    "Beet"
+   ],
+   [
+    "Goat Cheese"
+   ]
+  ]
+ },
+ {
+  "id": 10,
+  "lang": "en",
+  "text": "red cabbage, apple, a little red wine vinegar",
+  "expected": [
+   [
+    "Cabbage",
+    "Red Cabbage"
+   ],
+   [
+    "Apple"
+   ],
+   [
+    "Vinegar"
+   ]
+  ]
+ },
+ {
+  "id": 11,
+  "lang": "en",
+  "text": "brussel sprouts, chestnuts, pancetta",
+  "expected": [
+   [
+    "Brussels Sprout"
+   ],
+   [
+    "Chestnut"
+   ],
+   [
+    "Pancetta"
+   ]
+  ]
+ },
+ {
+  "id": 12,
+  "lang": "en",
+  "text": "ground pork, cabbage, soy sauce, dumpling wrappers",
+  "expected": [
+   [
+    "Pork"
+   ],
+   [
+    "Cabbage"
+   ],
+   [
+    "Soy Sauce"
+   ],
+   [
+    "Dumpling Wrapper",
+    "Wonton Wrapper"
+   ]
+  ]
+ },
+ {
+  "id": 13,
+  "lang": "en",
+  "text": "my kids only eat pasta, peas and cheese",
+  "expected": [
+   [
+    "Pasta"
+   ],
+   [
+    "Pea"
+   ],
+   [
+    "Cheese"
+   ]
+  ]
+ },
+ {
+  "id": 14,
+  "lang": "en",
+  "text": "stale croissants, dark chocolate, cream",
+  "expected": [
+   [
+    "Croissant"
+   ],
+   [
+    "Chocolate"
+   ],
+   [
+    "Cream"
+   ]
+  ]
+ },
+ {
+  "id": 15,
+  "lang": "en",
+  "text": "ran out of eggs but I do have bananas, yoghurt and oats",
+  "expected": [
+   [
+    "Banana"
+   ],
+   [
+    "Yogurt"
+   ],
+   [
+    "Oats"
+   ]
+  ]
+ },
+ {
+  "id": 16,
+  "lang": "pl",
+  "text": "jajka mleko mąka masło",
+  "expected": [
+   [
+    "Egg"
+   ],
+   [
+    "Milk"
+   ],
+   [
+    "Flour",
+    "Wheat Flour"
+   ],
+   [
+    "Butter"
+   ]
+  ]
+ },
+ {
+  "id": 17,
+  "lang": "pl",
+  "text": "Kupiłam za dużo śliwek, jest też cynamon i kruszonka",
+  "expected": [
+   [
+    "Plum"
+   ],
+   [
+    "Cinnamon"
+   ]
+  ]
+ },
+ {
+  "id": 18,
+  "lang": "pl",
+  "text": "makaron, śmietanka 30%, łosoś wędzony, szpinak",
+  "expected": [
+   [
+    "Pasta"
+   ],
+   [
+    "Cream"
+   ],
+   [
+    "Smoked Salmon",
+    "Salmon"
+   ],
+   [
+    "Spinach"
+   ]
+  ]
+ },
+ {
+  "id": 19,
+  "lang": "pl",
+  "text": "kalafior, bułka tarta i masełko",
+  "expected": [
+   [
+    "Cauliflower"
+   ],
+   [
+    "Bread Crumbs"
+   ],
+   [
+    "Butter"
+   ]
+  ]
+ },
+ {
+  "id": 20,
+  "lang": "pl",
+  "text": "mam dynię, soczewicę i kumin, ale brak śmietany",
+  "expected": [
+   [
+    "Pumpkin"
+   ],
+   [
+    "Lentil"
+   ],
+   [
+    "Cumin"
+   ]
+  ]
+ },
+ {
+  "id": 21,
+  "lang": "pl",
+  "text": "cały kurczak, cytryny, tymianek, młode ziemniaki",
+  "expected": [
+   [
+    "Chicken"
+   ],
+   [
+    "Lemon"
+   ],
+   [
+    "Thyme"
+   ],
+   [
+    "Potato"
+   ]
+  ]
+ },
+ {
+  "id": 22,
+  "lang": "pl",
+  "text": "szparagi i jajka, bez boczku",
+  "expected": [
+   [
+    "Asparagus"
+   ],
+   [
+    "Egg"
+   ]
+  ]
+ },
+ {
+  "id": 23,
+  "lang": "pl",
+  "text": "wołowina na gulasz, cebule, papryka w proszku, kminek",
+  "expected": [
+   [
+    "Beef"
+   ],
+   [
+    "Onion"
+   ],
+   [
+    "Paprika"
+   ],
+   [
+    "Caraway"
+   ]
+  ]
+ },
+ {
+  "id": 24,
+  "lang": "pl",
+  "text": "czy z buraków i koziego sera da się coś zrobić",
+  "expected": [
+   [
+    "Beet"
+   ],
+   [
+    "Goat Cheese"
+   ]
+  ]
+ },
+ {
+  "id": 25,
+  "lang": "pl",
+  "text": "kapusta kiszona, grzyby suszone, groch",
+  "expected": [
+   [
+    "Sauerkraut"
+   ],
+   [
+    "Mushroom"
+   ],
+   [
+    "Pea"
+   ]
+  ]
+ },
+ {
+  "id": 26,
+  "lang": "pl",
+  "text": "dwa jabłka, gruszka, garść orzechów włoskich, miód",
+  "expected": [
+   [
+    "Apple"
+   ],
+   [
+    "Pear"
+   ],
+   [
+    "Walnut"
+   ],
+   [
+    "Honey"
+   ]
+  ]
+ },
+ {
+  "id": 27,
+  "lang": "pl",
+  "text": "mięso mielone wieprzowe, ryż, kapusta, przecier",
+  "expected": [
+   [
+    "Pork",
+    "Meat"
+   ],
+   [
+    "Rice"
+   ],
+   [
+    "Cabbage"
+   ],
+   [
+    "Tomato Paste",
+    "Tomato"
+   ]
+  ]
+ },
+ {
+  "id": 28,
+  "lang": "pl",
+  "text": "dzieci jedzą tylko makaron z serem i groszek",
+  "expected": [
+   [
+    "Pasta"
+   ],
+   [
+    "Cheese"
+   ],
+   [
+    "Pea"
+   ]
+  ]
+ },
+ {
+  "id": 29,
+  "lang": "pl",
+  "text": "ugotowałam za dużo kaszy jaglanej, mam też rodzynki i mleko",
+  "expected": [
+   [
+    "Millet"
+   ],
+   [
+    "Raisin"
+   ],
+   [
+    "Milk"
+   ]
+  ]
+ },
+ {
+  "id": 30,
+  "lang": "pl",
+  "text": "skończyły mi się jajka, ale mam banany, jogurt i płatki owsiane",
+  "expected": [
+   [
+    "Banana"
+   ],
+   [
+    "Yogurt"
+   ],
+   [
+    "Oats"
+   ]
+  ]
+ }
+]

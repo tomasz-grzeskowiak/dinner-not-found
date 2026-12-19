@@ -1,0 +1,74 @@
+# 404: Dinner not found
+
+Type what is in your fridge and see real recipes you can cook with it: what you have, what is missing, and where each recipe comes from.
+
+**Open it: [tomasz-grzeskowiak.github.io/dinner-not-found](https://tomasz-grzeskowiak.github.io/dinner-not-found/)**
+
+![The page looks like the index of a cookbook: ingredients on the left with dishes under them, the open recipe on the right](docs/index.jpg)
+
+It understands a list or a whole sentence, in English or Polish: "eggs, half a courgette and the rest of the feta", "mam jajka, mleko i trochę mąki".
+
+The page is built like the index at the back of a cookbook. Where the page number would be, it says what you still need to buy. When nothing matches, the calm cookbook turns into a browser error. The joke is on top, the advice is real: it works out what you could add and how many dishes that would open.
+
+![An error page: This dinner can't be reached. Mango took too long to become dinner. Try adding chicken](docs/error.jpg)
+
+## How it works
+
+Everything runs in your browser. There is no server, no account and no language model, and what you type is not sent anywhere.
+
+1. **The recipes are prepared once.** Scripts download 4,078 recipes, clean the wiki markup and give every ingredient one name, so "scallions" and "spring onions" are the same thing.
+2. **A dictionary reads your sentence.** It knows 783 ingredients, English and Polish word endings, and phrases such as "no onions" or "nie mam cebuli".
+3. **The search compares your list with every recipe.** Dishes that use more of your food and need less shopping come first. At most two things can be missing, or three for an ingredient that has nothing better.
+4. **You can correct it.** The page shows what it understood, names the words it did not know, and lets you remove anything.
+
+## Does it understand sentences?
+
+Mostly. That question was tested before the page was built, with a limit set in advance: 27 of 30 new sentences had to be read perfectly.
+
+**It got 24, so the test failed.** The dictionary found 91 of 97 ingredients and added nothing wrong, but six words were missing. A small language model reached 26, still too few for a download of about 130 MB. That is why the page suggests ingredients while you type and always shows its list, instead of asking you to trust it. Details: [TRIAL.md](TRIAL.md).
+
+## What it can get wrong
+
+- **It is not safe for allergies.** A program read the ingredients. In 609 of 35,130 ingredient lines it found nothing it knows, and it can be wrong in others. Lines it cannot read are counted as missing, unless the recipe calls them optional.
+- Some recipes use things in the steps that are not on their own ingredient list.
+- Volunteers wrote the recipes, and nobody has cooked them all to check.
+- Salt, pepper, oil and water are always counted as yours.
+- It checks what you have, not how much.
+
+## Run it
+
+You need Node 24 or newer (tested on 25.9).
+
+```
+npm install
+npm run dev
+npm test
+```
+
+The prepared recipes are in `public/data`. To build them again from the sources you also need Python (tested on 3.14) and about ten minutes, because the download is slow on purpose:
+
+```
+python scripts/fetch_recipes.py
+python scripts/fetch_polish_names.py
+npm run data
+```
+
+## Sources and licences
+
+| What | Source | Licence |
+|---|---|---|
+| 3,632 recipes | [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| 446 recipes | [Public Domain Recipes](https://github.com/ronaldl29/public-domain-recipes) | Unlicense |
+| Some Polish names | [Wikidata](https://www.wikidata.org/) | CC0 |
+| Font | [EB Garamond](https://github.com/octaviopardo/EBGaramond12) | SIL Open Font License |
+| Code | this repository | [MIT](LICENSE) |
+
+The recipes from Wikibooks stay under CC BY-SA 4.0, also in `public/data`. They were laid out again, without pictures and footnotes, and every recipe links to its original page.
+
+## Next
+
+A wild card: one dish invented by AI next to the real ones, checked by a program and labelled "Nobody cooked this".
+
+---
+
+Made by Tomasz Grześkowiak with AI-assisted development.
