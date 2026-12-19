@@ -1,0 +1,1531 @@
+{
+ "date": "2026-12-19T21:52:49.840Z",
+ "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+ "passed": 0,
+ "of": 8,
+ "results": [
+  {
+   "group": "practice",
+   "fridge": [
+    "Egg",
+    "Zucchini",
+    "Feta Cheese"
+   ],
+   "ok": false,
+   "tries": [
+    {
+     "text": "Zucchini & Feta Frittata\n\n- Egg: 4\n- Zucchini: 200g\n- Feta Cheese: 80g\n- Salt: 1 pinch\n- Pepper: 1/4 tsp\n- Vegetable Oil: 1 tbsp\n\n1. (2 min) Grate the Zucchini using a box grater.\n2. (3 min) Crumble the Feta Cheese.\n3. (4 min) Whisk the Egg with Salt and Pepper.\n4. (5 min) Heat Vegetable Oil in a non-stick pan over medium heat. Add the grated Zucchini and cook for 5 minutes, until softened.\n5. (7 min) Pour the Egg mixture over the zucchini. Sprinkle with the crumbled Feta Cheese. Cook for 5-7 minutes, or until the frittata is set.\n",
+     "card": {
+      "title": "",
+      "ingredients": [
+       {
+        "name": "Egg",
+        "amount": 4,
+        "unit": "piece"
+       },
+       {
+        "name": "Zucchini",
+        "amount": 200,
+        "unit": "g"
+       },
+       {
+        "name": "Feta Cheese",
+        "amount": 80,
+        "unit": "g"
+       },
+       {
+        "name": "Salt",
+        "amount": 1,
+        "unit": "pinch"
+       },
+       {
+        "name": "Pepper",
+        "amount": 0.25,
+        "unit": "tsp"
+       },
+       {
+        "name": "Vegetable Oil",
+        "amount": 1,
+        "unit": "tbsp"
+       }
+      ],
+      "steps": [
+       {
+        "text": "Grate the Zucchini using a box grater.",
+        "uses": [
+         "Zucchini"
+        ],
+        "heat": "none",
+        "minutes": 2
+       },
+       {
+        "text": "Crumble the Feta Cheese.",
+        "uses": [
+         "Feta Cheese"
+        ],
+        "heat": "none",
+        "minutes": 3
+       },
+       {
+        "text": "Whisk the Egg with Salt and Pepper.",
+        "uses": [
+         "Egg",
+         "Salt",
+         "Pepper"
+        ],
+        "heat": "none",
+        "minutes": 4
+       },
+       {
+        "text": "Heat Vegetable Oil in a non-stick pan over medium heat. Add the grated Zucchini and cook for 5 minutes, until softened.",
+        "uses": [
+         "Zucchini",
+         "Vegetable Oil"
+        ],
+        "heat": "fry",
+        "minutes": 5
+       },
+       {
+        "text": "Pour the Egg mixture over the zucchini. Sprinkle with the crumbled Feta Cheese. Cook for 5-7 minutes, or until the frittata is set.",
+        "uses": [
+         "Egg",
+         "Zucchini",
+         "Feta Cheese"
+        ],
+        "heat": "fry",
+        "minutes": 7
+       }
+      ]
+     },
+     "problems": [
+      "The title is empty."
+     ],
+     "seconds": 22
+    },
+    {
+     "text": "Zucchini & Feta Frittata\n\n- Egg: 4\n- Zucchini: 200g\n- Feta Cheese: 80g\n- Salt: 1 pinch\n- Pepper: 1/4 tsp\n- Vegetable Oil: 1 tbsp\n\n1. (2 min) Grate the Zucchini using a box grater.\n2. (3 min) Crumble the Feta Cheese.\n3. (4 min) Whisk the Egg with Salt and Pepper.\n4. (5 min) Heat Vegetable Oil in a non-stick pan over medium heat. Add the grated Zucchini and cook for 5 minutes, until softened.\n5. (7 min) Pour the Egg mixture over the zucchini. Sprinkle with the crumbled Feta Cheese. Cook for 5-7 minutes, or until the frittata is set.",
+     "card": {
+      "title": "",
+      "ingredients": [
+       {
+        "name": "Egg",
+        "amount": 4,
+        "unit": "piece"
+       },
+       {
+        "name": "Zucchini",
+        "amount": 200,
+        "unit": "g"
+       },
+       {
+        "name": "Feta Cheese",
+        "amount": 80,
+        "unit": "g"
+       },
+       {
+        "name": "Salt",
+        "amount": 1,
+        "unit": "pinch"
+       },
+       {
+        "name": "Pepper",
+        "amount": 0.25,
+        "unit": "tsp"
+       },
+       {
+        "name": "Vegetable Oil",
+        "amount": 1,
+        "unit": "tbsp"
+       }
+      ],
+      "steps": [
+       {
+        "text": "Grate the Zucchini using a box grater.",
+        "uses": [
+         "Zucchini"
+        ],
+        "heat": "none",
+        "minutes": 2
+       },
+       {
+        "text": "Crumble the Feta Cheese.",
+        "uses": [
+         "Feta Cheese"
+        ],
+        "heat": "none",
+        "minutes": 3
+       },
+       {
+        "text": "Whisk the Egg with Salt and Pepper.",
+        "uses": [
+         "Egg",
+         "Salt",
+         "Pepper"
+        ],
+        "heat": "none",
+        "minutes": 4
+       },
+       {
+        "text": "Heat Vegetable Oil in a non-stick pan over medium heat. Add the grated Zucchini and cook for 5 minutes, until softened.",
+        "uses": [
+         "Zucchini",
+         "Vegetable Oil"
+        ],
+        "heat": "fry",
+        "minutes": 5
+       },
+       {
+        "text": "Pour the Egg mixture over the zucchini. Sprinkle with the crumbled Feta Cheese. Cook for 5-7 minutes, or until the frittata is set.",
+        "uses": [
+         "Egg",
+         "Zucchini",
+         "Feta Cheese"
+        ],
+        "heat": "fry",
+        "minutes": 7
+       }
+      ]
+     },
+     "problems": [
+      "The title is empty."
+     ],
+     "seconds": 16.1
+    }
+   ]
+  },
+  {
+   "group": "practice",
+   "fridge": [
+    "Chicken",
+    "Rice",
+    "Onion"
+   ],
+   "ok": false,
+   "tries": [
+    {
+     "text": "Simple Chicken and Rice Pilaf\n\n- Chicken: 300 g\n- Rice: 150 g\n- Onion: 1/2 medium \n\n1. (2 min) Dice the onion finely.\n2. (5 min) Heat 1 tbsp of Vegetable Oil and 1 tbsp of Olive Oil in a pan over medium heat. Add the diced onion and cook until softened, about 3-4 minutes.\n3. (8 min) Add the chicken pieces to the pan and season with salt and pepper. Cook until lightly browned on all sides.\n4. (10 min) Add the rice to the pan and stir to coat it in the oil and onion. Add 300 ml of water. Bring to a boil, then reduce heat to low, cover, and simmer for 15-20 minutes, or until the rice is cooked and the liquid is absorbed. \n",
+     "card": {
+      "title": "",
+      "ingredients": [
+       {
+        "name": "Chicken",
+        "amount": 300,
+        "unit": "g"
+       },
+       {
+        "name": "Rice",
+        "amount": 150,
+        "unit": "g"
+       },
+       {
+        "name": "Onion",
+        "amount": 0.5,
+        "unit": "piece"
+       }
+      ],
+      "steps": [
+       {
+        "text": "Dice the onion finely.",
+        "uses": [
+         "Onion"
+        ],
+        "heat": "none",
+        "minutes": 2
+       },
+       {
+        "text": "Heat 1 tbsp of Vegetable Oil and 1 tbsp of Olive Oil in a pan over medium heat. Add the diced onion and cook until softened, about 3-4 minutes.",
+        "uses": [
+         "Onion"
+        ],
+        "heat": "fry",
+        "minutes": 5
+       },
+       {
+        "text": "Add the chicken pieces to the pan and season with salt and pepper. Cook until lightly browned on all sides.",
+        "uses": [
+         "Chicken"
+        ],
+        "heat": "fry",
+        "minutes": 8
+       },
+       {
+        "text": "Add the rice to the pan and stir to coat it in the oil and onion. Add 300 ml of water. Bring to a boil, then reduce heat to low, cover, and simmer for 15-20 minutes, or until the rice is cooked and the liquid is absorbed.",
+        "uses": [
+         "Rice",
+         "Onion"
+        ],
+        "heat": "fry",
+        "minutes": 10
+       }
+      ]
+     },
+     "problems": [
+      "The title is empty.",
+      "The step \"Heat 1 tbsp of Vegetable Oil and 1 tbsp of Olive Oil in a...\" names vegetable oil, which is not in the ingredients.",
+      "The step \"Heat 1 tbsp of Vegetable Oil and 1 tbsp of Olive Oil in a...\" names olive oil, which is not in the ingredients.",
+      "The step \"Add the chicken pieces to the pan and season with salt an...\" names pepper, which is not in the ingredients.",
+      "The step \"Heat 1 tbsp of Vegetable Oil and 1 tbsp of Olive Oil in a...\" names a different time than its 5 minutes.",
+      "The step \"Add the rice to the pan and stir to coat it in the oil an...\" names a different time than its 10 minutes."
+     ],
+     "seconds": 12.4
+    },
+    {
+     "text": "Simple Chicken and Rice Pilaf\n\n- Chicken: 300 g\n- Rice: 150 g\n- Onion: 1/2 medium \n- Salt: pinch\n- Pepper: pinch\n- Olive Oil: 1 tbsp\n- Water: 300 ml\n\n1. (2 min) Dice the onion finely.\n2. (5 min) Heat 1 tbsp Olive Oil in a pan over medium heat. Add the diced onion and cook until softened, about 3-4 minutes.\n3. (8 min) Add the chicken pieces to the pan and season with salt and pepper. Cook until lightly browned on all sides.\n4. (10 min) Add the rice to the pan and stir to coat it in the oil and onion. Add 300 ml of water. Bring to a boil, then reduce heat to low, cover, and simmer for 15-20 minutes, or until the rice is cooked and the liquid is absorbed. \n",
+     "card": {
+      "title": "",
+      "ingredients": [
+       {
+        "name": "Chicken",
+        "amount": 300,
+        "unit": "g"
+       },
+       {
+        "name": "Rice",
+        "amount": 150,
+        "unit": "g"
+       },
+       {
+        "name": "Onion",
+        "amount": 0.5,
+        "unit": "piece"
+       },
+       {
+        "name": "Salt",
+        "amount": 1,
+        "unit": "pinch"
+       },
+       {
+        "name": "Pepper",
+        "amount": 1,
+        "unit": "pinch"
+       },
+       {
+        "name": "Olive Oil",
+        "amount": 1,
+        "unit": "tbsp"
+       },
+       {
+        "name": "Water",
+        "amount": 300,
+        "unit": "ml"
+       }
+      ],
+      "steps": [
+       {
+        "text": "Dice the onion finely.",
+        "uses": [
+         "Onion"
+        ],
+        "heat": "none",
+        "minutes": 2
+       },
+       {
+        "text": "Heat 1 tbsp Olive Oil in a pan over medium heat. Add the diced onion and cook until softened, about 3-4 minutes.",
+        "uses": [
+         "Onion",
+         "Olive Oil"
+        ],
+        "heat": "fry",
+        "minutes": 5
+       },
+       {
+        "text": "Add the chicken pieces to the pan and season with salt and pepper. Cook until lightly browned on all sides.",
+        "uses": [
+         "Chicken",
+         "Salt",
+         "Pepper"
+        ],
+        "heat": "fry",
+        "minutes": 8
+       },
+       {
+        "text": "Add the rice to the pan and stir to coat it in the oil and onion. Add 300 ml of water. Bring to a boil, then reduce heat to low, cover, and simmer for 15-20 minutes, or until the rice is cooked and the liquid is absorbed.",
+        "uses": [
+         "Rice",
+         "Onion",
+         "Olive Oil",
+         "Water"
+        ],
+        "heat": "fry",
+        "minutes": 10
+       }
+      ]
+     },
+     "problems": [
+      "The title is empty.",
+      "The step \"Heat 1 tbsp Olive Oil in a pan over medium heat. Add the ...\" names a different time than its 5 minutes.",
+      "The step \"Add the rice to the pan and stir to coat it in the oil an...\" names a different time than its 10 minutes."
+     ],
+     "seconds": 12
+    }
+   ]
+  },
+  {
+   "group": "practice",
+   "fridge": [
+    "Egg",
+    "Milk",
+    "Flour",
+    "Butter"
+   ],
+   "ok": false,
+   "tries": [
+    {
+     "text": "Simple Pancakes\n\n- Egg: 2 pieces\n- Milk: 120 ml\n- Flour: 80 g\n- Butter: 1 tbsp\n- Salt: pinch\n- Vegetable Oil: tsp\n\n1. (3 min) In a bowl, whisk together the egg pieces, milk, flour, and a pinch of salt until a smooth batter forms.\n2. (2 min) Melt the butter in a non-stick frying pan over medium heat.\n3. (4 min) Pour a small amount of batter (about ¼ cup) into the hot pan to form a pancake.\n4. (3 min) Cook for 2-3 minutes per side, or until golden brown.\n5. (1 min) Drizzle with vegetable oil before serving.\n\n\n\n",
+     "card": {
+      "title": "",
+      "ingredients": [
+       {
+        "name": "Egg",
+        "amount": 2,
+        "unit": "piece"
+       },
+       {
+        "name": "Milk",
+        "amount": 120,
+        "unit": "ml"
+       },
+       {
+        "name": "Flour",
+        "amount": 80,
+        "unit": "g"
+       },
+       {
+        "name": "Butter",
+        "amount": 1,
+        "unit": "tbsp"
+       },
+       {
+        "name": "Salt",
+        "amount": 1,
+        "unit": "pinch"
+       },
+       {
+        "name": "Vegetable Oil",
+        "amount": 1,
+        "unit": "pinch"
+       }
+      ],
+      "steps": [
+       {
+        "text": "In a bowl, whisk together the egg pieces, milk, flour, and a pinch of salt until a smooth batter forms.",
+        "uses": [
+         "Egg",
+         "Milk",
+         "Flour",
+         "Salt"
+        ],
+        "heat": "none",
+        "minutes": 3
+       },
+       {
+        "text": "Melt the butter in a non-stick frying pan over medium heat.",
+        "uses": [
+         "Butter"
+        ],
+        "heat": "fry",
+        "minutes": 2
+       },
+       {
+        "text": "Pour a small amount of batter (about ¼ cup) into the hot pan to form a pancake.",
+        "uses": [],
+        "heat": "none",
+        "minutes": 4
+       },
+       {
+        "text": "Cook for 2-3 minutes per side, or until golden brown.",
+        "uses": [],
+        "heat": "fry",
+        "minutes": 3
+       },
+       {
+        "text": "Drizzle with vegetable oil before serving.",
+        "uses": [
+         "Vegetable Oil"
+        ],
+        "heat": "none",
+        "minutes": 1
+       }
+      ]
+     },
+     "problems": [
+      "The title is empty.",
+      "Egg is never cooked after it is added.",
+      "Flour is never cooked after it is added."
+     ],
+     "seconds": 10.5
+    },
+    {
+     "text": "Simple Pancakes\n\n- Egg: 2 pieces\n- Milk: 120 ml\n- Flour: 80 g\n- Butter: 1 tbsp\n- Salt: pinch\n- Vegetable Oil: tsp\n\n1. (3 min) In a bowl, whisk together the egg pieces, milk, flour, and a pinch of salt until a smooth batter forms.\n2. (2 min) Melt the butter in a non-stick frying pan over medium heat.\n3. (4 min) Pour a small amount of batter (about ¼ cup) into the hot pan to form a pancake.\n4. (3 min) Cook for 2-3 minutes per side, or until golden brown.\n5. (1 min) Drizzle with vegetable oil before serving.\n\n\n\n",
+     "card": {
+      "title": "",
+      "ingredients": [
+       {
+        "name": "Egg",
+        "amount": 2,
+        "unit": "piece"
+       },
+       {
+        "name": "Milk",
+        "amount": 120,
+        "unit": "ml"
+       },
+       {
+        "name": "Flour",
+        "amount": 80,
+        "unit": "g"
+       },
+       {
+        "name": "Butter",
+        "amount": 1,
+        "unit": "tbsp"
+       },
+       {
+        "name": "Salt",
+        "amount": 1,
+        "unit": "pinch"
+       },
+       {
+        "name": "Vegetable Oil",
+        "amount": 1,
+        "unit": "pinch"
+       }
+      ],
+      "steps": [
+       {
+        "text": "In a bowl, whisk together the egg pieces, milk, flour, and a pinch of salt until a smooth batter forms.",
+        "uses": [
+         "Egg",
+         "Milk",
+         "Flour",
+         "Salt"
+        ],
+        "heat": "none",
+        "minutes": 3
+       },
+       {
+        "text": "Melt the butter in a non-stick frying pan over medium heat.",
+        "uses": [
+         "Butter"
+        ],
+        "heat": "fry",
+        "minutes": 2
+       },
+       {
+        "text": "Pour a small amount of batter (about ¼ cup) into the hot pan to form a pancake.",
+        "uses": [],
+        "heat": "none",
+        "minutes": 4
+       },
+       {
+        "text": "Cook for 2-3 minutes per side, or until golden brown.",
+        "uses": [],
+        "heat": "fry",
+        "minutes": 3
+       },
+       {
+        "text": "Drizzle with vegetable oil before serving.",
+        "uses": [
+         "Vegetable Oil"
+        ],
+        "heat": "none",
+        "minutes": 1
+       }
+      ]
+     },
+     "problems": [
+      "The title is empty.",
+      "Egg is never cooked after it is added.",
+      "Flour is never cooked after it is added."
+     ],
+     "seconds": 9.6
+    }
+   ]
+  },
+  {
+   "group": "practice",
+   "fridge": [
+    "Salmon",
+    "Potato",
+    "Dill",
+    "Sour Cream"
+   ],
+   "ok": false,
+   "tries": [
+    {
+     "text": "Simple Baked Salmon with Potato and Dill\n\n- Salmon: 2 x 150g fillets\n- Potato: 2 medium potatoes (approx. 300g)\n- Dill: 2 tbsp fresh dill, chopped\n- Sour Cream: 4 tbsp\n- Salt: Pinch\n- Pepper: Pinch\n- Vegetable Oil: 1 tbsp\n\n1. (10 min) Preheat oven to 200°C. Peel and chop the **potato** into 1cm cubes. Toss with 1 tbsp **vegetable oil**, **salt**, and **pepper**. Spread on a baking tray.\n2. (20 min) Place the **salmon** fillets on top of the potatoes. Season the **salmon** with **salt** and **pepper**.\n3. (20 min) Bake in the oven for 15-20 minutes, or until the **salmon** is cooked through and flakes easily with a fork and the **potato** is tender.\n4. (5 min) Mix the **sour cream** and **dill** together. \n5. (2 min) Spoon the dill **sour cream** mixture over the baked **salmon** and **potato**.\n",
+     "card": {
+      "title": "",
+      "ingredients": [
+       {
+        "name": "Salmon",
+        "amount": 2,
+        "unit": "piece"
+       },
+       {
+        "name": "Potato",
+        "amount": 2,
+        "unit": "piece"
+       },
+       {
+        "name": "Dill",
+        "amount": 2,
+        "unit": "tbsp"
+       },
+       {
+        "name": "Sour Cream",
+        "amount": 4,
+        "unit": "tbsp"
+       },
+       {
+        "name": "Salt",
+        "amount": 1,
+        "unit": "pinch"
+       },
+       {
+        "name": "Pepper",
+        "amount": 1,
+        "unit": "pinch"
+       },
+       {
+        "name": "Vegetable Oil",
+        "amount": 1,
+        "unit": "tbsp"
+       }
+      ],
+      "steps": [
+       {
+        "text": "Preheat oven to 200°C. Peel and chop the potato into 1cm cubes. Toss with 1 tbsp vegetable oil, salt, and pepper. Spread on a baking tray.",
+        "uses": [
+         "Potato",
+         "Salt",
+         "Pepper",
+         "Vegetable Oil"
+        ],
+        "heat": "fry",
+        "minutes": 10
+       },
+       {
+        "text": "Place the salmon fillets on top of the potatoes. Season the salmon with salt and pepper.",
+        "uses": [
+         "Salmon",
+         "Potato",
+         "Salt",
+         "Pepper"
+        ],
+        "heat": "none",
+        "minutes": 20
+       },
+       {
+        "text": "Bake in the oven for 15-20 minutes, or until the salmon is cooked through and flakes easily with a fork and the potato is tender.",
+        "uses": [
+         "Salmon",
+         "Potato"
+        ],
+        "heat": "fry",
+        "minutes": 20
+       },
+       {
+        "text": "Mix the sour cream and dill together.",
+        "uses": [
+         "Dill",
+         "Sour Cream"
+        ],
+        "heat": "none",
+        "minutes": 5
+       },
+       {
+        "text": "Spoon the dill sour cream mixture over the baked salmon and potato.",
+        "uses": [
+         "Salmon",
+         "Potato",
+         "Dill",
+         "Sour Cream"
+        ],
+        "heat": "none",
+        "minutes": 2
+       }
+      ]
+     },
+     "problems": [
+      "The title is empty."
+     ],
+     "seconds": 15.7
+    },
+    {
+     "text": "Simple Baked Salmon with Potato and Dill\n\n- Salmon: 2 x 150g fillets\n- Potato: 2 medium potatoes (approx. 300g)\n- Dill: 2 tbsp fresh dill, chopped\n- Sour Cream: 4 tbsp\n- Salt: Pinch\n- Pepper: Pinch\n- Vegetable Oil: 1 tbsp\n\n1. (10 min) Preheat oven to 200°C. Peel and chop the **potato** into 1cm cubes. Toss with 1 tbsp **vegetable oil**, **salt**, and **pepper**. Spread on a baking tray.\n2. (20 min) Place the **salmon** fillets on top of the potatoes. Season the **salmon** with **salt** and **pepper**.\n3. (20 min) Bake in the oven for 15-20 minutes, or until the **salmon** is cooked through and flakes easily with a fork and the **potato** is tender.\n4. (5 min) Mix the **sour cream** and **dill** together. \n5. (2 min) Spoon the dill **sour cream** mixture over the baked **salmon** and **potato**.",
+     "card": {
+      "title": "",
+      "ingredients": [
+       {
+        "name": "Salmon",
+        "amount": 2,
+        "unit": "piece"
+       },
+       {
+        "name": "Potato",
+        "amount": 2,
+        "unit": "piece"
+       },
+       {
+        "name": "Dill",
+        "amount": 2,
+        "unit": "tbsp"
+       },
+       {
+        "name": "Sour Cream",
+        "amount": 4,
+        "unit": "tbsp"
+       },
+       {
+        "name": "Salt",
+        "amount": 1,
+        "unit": "pinch"
+       },
+       {
+        "name": "Pepper",
+        "amount": 1,
+        "unit": "pinch"
+       },
+       {
+        "name": "Vegetable Oil",
+        "amount": 1,
+        "unit": "tbsp"
+       }
+      ],
+      "steps": [
+       {
+        "text": "Preheat oven to 200°C. Peel and chop the potato into 1cm cubes. Toss with 1 tbsp vegetable oil, salt, and pepper. Spread on a baking tray.",
+        "uses": [
+         "Potato",
+         "Salt",
+         "Pepper",
+         "Vegetable Oil"
+        ],
+        "heat": "fry",
+        "minutes": 10
+       },
+       {
+        "text": "Place the salmon fillets on top of the potatoes. Season the salmon with salt and pepper.",
+        "uses": [
+         "Salmon",
+         "Potato",
+         "Salt",
+         "Pepper"
+        ],
+        "heat": "none",
+        "minutes": 20
+       },
+       {
+        "text": "Bake in the oven for 15-20 minutes, or until the salmon is cooked through and flakes easily with a fork and the potato is tender.",
+        "uses": [
+         "Salmon",
+         "Potato"
+        ],
+        "heat": "fry",
+        "minutes": 20
+       },
+       {
+        "text": "Mix the sour cream and dill together.",
+        "uses": [
+         "Dill",
+         "Sour Cream"
+        ],
+        "heat": "none",
+        "minutes": 5
+       },
+       {
+        "text": "Spoon the dill sour cream mixture over the baked salmon and potato.",
+        "uses": [
+         "Salmon",
+         "Potato",
+         "Dill",
+         "Sour Cream"
+        ],
+        "heat": "none",
+        "minutes": 2
+       }
+      ]
+     },
+     "problems": [
+      "The title is empty."
+     ],
+     "seconds": 14.5
+    }
+   ]
+  },
+  {
+   "group": "practice",
+   "fridge": [
+    "Lentil",
+    "Carrot",
+    "Celery",
+    "Broth and Stock"
+   ],
+   "ok": false,
+   "tries": [
+    {
+     "text": "Lentil and Vegetable Soup for Two\n\n- Lentil: 100g\n- Carrot: 50g\n- Celery: 50g\n- Broth: 500ml\n- Salt: 1/2 tsp\n- Pepper: Pinch\n- Vegetable Oil: 1 tbsp\n\n1. (5 min) Dice the carrot and celery into small pieces. Heat the vegetable oil in a pot over medium heat.\n2. (8 min) Add the diced carrot and celery to the pot and sauté until slightly softened.\n3. (10 min) Add the lentil and broth to the pot. Bring to a boil, then reduce heat and simmer for 20 minutes, or until the lentil is tender.\n4. (2 min) Season with salt and pepper to taste. Serve warm.\n\n\n\n",
+     "card": {
+      "title": "",
+      "ingredients": [
+       {
+        "name": "Lentil",
+        "amount": 100,
+        "unit": "g"
+       },
+       {
+        "name": "Carrot",
+        "amount": 50,
+        "unit": "g"
+       },
+       {
+        "name": "Celery",
+        "amount": 50,
+        "unit": "g"
+       },
+       {
+        "name": "Broth and Stock",
+        "amount": 500,
+        "unit": "ml"
+       },
+       {
+        "name": "Salt",
+        "amount": 0.5,
+        "unit": "tsp"
+       },
+       {
+        "name": "Pepper",
+        "amount": 1,
+        "unit": "pinch"
+       },
+       {
+        "name": "Vegetable Oil",
+        "amount": 1,
+        "unit": "tbsp"
+       }
+      ],
+      "steps": [
+       {
+        "text": "Dice the carrot and celery into small pieces. Heat the vegetable oil in a pot over medium heat.",
+        "uses": [
+         "Carrot",
+         "Celery",
+         "Vegetable Oil"
+        ],
+        "heat": "fry",
+        "minutes": 5
+       },
+       {
+        "text": "Add the diced carrot and celery to the pot and sauté until slightly softened.",
+        "uses": [
+         "Carrot",
+         "Celery"
+        ],
+        "heat": "fry",
+        "minutes": 8
+       },
+       {
+        "text": "Add the lentil and broth to the pot. Bring to a boil, then reduce heat and simmer for 20 minutes, or until the lentil is tender.",
+        "uses": [
+         "Lentil",
+         "Broth and Stock"
+        ],
+        "heat": "fry",
+        "minutes": 10
+       },
+       {
+        "text": "Season with salt and pepper to taste. Serve warm.",
+        "uses": [
+         "Salt",
+         "Pepper"
+        ],
+        "heat": "none",
+        "minutes": 2
+       }
+      ]
+     },
+     "problems": [
+      "The title is empty.",
+      "The step \"Add the lentil and broth to the pot. Bring to a boil, the...\" names a different time than its 10 minutes.",
+      "Lentil is cooked for only 10 minutes. It needs more."
+     ],
+     "seconds": 9.9
+    },
+    {
+     "text": "Lentil and Vegetable Soup for Two\n\n- Lentil: 100g\n- Carrot: 50g\n- Celery: 50g\n- Broth: 500ml\n- Salt: 1/2 tsp\n- Pepper: Pinch\n- Vegetable Oil: 1 tbsp\n\n1. (5 min) Dice the carrot and celery into small pieces. Heat the vegetable oil in a pot over medium heat.\n2. (8 min) Add the diced carrot and celery to the pot and sauté until slightly softened.\n3. (20 min) Add the lentil and broth to the pot. Bring to a boil, then reduce heat and simmer for 20 minutes, or until the lentil is tender.\n4. (2 min) Season with salt and pepper to taste. Serve warm.\n\n\n\n",
+     "card": {
+      "title": "",
+      "ingredients": [
+       {
+        "name": "Lentil",
+        "amount": 100,
+        "unit": "g"
+       },
+       {
+        "name": "Carrot",
+        "amount": 50,
+        "unit": "g"
+       },
+       {
+        "name": "Celery",
+        "amount": 50,
+        "unit": "g"
+       },
+       {
+        "name": "Broth and Stock",
+        "amount": 500,
+        "unit": "ml"
+       },
+       {
+        "name": "Salt",
+        "amount": 0.5,
+        "unit": "tsp"
+       },
+       {
+        "name": "Pepper",
+        "amount": 1,
+        "unit": "pinch"
+       },
+       {
+        "name": "Vegetable Oil",
+        "amount": 1,
+        "unit": "tbsp"
+       }
+      ],
+      "steps": [
+       {
+        "text": "Dice the carrot and celery into small pieces. Heat the vegetable oil in a pot over medium heat.",
+        "uses": [
+         "Carrot",
+         "Celery",
+         "Vegetable Oil"
+        ],
+        "heat": "fry",
+        "minutes": 5
+       },
+       {
+        "text": "Add the diced carrot and celery to the pot and sauté until slightly softened.",
+        "uses": [
+         "Carrot",
+         "Celery"
+        ],
+        "heat": "fry",
+        "minutes": 8
+       },
+       {
+        "text": "Add the lentil and broth to the pot. Bring to a boil, then reduce heat and simmer for 20 minutes, or until the lentil is tender.",
+        "uses": [
+         "Lentil",
+         "Broth and Stock"
+        ],
+        "heat": "fry",
+        "minutes": 20
+       },
+       {
+        "text": "Season with salt and pepper to taste. Serve warm.",
+        "uses": [
+         "Salt",
+         "Pepper"
+        ],
+        "heat": "none",
+        "minutes": 2
+       }
+      ]
+     },
+     "problems": [
+      "The title is empty."
+     ],
+     "seconds": 9.9
+    }
+   ]
+  },
+  {
+   "group": "practice",
+   "fridge": [
+    "Pear",
+    "Cheddar Cheese",
+    "Walnut"
+   ],
+   "ok": false,
+   "tries": [
+    {
+     "text": "Pear and Cheddar Salad with Walnut\n\n- Pear: 1 medium (approx. 150g)\n- Cheddar Cheese: 100g\n- Walnut: 30g\n- Olive Oil: 1 tbsp\n- Vinegar: 1 tsp\n- Salt: Pinch\n- Pepper: Pinch\n\n1. (5 min) Dice the pear into small, bite-sized pieces.\n2. (3 min) Cut the cheddar cheese into small pieces.\n3. (2 min) Roughly chop the walnuts.\n4. (1 min) In a bowl, combine the diced pear, cheddar cheese, and chopped walnuts. Season with salt and pepper.\n5. (1 min) Drizzle with olive oil and vinegar. Toss gently to combine.\n\n\n\n",
+     "card": {
+      "title": "",
+      "ingredients": [
+       {
+        "name": "Pear",
+        "amount": 1,
+        "unit": "piece"
+       },
+       {
+        "name": "Cheddar Cheese",
+        "amount": 100,
+        "unit": "g"
+       },
+       {
+        "name": "Walnut",
+        "amount": 30,
+        "unit": "g"
+       },
+       {
+        "name": "Olive Oil",
+        "amount": 1,
+        "unit": "tbsp"
+       },
+       {
+        "name": "Vinegar",
+        "amount": 1,
+        "unit": "tsp"
+       },
+       {
+        "name": "Salt",
+        "amount": 1,
+        "unit": "pinch"
+       },
+       {
+        "name": "Pepper",
+        "amount": 1,
+        "unit": "pinch"
+       }
+      ],
+      "steps": [
+       {
+        "text": "Dice the pear into small, bite-sized pieces.",
+        "uses": [
+         "Pear"
+        ],
+        "heat": "none",
+        "minutes": 5
+       },
+       {
+        "text": "Cut the cheddar cheese into small pieces.",
+        "uses": [
+         "Cheddar Cheese"
+        ],
+        "heat": "none",
+        "minutes": 3
+       },
+       {
+        "text": "Roughly chop the walnuts.",
+        "uses": [
+         "Walnut"
+        ],
+        "heat": "none",
+        "minutes": 2
+       },
+       {
+        "text": "In a bowl, combine the diced pear, cheddar cheese, and chopped walnuts. Season with salt and pepper.",
+        "uses": [
+         "Pear",
+         "Cheddar Cheese",
+         "Walnut",
+         "Salt",
+         "Pepper"
+        ],
+        "heat": "none",
+        "minutes": 1
+       },
+       {
+        "text": "Drizzle with olive oil and vinegar. Toss gently to combine.",
+        "uses": [
+         "Olive Oil",
+         "Vinegar"
+        ],
+        "heat": "none",
+        "minutes": 1
+       }
+      ]
+     },
+     "problems": [
+      "The title is empty.",
+      "Vinegar is not in the fridge."
+     ],
+     "seconds": 22.7
+    },
+    {
+     "text": "Pear and Cheddar Salad with Walnut\n\n- Pear: 1 medium (approx. 150g)\n- Cheddar Cheese: 100g\n- Walnut: 30g\n- Olive Oil: 1 tbsp\n- Salt: Pinch\n- Pepper: Pinch\n\n1. (5 min) Dice the pear into small, bite-sized pieces.\n2. (3 min) Cut the cheddar cheese into small pieces.\n3. (2 min) Roughly chop the walnuts.\n4. (1 min) In a bowl, combine the diced pear, cheddar cheese, and chopped walnuts. Season with salt and pepper.\n5. (1 min) Drizzle with olive oil. Toss gently to combine.\n\n\n\n",
+     "card": {
+      "title": "",
+      "ingredients": [
+       {
+        "name": "Pear",
+        "amount": 1,
+        "unit": "piece"
+       },
+       {
+        "name": "Cheddar Cheese",
+        "amount": 100,
+        "unit": "g"
+       },
+       {
+        "name": "Walnut",
+        "amount": 30,
+        "unit": "g"
+       },
+       {
+        "name": "Olive Oil",
+        "amount": 1,
+        "unit": "tbsp"
+       },
+       {
+        "name": "Salt",
+        "amount": 1,
+        "unit": "pinch"
+       },
+       {
+        "name": "Pepper",
+        "amount": 1,
+        "unit": "pinch"
+       }
+      ],
+      "steps": [
+       {
+        "text": "Dice the pear into small, bite-sized pieces.",
+        "uses": [
+         "Pear"
+        ],
+        "heat": "none",
+        "minutes": 5
+       },
+       {
+        "text": "Cut the cheddar cheese into small pieces.",
+        "uses": [
+         "Cheddar Cheese"
+        ],
+        "heat": "none",
+        "minutes": 3
+       },
+       {
+        "text": "Roughly chop the walnuts.",
+        "uses": [
+         "Walnut"
+        ],
+        "heat": "none",
+        "minutes": 2
+       },
+       {
+        "text": "In a bowl, combine the diced pear, cheddar cheese, and chopped walnuts. Season with salt and pepper.",
+        "uses": [
+         "Pear",
+         "Cheddar Cheese",
+         "Walnut",
+         "Salt",
+         "Pepper"
+        ],
+        "heat": "none",
+        "minutes": 1
+       },
+       {
+        "text": "Drizzle with olive oil. Toss gently to combine.",
+        "uses": [
+         "Olive Oil"
+        ],
+        "heat": "none",
+        "minutes": 1
+       }
+      ]
+     },
+     "problems": [
+      "The title is empty."
+     ],
+     "seconds": 8.8
+    }
+   ]
+  },
+  {
+   "group": "practice",
+   "fridge": [
+    "Chickpea",
+    "Spinach",
+    "Tomato",
+    "Cumin"
+   ],
+   "ok": false,
+   "tries": [
+    {
+     "text": "Chickpea and Spinach Curry\n\n- Chickpeas: 400g\n- Spinach: 200g\n- Tomato: 200g\n- Cumin: 1 tsp\n- Salt: 1/2 tsp\n- Vegetable Oil: 1 tbsp\n- Olive Oil: 1 tsp\n- Water: 50 ml\n- Pepper: pinch\n\n1. (5 min) Heat the vegetable oil in a pan over medium heat. Add the cumin and cook for 30 seconds until fragrant.\n2. (8 min) Add the chickpeas and diced tomato to the pan. Stir well to combine. Add the water, salt, and pepper. Bring to a gentle simmer.\n3. (5 min) Add the spinach, stirring until it wilts. \n4. (2 min) Drizzle with olive oil before serving. \n\n\n\n",
+     "card": {
+      "title": "",
+      "ingredients": [
+       {
+        "name": "Chickpea",
+        "amount": 400,
+        "unit": "g"
+       },
+       {
+        "name": "Spinach",
+        "amount": 200,
+        "unit": "g"
+       },
+       {
+        "name": "Tomato",
+        "amount": 200,
+        "unit": "g"
+       },
+       {
+        "name": "Cumin",
+        "amount": 1,
+        "unit": "tsp"
+       },
+       {
+        "name": "Salt",
+        "amount": 0.5,
+        "unit": "tsp"
+       },
+       {
+        "name": "Vegetable Oil",
+        "amount": 1,
+        "unit": "tbsp"
+       },
+       {
+        "name": "Olive Oil",
+        "amount": 1,
+        "unit": "tsp"
+       },
+       {
+        "name": "Water",
+        "amount": 50,
+        "unit": "ml"
+       },
+       {
+        "name": "Pepper",
+        "amount": 1,
+        "unit": "pinch"
+       }
+      ],
+      "steps": [
+       {
+        "text": "Heat the vegetable oil in a pan over medium heat. Add the cumin and cook for 30 seconds until fragrant.",
+        "uses": [
+         "Cumin",
+         "Vegetable Oil",
+         "Olive Oil"
+        ],
+        "heat": "fry",
+        "minutes": 5
+       },
+       {
+        "text": "Add the chickpeas and diced tomato to the pan. Stir well to combine. Add the water, salt, and pepper. Bring to a gentle simmer.",
+        "uses": [
+         "Chickpea",
+         "Tomato",
+         "Salt",
+         "Water",
+         "Pepper"
+        ],
+        "heat": "fry",
+        "minutes": 8
+       },
+       {
+        "text": "Add the spinach, stirring until it wilts.",
+        "uses": [
+         "Spinach"
+        ],
+        "heat": "none",
+        "minutes": 5
+       },
+       {
+        "text": "Drizzle with olive oil before serving.",
+        "uses": [
+         "Vegetable Oil",
+         "Olive Oil"
+        ],
+        "heat": "none",
+        "minutes": 2
+       }
+      ]
+     },
+     "problems": [
+      "The title is empty."
+     ],
+     "seconds": 11.3
+    },
+    {
+     "text": "Chickpea and Spinach Curry\n\n- Chickpeas: 400g\n- Spinach: 200g\n- Tomato: 200g\n- Cumin: 1 tsp\n- Salt: 1/2 tsp\n- Vegetable Oil: 1 tbsp\n- Olive Oil: 1 tsp\n- Water: 50 ml\n- Pepper: pinch\n\n1. (5 min) Heat the vegetable oil in a pan over medium heat. Add the cumin and cook for 30 seconds until fragrant.\n2. (8 min) Add the chickpeas and diced tomato to the pan. Stir well to combine. Add the water, salt, and pepper. Bring to a gentle simmer.\n3. (5 min) Add the spinach, stirring until it wilts. \n4. (2 min) Drizzle with olive oil before serving. \n\n\n\n",
+     "card": {
+      "title": "",
+      "ingredients": [
+       {
+        "name": "Chickpea",
+        "amount": 400,
+        "unit": "g"
+       },
+       {
+        "name": "Spinach",
+        "amount": 200,
+        "unit": "g"
+       },
+       {
+        "name": "Tomato",
+        "amount": 200,
+        "unit": "g"
+       },
+       {
+        "name": "Cumin",
+        "amount": 1,
+        "unit": "tsp"
+       },
+       {
+        "name": "Salt",
+        "amount": 0.5,
+        "unit": "tsp"
+       },
+       {
+        "name": "Vegetable Oil",
+        "amount": 1,
+        "unit": "tbsp"
+       },
+       {
+        "name": "Olive Oil",
+        "amount": 1,
+        "unit": "tsp"
+       },
+       {
+        "name": "Water",
+        "amount": 50,
+        "unit": "ml"
+       },
+       {
+        "name": "Pepper",
+        "amount": 1,
+        "unit": "pinch"
+       }
+      ],
+      "steps": [
+       {
+        "text": "Heat the vegetable oil in a pan over medium heat. Add the cumin and cook for 30 seconds until fragrant.",
+        "uses": [
+         "Cumin",
+         "Vegetable Oil",
+         "Olive Oil"
+        ],
+        "heat": "fry",
+        "minutes": 5
+       },
+       {
+        "text": "Add the chickpeas and diced tomato to the pan. Stir well to combine. Add the water, salt, and pepper. Bring to a gentle simmer.",
+        "uses": [
+         "Chickpea",
+         "Tomato",
+         "Salt",
+         "Water",
+         "Pepper"
+        ],
+        "heat": "fry",
+        "minutes": 8
+       },
+       {
+        "text": "Add the spinach, stirring until it wilts.",
+        "uses": [
+         "Spinach"
+        ],
+        "heat": "none",
+        "minutes": 5
+       },
+       {
+        "text": "Drizzle with olive oil before serving.",
+        "uses": [
+         "Vegetable Oil",
+         "Olive Oil"
+        ],
+        "heat": "none",
+        "minutes": 2
+       }
+      ]
+     },
+     "problems": [
+      "The title is empty."
+     ],
+     "seconds": 10.4
+    }
+   ]
+  },
+  {
+   "group": "practice",
+   "fridge": [
+    "Banana",
+    "Oats",
+    "Pork"
+   ],
+   "ok": false,
+   "tries": [
+    {
+     "text": "Banana & Pork Oat Bake\n\n- Pork: 200g\n- Banana: 1 medium\n- Oats: 100g\n- Salt: 1/4 tsp\n- Pepper: pinch\n- Vegetable Oil: 1 tbsp\n\n1. (5 min) Dice the **pork** into small pieces. Season with **salt** and **pepper**.\n2. (10 min) Heat the **vegetable oil** in a frying pan over medium heat. Cook the **pork** until browned.\n3. (5 min) Peel and mash the **banana**.\n4. (2 min) Add the **oats** to the pan with the pork and stir to combine. Stir in the mashed **banana**. \n5. (12 min) Bake in a preheated oven at 180°C for 12 minutes, stirring halfway through, until heated through. \n\n\n\n",
+     "card": {
+      "title": "",
+      "ingredients": [
+       {
+        "name": "Pork",
+        "amount": 200,
+        "unit": "g"
+       },
+       {
+        "name": "Banana",
+        "amount": 1,
+        "unit": "piece"
+       },
+       {
+        "name": "Oats",
+        "amount": 100,
+        "unit": "g"
+       },
+       {
+        "name": "Salt",
+        "amount": 0.25,
+        "unit": "tsp"
+       },
+       {
+        "name": "Pepper",
+        "amount": 1,
+        "unit": "pinch"
+       },
+       {
+        "name": "Vegetable Oil",
+        "amount": 1,
+        "unit": "tbsp"
+       }
+      ],
+      "steps": [
+       {
+        "text": "Dice the pork into small pieces. Season with salt and pepper.",
+        "uses": [
+         "Pork",
+         "Salt",
+         "Pepper"
+        ],
+        "heat": "none",
+        "minutes": 5
+       },
+       {
+        "text": "Heat the vegetable oil in a frying pan over medium heat. Cook the pork until browned.",
+        "uses": [
+         "Pork",
+         "Vegetable Oil"
+        ],
+        "heat": "fry",
+        "minutes": 10
+       },
+       {
+        "text": "Peel and mash the banana.",
+        "uses": [
+         "Banana"
+        ],
+        "heat": "none",
+        "minutes": 5
+       },
+       {
+        "text": "Add the oats to the pan with the pork and stir to combine. Stir in the mashed banana.",
+        "uses": [
+         "Pork",
+         "Banana",
+         "Oats"
+        ],
+        "heat": "none",
+        "minutes": 2
+       },
+       {
+        "text": "Bake in a preheated oven at 180°C for 12 minutes, stirring halfway through, until heated through.",
+        "uses": [],
+        "heat": "fry",
+        "minutes": 12
+       }
+      ]
+     },
+     "problems": [
+      "The title is empty."
+     ],
+     "seconds": 13.1
+    },
+    {
+     "text": "Banana & Pork Oat Bake\n\n- Pork: 200g\n- Banana: 1 medium\n- Oats: 100g\n- Salt: 1/4 tsp\n- Pepper: pinch\n- Vegetable Oil: 1 tbsp\n\n1. (5 min) Dice the **pork** into small pieces. Season with **salt** and **pepper**.\n2. (10 min) Heat the **vegetable oil** in a frying pan over medium heat. Cook the **pork** until browned.\n3. (5 min) Peel and mash the **banana**.\n4. (2 min) Add the **oats** to the pan with the pork and stir to combine. Stir in the mashed **banana**. \n5. (12 min) Bake in a preheated oven at 180°C for 12 minutes, stirring halfway through, until heated through.\n\n\n\n",
+     "card": {
+      "title": "",
+      "ingredients": [
+       {
+        "name": "Pork",
+        "amount": 200,
+        "unit": "g"
+       },
+       {
+        "name": "Banana",
+        "amount": 1,
+        "unit": "piece"
+       },
+       {
+        "name": "Oats",
+        "amount": 100,
+        "unit": "g"
+       },
+       {
+        "name": "Salt",
+        "amount": 0.25,
+        "unit": "tsp"
+       },
+       {
+        "name": "Pepper",
+        "amount": 1,
+        "unit": "pinch"
+       },
+       {
+        "name": "Vegetable Oil",
+        "amount": 1,
+        "unit": "tbsp"
+       }
+      ],
+      "steps": [
+       {
+        "text": "Dice the pork into small pieces. Season with salt and pepper.",
+        "uses": [
+         "Pork",
+         "Salt",
+         "Pepper"
+        ],
+        "heat": "none",
+        "minutes": 5
+       },
+       {
+        "text": "Heat the vegetable oil in a frying pan over medium heat. Cook the pork until browned.",
+        "uses": [
+         "Pork",
+         "Vegetable Oil"
+        ],
+        "heat": "fry",
+        "minutes": 10
+       },
+       {
+        "text": "Peel and mash the banana.",
+        "uses": [
+         "Banana"
+        ],
+        "heat": "none",
+        "minutes": 5
+       },
+       {
+        "text": "Add the oats to the pan with the pork and stir to combine. Stir in the mashed banana.",
+        "uses": [
+         "Pork",
+         "Banana",
+         "Oats"
+        ],
+        "heat": "none",
+        "minutes": 2
+       },
+       {
+        "text": "Bake in a preheated oven at 180°C for 12 minutes, stirring halfway through, until heated through.",
+        "uses": [],
+        "heat": "fry",
+        "minutes": 12
+       }
+      ]
+     },
+     "problems": [
+      "The title is empty."
+     ],
+     "seconds": 10.9
+    }
+   ]
+  }
+ ]
+}

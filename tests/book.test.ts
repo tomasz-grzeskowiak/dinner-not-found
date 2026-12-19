@@ -1,12 +1,15 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { clean } from "../scripts/wikitext.ts";
-import { check } from "../src/card.ts";
+import { check, readCard } from "../src/card.ts";
 import { makeBook } from "../src/data.ts";
 import { recall, remember } from "../src/memory.ts";
 import { indexForm } from "../src/words.ts";
 import { broken, good } from "../trial/wild/cards.ts";
 import { suggest } from "../src/suggest.ts";
+import { deal } from "../src/live.ts";
+import { compare, makeDeck, suited } from "../src/wild.ts";
+import { brokenTexts, goodTexts } from "../trial/wild/texts.ts";
 
 const read = (p: string) => JSON.parse(readFileSync(p, "utf8"));
 const book = makeBook(read("public/data/ingredients.json"), read("public/data/index.json"));
@@ -120,4 +123,40 @@ describe("the check of the wild card", () => {
   const amounts = read("public/data/amounts.json");
   it("lets good cards through", () => { for (const { fridge, card } of good) expect(check(card, fridge, book, amounts), card.title).toEqual([]); });
   it("catches every planted mistake", () => { for (const { what, fridge, card } of broken) expect(check(card, fridge, book, amounts).length, what).toBeGreaterThan(0); });
+});
+
+describe("the wild card", () => {
+  const amounts = read("public/data/amounts.json"), raw = read("public/data/cards.json"), deck = makeDeck(raw, amounts, book);
+  const judge = (text: string, fridge: string[]) => check(readCard(text, fridge, book), fridge, book, amounts);
+  it("lets good plain texts through and catches the broken ones", () => {
+    for (const t of goodTexts) expect(judge(t.text, t.fridge), t.what).toEqual([]);
+    for (const t of brokenTexts) expect(judge(t.text, t.fridge), t.what).not.toEqual([]);
+  });
+  it("has only saved cards that pass the check", () => {
+    expect(new Set(deck.cards.map((c) => c.card.title)).size).toBe(deck.cards.length);
+    for (const c of raw.cards) expect(judge(c.text, c.fridge), c.text.slice(0, 60)).toEqual([]);
+  });
+  it("shows the card that suits the fridge, and says what is missing", () => {
+    const have = ids("Egg", "Zucchini"), best = suited(deck, have, book)[0].card;
+    expect(best.title).toContain("Frittata");
+    expect(compare(best, have, book).missing.map((i) => book.items[i].name)).toEqual(["Feta Cheese"]);
+    expect(suited(deck, ids("Licorice"), book)).toEqual([]);
+  });
+
+  const fake = (answers: string[]) => {
+    const heard: string[] = [], state = { closed: false };
+    return { heard, state, availability: async () => "available", create: async () => ({ prompt: async (t: string) => { heard.push(t); return answers[heard.length - 1]; }, destroy: () => { state.closed = true; } }) };
+  };
+  const ok = goodTexts[0], raw_fish = brokenTexts[0], signal = new AbortController().signal;
+  it("tells the AI what was wrong and gives it one more try", async () => {
+    const bad = ok.text.replace("- Garlic: 2 cloves\n", ""), ai = fake([bad, ok.text]), r = await deal(ok.fridge, book, amounts, { signal }, ai);
+    expect("card" in r && r.card.title).toBe("Garlic Tomato Spaghetti");
+    expect(ai.heard[1]).toContain("garlic, which is not in the ingredients");
+    expect(ai.state.closed).toBe(true);
+  });
+  it("never shows a dish that failed twice", async () => {
+    const ai = fake([raw_fish.text, raw_fish.text, ok.text]), r = await deal(raw_fish.fridge, book, amounts, { signal }, ai);
+    expect(r).toEqual({ problems: ["Mackerel is never cooked after it is added."] });
+    expect(ai.heard.length).toBe(2);
+  });
 });

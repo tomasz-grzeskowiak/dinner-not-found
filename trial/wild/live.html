@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Live card check</title>
+<p id="state">Checking the live card on the real page. This takes about a minute.</p><iframe id="frame" style="width:1250px;height:850px"></iframe>
+<script type="module">
+// Clicks through the real page in an iframe and sends what it says to live.ts.
+const frame = document.getElementById("frame"), wait = (ms) => new Promise((r) => setTimeout(r, ms)), send = (o) => fetch("http://localhost:5194/", { method: "POST", mode: "no-cors", body: JSON.stringify(o) });
+send({ ai: "LanguageModel" in self ? await LanguageModel.availability() : "missing" });
+const until = async (test, ms) => { const end = Date.now() + ms; while (Date.now() < end) { const v = test(); if (v) return v; await wait(100); } return null; };
+const all = (q) => [...(frame.contentDocument?.querySelectorAll(q) ?? [])], button = (re) => all(".deal button").find((b) => re.test(b.textContent));
+const open = async (have) => { frame.src = `/?${Math.random()}#have=${have}&recipe=wild-card`; await wait(1500); return until(() => button(/nvent/), 10000); };
+for (const have of ["egg,tomato,cheddar-cheese", "chicken,broccoli,rice,garlic", "mackerel,cucumber"]) {
+  const b = await open(have), o = { have, button: b?.textContent ?? "none", before: all("article h2")[0]?.textContent };
+  if (b) {
+    const t = performance.now(); b.click(); await wait(200); o.waiting = all(".deal")[0].innerText;
+    await until(() => !button(/Stop/), 120000); o.seconds = Math.round((performance.now() - t) / 100) / 10; await wait(100); o.after = all("article")[0].innerText;
+  }
+  await send(o);
+}
+const b = await open("egg,tomato");
+if (b) { b.click(); await wait(1500); button(/Stop/)?.click(); await wait(300); await send({ stopped: all(".deal")[0].innerText, title: all("article h2")[0].textContent }); }
+await send({ done: true });
+document.getElementById("state").textContent = "Done. You can close this tab.";
+</script></html>

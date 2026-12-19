@@ -2,14 +2,17 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, use
 import { loadBook, type Book } from "./data.ts";
 import { ErrorPage, type Problem } from "./ErrorPage.tsx";
 import { FridgeInput } from "./FridgeInput.tsx";
-import { Contents, Index, Intro } from "./Index.tsx";
+import { Contents, Index, Intro, plainClick } from "./Index.tsx";
 import { recall, remember } from "./memory.ts";
 import { RecipePage } from "./RecipePage.tsx";
+import { WildCard } from "./WildCard.tsx";
 import type { Kind } from "./search.ts";
 import { cap, indexForm, list, sameWord, slug } from "./words.ts";
 
 type Shelf = Kind | "all";
 const SHELVES: [Shelf, string][] = [["dinner", "Dinner"], ["sweet", "Something sweet"], ["all", "Everything"]];
+
+const WILD = "wild-card"; // opens in the place of a recipe
 
 // The address holds the fridge and the open recipe, so "back" works and a link can be shared.
 type Place = { have: number[]; shelf: Shelf; recipe: string };
@@ -17,7 +20,7 @@ function readPlace(book: Book): Place {
   const q = new URLSearchParams(location.hash.slice(1)), ids = new Map(book.items.map((x, i) => [slug(x.name), i]));
   const shelf = q.get("in") as Shelf, recipe = q.get("recipe") ?? "";
   const have = (q.get("have") ?? "").split(",").map((s) => ids.get(s)).filter((x): x is number => x !== undefined);
-  return { have: [...new Set(have)], shelf: SHELVES.some(([s]) => s === shelf) ? shelf : "dinner", recipe: book.byId.has(recipe) ? recipe : "" };
+  return { have: [...new Set(have)], shelf: SHELVES.some(([s]) => s === shelf) ? shelf : "dinner", recipe: recipe === WILD || book.byId.has(recipe) ? recipe : "" };
 }
 function hashOf(book: Book, p: Place) {
   const parts = [p.have.length && "have=" + p.have.map((i) => slug(book.items[i].name)).join(","), p.shelf !== "dinner" && "in=" + p.shelf, p.recipe && "recipe=" + p.recipe];
@@ -58,16 +61,16 @@ function Kitchen({ book }: { book: Book }) {
   };
 
   const matches = useMemo(() => book.search.find(have, shelf), [book, have, shelf]);
-  const key = have.join() + shelf, entry = recipe ? book.byId.get(recipe) : undefined;
+  const key = have.join() + shelf, entry = recipe ? book.byId.get(recipe) : undefined, wild = recipe === WILD;
   const bothPages = useWide(), shown = entry ?? (bothPages ? matches[0]?.entry : undefined);
   // On a phone the recipe replaces the index, so coming back must land on the same line.
-  const line = useRef(0), openId = entry?.id;
+  const line = useRef(0), openId = recipe || undefined;
   useLayoutEffect(() => {
     history.scrollRestoration = "manual";
     if (!openId || bothPages) return;
     return () => window.scrollTo(0, line.current);
   }, [openId, bothPages]);
-  const open = (id: string) => { if (!entry) line.current = window.scrollY; go({ recipe: id }); };
+  const open = (id: string) => { if (!recipe) line.current = window.scrollY; go({ recipe: id }); };
   const name = (i: number) => said[i] ?? book.labels[i];
 
   const [last, setLast] = useState(() => recall(book)); // the fridge from the previous visit
@@ -85,7 +88,7 @@ function Kitchen({ book }: { book: Book }) {
     go({ have: all, recipe: "" });
   };
 
-  const stuck = have.length > 0 && !matches.length && !entry && calm !== key;
+  const stuck = have.length > 0 && !matches.length && !recipe && calm !== key;
   const help = useMemo(() => (stuck ? book.search.unlock(have, shelf) : []), [book, stuck, have, shelf]);
   const problem = ((): Problem | null => {
     if (asked === "empty") return { code: "ERR_EMPTY_FRIDGE", text: "The fridge answered, but there was nothing in it. Try:", tips: [{ text: "Writing down one thing you have, such as eggs" }, { text: "Checking behind the milk" }] };
@@ -101,6 +104,7 @@ function Kitchen({ book }: { book: Book }) {
         ...(have.every((i) => book.search.isStaple(i)) ? [{ text: "Adding some food", note: "salt, pepper, oil and water are always counted as yours" }] : []),
         ...help.map((h) => ({ text: `Adding ${list(h.ids.map((i) => book.labels[i]))}`, note: `finds ${h.recipes} ${h.recipes === 1 ? one : many}`, act: () => { const all = [...have, ...h.ids]; keep(all); go({ have: all }); } })),
         ...(others ? [{ text: "Looking through everything", note: `${others} ${others === 1 ? "recipe" : "recipes"}, not only dinner`, act: () => go({ shelf: "all" }) }] : []),
+        ...(have.some((i) => !book.search.isStaple(i)) ? [{ text: "Dealing the wild card", note: "one dish invented by AI", act: () => go({ recipe: WILD }) }] : []),
       ],
     };
   })();
@@ -110,7 +114,7 @@ function Kitchen({ book }: { book: Book }) {
 
   const ready = matches.filter((m) => !m.missing.length).length;
   return (
-    <div className={"book" + (entry ? " open" : "")}>
+    <div className={"book" + (recipe ? " open" : "")}>
       <header>
         <p className="logo"><a href="#" onClick={(e) => { e.preventDefault(); setUnknown([]); go({ have: [], shelf: "dinner", recipe: "" }); }}>404: Dinner not found</a></p>
       </header>
@@ -136,18 +140,23 @@ function Kitchen({ book }: { book: Book }) {
             <p className="count" role="status">
               {matches.length === 0 ? `Nothing here with only ${list(have.map(name))}. Add one more thing.` : `${matches.length} ${matches.length === 1 ? "dish" : "dishes"}, ${ready || "none"} with nothing missing.`}
             </p>
-            <Index key={key} book={book} have={have} matches={matches} name={name} open={shown?.id ?? ""} href={(id) => hashOf(book, { ...place, recipe: id })} onOpen={open} />
+            <Index key={key} book={book} have={have} matches={matches} name={name} open={wild ? "" : shown?.id ?? ""} href={(id) => hashOf(book, { ...place, recipe: id })} onOpen={open} />
+            {have.some((i) => !book.search.isStaple(i)) && <section className="joker">
+              <h2>Wild card</h2>
+              <p>One dish that is not in this book. An AI invented it, a program checked it, and nobody cooked it.</p>
+              <a className="dealer" href={hashOf(book, { ...place, recipe: WILD })} aria-current={wild || undefined} onClick={plainClick(() => open(WILD))}>Deal the wild card</a>
+            </section>}
           </>}
         </section>
-        <section className="right" aria-label={have.length || entry ? "Recipe" : "Index of ingredients"}>
-          {shown
+        <section className="right" aria-label={wild ? "Wild card" : have.length || entry ? "Recipe" : "Index of ingredients"}>
+          {wild ? <WildCard key={key} book={book} have={have} name={name} href={(id) => hashOf(book, { ...place, recipe: id })} onBack={() => go({ recipe: "" })} onOpen={open} /> : shown
             ? <RecipePage key={shown.id} chosen={!!entry} book={book} entry={shown} have={have} name={name} href={(id) => hashOf(book, { ...place, recipe: id })} onBack={() => go({ recipe: "" })} onOpen={open} />
             : !have.length && <Contents book={book} onPick={(i) => go({ have: [i] })} />}
         </section>
       </main>
       <footer>
         <p>Recipes come from the <a href="https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents">Wikibooks Cookbook</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) and <a href="https://github.com/ronaldl29/public-domain-recipes">Public Domain Recipes</a>. Volunteers wrote them and nobody has tested them for this page. Salt, pepper, oil and water are never counted as missing.</p>
-        <p><strong>Not for allergies.</strong> A program read the ingredients, and it can miss one. Read the whole recipe before you cook.</p>
+        <p><strong>Not for allergies.</strong> A program read the ingredients, and it can miss one. A wild card is invented by AI and nobody has cooked it. Read the whole recipe before you cook.</p>
       </footer>
     </div>
   );

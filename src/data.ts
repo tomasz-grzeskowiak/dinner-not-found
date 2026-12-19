@@ -1,4 +1,5 @@
 import { Parser, type Ingredient } from "./parse.ts";
+import { makeDeck, type Deck } from "./wild.ts";
 import { readIndex, Search, type Entry } from "./search.ts";
 
 export type Recipe = {
@@ -20,6 +21,9 @@ const get = async (path: string) => {
   return r.json();
 };
 export const loadBook = async () => makeBook(...(await Promise.all([get("ingredients.json"), get("index.json")]) as [RawItems, any]));
+
+let deck: Promise<Deck> | undefined;
+export const loadDeck = (book: Book) => (deck ??= Promise.all([get("cards.json"), get("amounts.json")]).then(([c, a]) => makeDeck(c, a, book)).catch((e) => { deck = undefined; throw e; }));
 
 const chunks = new Map<number, Promise<Recipe[]>>();
 export async function loadRecipe(book: Book, e: Entry): Promise<Recipe> {

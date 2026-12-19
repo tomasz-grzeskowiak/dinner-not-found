@@ -14,7 +14,7 @@ The page is built like the index at the back of a cookbook. Where the page numbe
 
 ## How it works
 
-Everything runs in your browser. There is no server, no account and no language model, and what you type is not sent anywhere.
+Everything runs in your browser. There is no server and no account, and what you type is not sent anywhere. The real recipes use no AI at all. Only the wild card does.
 
 1. **The recipes are prepared once.** Scripts download 4,078 recipes, clean the wiki markup and give every ingredient one name, so "scallions" and "spring onions" are the same thing.
 2. **A dictionary reads your sentence.** It knows 783 ingredients, English and Polish word endings, and phrases such as "no onions" or "nie mam cebuli".
@@ -28,8 +28,22 @@ Mostly. That question was tested before the page was built, with a limit set in 
 
 **It got 24, so the test failed.** The dictionary found 91 of 97 ingredients and added nothing wrong, but six words were missing. A small language model reached 26, still too few for a download of about 130 MB. That is why the page suggests ingredients while you type and always shows its list, instead of asking you to trust it. Details: [TRIAL.md](TRIAL.md).
 
+## The wild card
+
+Below the real recipes you can deal a wild card: one dish invented by AI, kept apart from the book and stamped "Nobody cooked this".
+
+![A wild card on the right: Baked Salmon with Broccoli and Rice, with the stamp Nobody cooked this](docs/wild-card.jpg)
+
+- **Everybody sees saved cards.** 45 dishes, dealt earlier by the AI built into Chrome and read one by one before they got a place here.
+- **Desktop Chrome can invent a new one** for exactly your fridge, if it has its built-in model. It runs on your computer. The page asks before it downloads anything.
+- **A program checks every dish** before you see it: each ingredient is used, nothing comes from outside your fridge, the amounts are like those in real recipes, and raw meat, fish and eggs are cooked. If the AI fails twice, the card is blank and the page says why.
+- **Safe temperatures come from the FDA**, never from the AI.
+
+This was tested before it was built, with the limit set in advance: 24 of 30 fridges had to get a dish that passes. **The first trial got 20, so it failed.** Most rejections were mistakes of the check. After it was corrected, a second trial with 30 new fridges got 25. Reading those 25 still showed two bad dishes, such as barley that would stay hard. Details: [TRIAL.md](TRIAL.md).
+
 ## What it can get wrong
 
+- **A wild card can be a bad dish.** The check cannot taste, and nobody has cooked the cards.
 - **It is not safe for allergies.** A program read the ingredients. In 609 of 35,130 ingredient lines it found nothing it knows, and it can be wrong in others. Lines it cannot read are counted as missing, unless the recipe calls them optional.
 - Some recipes use things in the steps that are not on their own ingredient list.
 - Volunteers wrote the recipes, and nobody has cooked them all to check.
@@ -65,10 +79,6 @@ npm run data
 | Code | this repository | [MIT](LICENSE) |
 
 The recipes from Wikibooks stay under CC BY-SA 4.0, also in `public/data`. They were laid out again, without pictures and footnotes, and every recipe links to its original page.
-
-## Next
-
-A wild card: one dish invented by AI, kept apart from the real ones, checked by a program and labelled "Nobody cooked this". The check is written and catches 20 of 20 planted mistakes. The AI has not been tested yet, so nothing of this is on the page. The plan and its limits are in [PLAN.md](PLAN.md).
 
 ---
 
