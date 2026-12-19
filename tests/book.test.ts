@@ -1,8 +1,11 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { clean } from "../scripts/wikitext.ts";
+import { check } from "../src/card.ts";
 import { makeBook } from "../src/data.ts";
+import { recall, remember } from "../src/memory.ts";
 import { indexForm } from "../src/words.ts";
+import { broken, good } from "../trial/wild/cards.ts";
 import { suggest } from "../src/suggest.ts";
 
 const read = (p: string) => JSON.parse(readFileSync(p, "utf8"));
@@ -93,4 +96,28 @@ describe("the words you typed", () => {
     expect(shown("jajka, kurczaka, 2 cebule")).toEqual(["jajko", "kurczak", "cebula"]);
     expect(shown("eggs, half a courgette, tomatoes")).toEqual(["eggs", "courgette", "tomatoes"]);
   });
+});
+
+describe("the last fridge", () => {
+  const box = () => { const m = new Map<string, string>(); return { m, getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => void m.set(k, v), removeItem: (k: string) => void m.delete(k) }; };
+  const fridge = { have: ids("Egg", "Zucchini"), said: { [ids("Zucchini")[0]]: "courgette" } };
+  it("comes back with the words you used, and goes away when emptied", () => {
+    const store = box();
+    remember(book, fridge, store);
+    expect(recall(book, store)).toEqual(fridge);
+    remember(book, { have: [], said: {} }, store);
+    expect(store.m.size).toBe(0);
+  });
+  it("survives broken, old or blocked storage", () => {
+    const none = { have: [], said: {} }, no = () => { throw new Error("blocked"); };
+    for (const text of ["{", "null", "5", '[["no-such-food",""]]']) expect(recall(book, { getItem: () => text }), text).toEqual(none);
+    expect(recall(book, { getItem: no })).toEqual(none);
+    expect(() => remember(book, fridge, { setItem: no, removeItem: no })).not.toThrow();
+  });
+});
+
+describe("the check of the wild card", () => {
+  const amounts = read("public/data/amounts.json");
+  it("lets good cards through", () => { for (const { fridge, card } of good) expect(check(card, fridge, book, amounts), card.title).toEqual([]); });
+  it("catches every planted mistake", () => { for (const { what, fridge, card } of broken) expect(check(card, fridge, book, amounts).length, what).toBeGreaterThan(0); });
 });

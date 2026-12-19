@@ -3,6 +3,7 @@ import { loadBook, type Book } from "./data.ts";
 import { ErrorPage, type Problem } from "./ErrorPage.tsx";
 import { FridgeInput } from "./FridgeInput.tsx";
 import { Contents, Index, Intro } from "./Index.tsx";
+import { recall, remember } from "./memory.ts";
 import { RecipePage } from "./RecipePage.tsx";
 import type { Kind } from "./search.ts";
 import { cap, indexForm, list, sameWord, slug } from "./words.ts";
@@ -69,12 +70,18 @@ function Kitchen({ book }: { book: Book }) {
   const open = (id: string) => { if (!entry) line.current = window.scrollY; go({ recipe: id }); };
   const name = (i: number) => said[i] ?? book.labels[i];
 
-  const add = (text: string) => {
+  const [last, setLast] = useState(() => recall(book)); // the fridge from the previous visit
+  const keep = (have: number[], words = said) => { const f = { have, said: words }; remember(book, f); setLast(f); };
+
+  // Trying an example does not overwrite your own fridge.
+  const add = (text: string, example = false) => {
     const r = book.parser.parse(text), ids = r.found.map((f) => book.search.idOf(f.name)!);
-    setSaid((s) => ({ ...s, ...Object.fromEntries(r.found.flatMap((f, n) => (f.how === "exact" ? [[ids[n], indexForm(f.text, book.items[ids[n]])]] : []))) }));
+    const words = { ...said, ...Object.fromEntries(r.found.flatMap((f, n) => (f.how === "exact" ? [[ids[n], indexForm(f.text, book.items[ids[n]])]] : []))) };
+    setSaid(words);
     setUnknown(r.unknown);
     const all = [...new Set([...have, ...ids])];
     if (!all.length) return setAsked(r.unknown.length ? "unknown" : "empty");
+    if (!example) keep(all, words);
     go({ have: all, recipe: "" });
   };
 
@@ -92,7 +99,7 @@ function Kitchen({ book }: { book: Book }) {
       tips: [
         { text: "Checking behind the milk" },
         ...(have.every((i) => book.search.isStaple(i)) ? [{ text: "Adding some food", note: "salt, pepper, oil and water are always counted as yours" }] : []),
-        ...help.map((h) => ({ text: `Adding ${list(h.ids.map((i) => book.labels[i]))}`, note: `finds ${h.recipes} ${h.recipes === 1 ? one : many}`, act: () => go({ have: [...have, ...h.ids] }) })),
+        ...help.map((h) => ({ text: `Adding ${list(h.ids.map((i) => book.labels[i]))}`, note: `finds ${h.recipes} ${h.recipes === 1 ? one : many}`, act: () => { const all = [...have, ...h.ids]; keep(all); go({ have: all }); } })),
         ...(others ? [{ text: "Looking through everything", note: `${others} ${others === 1 ? "recipe" : "recipes"}, not only dinner`, act: () => go({ shelf: "all" }) }] : []),
       ],
     };
@@ -116,11 +123,12 @@ function Kitchen({ book }: { book: Book }) {
               {have.map((i) => (
                 <li key={i}>
                   <mark>{name(i)}</mark>{said[i] && !sameWord(said[i], book.labels[i]) && <small> {book.labels[i]}</small>}
-                  <button aria-label={`Remove ${name(i)}`} onClick={() => go({ have: have.filter((x) => x !== i), recipe: "" })}>×</button>
+                  <button aria-label={`Remove ${name(i)}`} onClick={() => { const rest = have.filter((x) => x !== i); keep(rest); go({ have: rest, recipe: "" }); }}>×</button>
                 </li>))}
             </ul>)}
           {unknown.length > 0 && <p className="unknown" role="status">Not in this book: {unknown.join(", ")}.</p>}
-          {have.length === 0 ? <Intro book={book} onTry={add} /> : <>
+          {have.length === 0 ? <Intro book={book} onTry={(t) => add(t, true)} last={last.have.map((i) => last.said[i] ?? book.labels[i])}
+            onLast={() => { setSaid((s) => ({ ...s, ...last.said })); setUnknown([]); go({ have: last.have, recipe: "" }); }} onForget={() => keep([])} /> : <>
             <fieldset className="shelves">
               <legend className="sr">Show</legend>
               {SHELVES.map(([s, label]) => <label key={s}><input type="radio" name="shelf" checked={shelf === s} onChange={() => go({ shelf: s })} /><span>{label}</span></label>)}

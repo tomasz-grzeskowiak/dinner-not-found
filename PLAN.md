@@ -11,7 +11,68 @@ Type what is in your fridge and see real recipes you can cook with it: what you 
 
 ## Stage 2: the wild card
 
-One dish invented by AI next to the real ones, checked by a program and labelled "Nobody cooked this". Not part of stage 1.
+One dish invented by AI for the visitor's own fridge, checked by a program and labelled "Nobody cooked this". A normal, serious recipe: no jokes, no strange food on purpose.
+
+### Decisions
+
+| Question | Choice |
+|---|---|
+| What everybody sees | Saved cards, dealt ahead of time by the AI in Chrome and labelled "Dealt earlier". They work in every browser and on a phone |
+| Live cards | An extra for visitors whose Chrome has the model (Prompt API, Gemini Nano). No server, no key, the fridge never leaves the computer |
+| When it appears | After a click on "Deal the wild card", below the real recipes. Never mixed with them |
+| Style | Serious and cookable |
+| Cooking the dishes | Maybe later. A place for a "Cooked once" note is prepared, the site does not wait for it |
+
+### Who can deal a live card
+
+Chrome 148 or newer on a computer (Windows, macOS, Linux, Chromebook Plus), 22 GB of free disk space, and either more than 4 GB of graphics memory or 16 GB of RAM ([Chrome docs](https://developer.chrome.com/docs/ai/prompt-api)). It does not work on phones, and Firefox and Safari do not have it. That is why the saved cards come first: many visitors would otherwise see nothing.
+
+- **Chrome has the model**: one click deals a card
+- **Chrome can download it**: the page first says that the download is several GB, and starts only after a second click
+- **Any other browser**: the page says so in one sentence and shows only the saved cards
+
+Polish input works, because ingredients are turned into English names before the model sees them. The card itself is in English, like the rest of the page.
+
+### How a card is made
+
+1. The program passes on the recognised ingredients and the staples (salt, pepper, oil, water)
+2. The model fills in a form instead of writing free text: title, servings, ingredients with amounts, steps. Each step names the ingredients it uses. The form allows only ingredients from the list, so nothing can be added to it
+3. The program checks the form. If it fails, the model gets one more try with the mistake named
+4. If it fails again, the page says "The card was blank" and offers another deal. A failed dish is never shown
+
+### What the program checks
+
+- Every listed ingredient is used in a step, and every food named in a step is listed
+- Amounts are within the range that real recipes in this book use
+- Raw meat, fish and eggs go through a step with heat
+- The dish is not a real recipe again: the same ingredients under a similar name. The closest real recipe is linked on the card
+
+Safe cooking temperatures are fixed text from [foodsafety.gov](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures), never written by the model. The card also says what a program cannot check: taste.
+
+Why a form: a simple check of free text rejected 354 of 500 real recipes from this book, because "serve with rice" names food that is not on the list, and "mix all ingredients" names none.
+
+### Trial before building
+
+Question: can the model in Chrome make dishes that pass the check and make sense?
+
+1. **The check itself**: 20 dishes with one planted mistake each. It has to catch all 20. **Done: 20 of 20 on the first run.** It also wrongly rejected 2 of 8 good cards. After a fix it accepts all 8 and still catches 20. The cards and the check have the same author, so the dishes from the model are the harder test
+2. **The model**: 30 fridges (10 easy, 10 ordinary, 10 awkward), written **before** the first run, two tries each
+   - **Limit: 24 of 30** fridges get a dish that passes the check
+   - All passed dishes are then read. **Limit: at most 3** with a mistake that would spoil the dish
+   - Waiting time is measured and reported
+3. The first score is kept. The Chrome version is written down, because Chrome updates the model by itself
+
+If it fails: the AI writes about 40 dish patterns ahead of time ("vegetable + egg + cheese, baked") and the program fills them from the fridge. In a rough count, 9 simple patterns fitted 63 of the 84 fridges from the ingredient trial, while 400 fixed dishes fitted about a third. This version works in every browser.
+
+### Steps
+
+1. The check and its 20 planted mistakes: done, `node trial/wild/check.ts`
+2. Trial with the model: 30 fridges, result in `TRIAL.md`. Not run yet. `node trial/wild/run.ts practice`, then `trial`, with http://localhost:5193/ open in Chrome
+3. The saved cards on the page
+4. Live cards: download question, waiting, blank card. Only if the trial passes
+5. Tests, README, publishing
+
+Left out on purpose: other browsers' models, a server with a paid model, more recipes.
 
 ## Look
 

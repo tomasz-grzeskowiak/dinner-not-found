@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Wild card trial</title>
+<style>body{font:17px/1.5 Georgia,serif;max-width:40rem;margin:3rem auto;padding:0 1rem;color:#123524}button{font:inherit;padding:.5rem 1.2rem;cursor:pointer}progress{width:100%}#log{white-space:pre-wrap;font:13px/1.45 Consolas,monospace;margin-top:1rem}</style>
+<h1>Wild card trial</h1>
+<p>This page asks the AI built into Chrome to invent dishes, and sends the answers to a small program on this computer. Nothing goes to the internet except the model download.</p>
+<p>The first start downloads the model, several GB. Then leave this tab open.</p>
+<button id="start">Start</button> <span id="state"></span><p><progress id="bar" max="1" value="0" hidden></progress></p><div id="log"></div>
+<script type="module">
+const $ = (id) => document.getElementById(id), say = (t) => ($("state").textContent = t), post = (b) => fetch("/answer", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) });
+const english = { expectedInputs: [{ type: "text", languages: ["en"] }], expectedOutputs: [{ type: "text", languages: ["en"] }] }, sessions = new Map();
+const status = "LanguageModel" in self ? await LanguageModel.availability(english) : "missing";
+say(status === "available" ? "The model is ready." : status === "missing" || status === "unavailable" ? "This browser has no built-in AI: " + status : "The model has to be downloaded first.");
+post({ hello: status, agent: navigator.userAgent }).catch(() => {});
+$("start").onclick = async () => {
+  $("start").disabled = true; say("Starting the model...");
+  try { const s = await LanguageModel.create({ ...english, monitor: (m) => m.addEventListener("downloadprogress", (e) => { $("bar").hidden = false; $("bar").value = e.loaded; say(`Downloading: ${Math.round(e.loaded * 100)}%`); }) }); s.destroy(); }
+  catch (e) { say("Could not start: " + e.message); post({ hello: "failed: " + e.message }); $("start").disabled = false; return; }
+  $("bar").hidden = true; let n = 0;
+  for (;;) {
+    let job; try { job = await (await fetch("/job")).json(); } catch { say(`Waiting for the program. Dishes so far: ${n}`); await new Promise((r) => setTimeout(r, 2000)); continue; }
+    if (!job.id) continue;
+    say(`Inventing. Dishes so far: ${n}`); const t = performance.now(); let text = "", error = "";
+    try {
+      if (!sessions.has(job.session)) { for (const s of sessions.values()) s.destroy(); sessions.clear(); sessions.set(job.session, await LanguageModel.create({ ...english, initialPrompts: [{ role: "system", content: job.system }] })); }
+      text = await sessions.get(job.session).prompt(job.text, { responseConstraint: job.schema, signal: AbortSignal.timeout(180000) });
+    } catch (e) { error = e.name + ": " + e.message; }
+    n++; $("log").textContent = `${job.session}: ${error || text.slice(0, 160)}\n` + $("log").textContent.slice(0, 6000);
+    await post({ id: job.id, text, error, seconds: (performance.now() - t) / 1000 }).catch(() => {});
+  }
+};
+</script></html>

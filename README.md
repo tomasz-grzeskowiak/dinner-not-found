@@ -20,6 +20,7 @@ Everything runs in your browser. There is no server, no account and no language 
 2. **A dictionary reads your sentence.** It knows 783 ingredients, English and Polish word endings, and phrases such as "no onions" or "nie mam cebuli".
 3. **The search compares your list with every recipe.** Dishes that use more of your food and need less shopping come first. At most two things can be missing, or three for an ingredient that has nothing better.
 4. **You can correct it.** The page shows what it understood, names the words it did not know, and lets you remove anything.
+5. **It remembers your last fridge.** The list is kept only in your browser, and "Forget it" deletes it.
 
 ## Does it understand sentences?
 
@@ -67,7 +68,7 @@ The recipes from Wikibooks stay under CC BY-SA 4.0, also in `public/data`. They 
 
 ## Next
 
-A wild card: one dish invented by AI next to the real ones, checked by a program and labelled "Nobody cooked this".
+A wild card: one dish invented by AI, kept apart from the real ones, checked by a program and labelled "Nobody cooked this". The check is written and catches 20 of 20 planted mistakes. The AI has not been tested yet, so nothing of this is on the page. The plan and its limits are in [PLAN.md](PLAN.md).
 
 ---
 
