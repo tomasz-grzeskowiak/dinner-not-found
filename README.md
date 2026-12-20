@@ -36,7 +36,9 @@ The switch is in the top right corner, and a browser set to Polish gets the Poli
 
 The recipes stay in English, because there are 870,000 words of them. In Chrome one click translates a recipe on your own device, with the original one click away. The page says that it is a machine translation. In a browser without a translator, or if it fails, the recipe stays in English with a tip.
 
-**Not checked in a real Chrome yet:** the translate button. It was tested only with a stand-in for the translator, including one that fails and one that never answers. How good the translated recipes are is not known.
+**The translator changes amounts.** In the first test with Chrome, "2 tsp salt" came back as two tablespoons. So the page writes short units out in full first, and then a program compares the numbers and units. A line where they do not match stays in English. In 200 random recipes, 9 of 1,841 lines with a number or a unit were held back. Details: [TRIAL.md](TRIAL.md#translating-recipes-into-polish).
+
+The rest of the translation is clear but clumsy, and a food can get a wrong name: "rhubarb fool" became a fool made of rhubarb.
 
 ## The wild card
 

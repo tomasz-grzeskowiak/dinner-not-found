@@ -1,5 +1,6 @@
 // Translates one recipe with the translator built into Chrome (Translator API: desktop from version 138, Android from 161). It runs on the visitor's device.
 import { useEffect, useRef, useState } from "react";
+import { faithful, spellOut } from "./faithful.ts";
 import { lang } from "./i18n.ts";
 
 type Translator = { translate: (text: string) => Promise<string> };
@@ -26,7 +27,7 @@ export function patient<T>(work: (alive: () => void) => Promise<T>, wait = 60_00
 
 let ready: Promise<Translator> | undefined;
 let wanted = false; // after the first click the next recipes are translated at once
-const done = new Map<string, string>();
+const done = new Map<string, string>(), rejected = new Set<string>();
 
 export type State = { is: "off" } | { is: "working"; share: number } | { is: "on" } | { is: "failed" };
 export function useTranslation(texts: string[]) {
@@ -41,7 +42,11 @@ export function useTranslation(texts: string[]) {
       const tr = await ready;
       for (const s of texts) {
         if (!here()) return;
-        if (s && !done.has(s)) done.set(s, await patient(() => tr.translate(s)));
+        if (s && !done.has(s)) {
+          const full = spellOut(s), polish = await patient(() => tr.translate(full));
+          if (faithful(full, polish)) done.set(s, polish);
+          else { done.set(s, s); rejected.add(s); }
+        };
       }
       if (here()) setState({ is: "on" });
     } catch { ready = undefined; wanted = false; if (here()) setState({ is: "failed" }); }
@@ -58,5 +63,6 @@ export function useTranslation(texts: string[]) {
     return () => { here = false; };
   }, [key]);
   const on = state.is === "on";
-  return { can, state, on, say: (s: string) => (on ? done.get(s) ?? s : s), start: () => run(() => latest.current === key), original: () => { wanted = false; setState({ is: "off" }); } };
+  const kept = on ? texts.filter((s) => rejected.has(s)).length : 0; // lines left in English
+  return { can, state, on, kept, say: (s: string) => (on ? done.get(s) ?? s : s), start: () => run(() => latest.current === key), original: () => { wanted = false; setState({ is: "off" }); } };
 }
