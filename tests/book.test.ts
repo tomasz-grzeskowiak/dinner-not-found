@@ -3,6 +3,7 @@ import { afterEach, describe, expect, it } from "vitest";
 import { clean } from "../scripts/wikitext.ts";
 import { check, readCard } from "../src/card.ts";
 import { inLang, makeBook } from "../src/data.ts";
+import { faithful, spellOut } from "../src/faithful.ts";
 import { firstLang, form, setLang, wrong } from "../src/i18n.ts";
 import { recall, remember } from "../src/memory.ts";
 import { indexForm, sameWord } from "../src/words.ts";
@@ -202,6 +203,14 @@ describe("the Polish page", () => {
     expect(await canTranslate(api(() => { throw new Error("at once"); }))).toBe(false);
     expect(await canTranslate(api(async () => { throw new Error("later"); }))).toBe(false);
     expect(await canTranslate(api(() => new Promise(() => {})), 20)).toBe(false);
+  });
+  it("a translation that changes an amount is not shown", () => {
+    expect(spellOut("2 tsp salt")).toBe("2 teaspoons salt");
+    expect(spellOut("1 tbsp. oil")).toBe("1 tablespoon oil");
+    expect(spellOut("3¾ cups flour")).toBe("3 3/4 cups flour");
+    for (const [en, pl] of [["2 teaspoons salt", "2 łyżeczki soli"], ["stir with a wooden spoon", "mieszaj drewnianą łyżką"], ["1,000 g flour", "1000 g mąki"], ["about 2.5 cm", "około 2,5 cm"]]) expect(faithful(en, pl), pl).toBe(true);
+    // The first four are real mistakes of the translator in Chrome 159.
+    for (const [en, pl] of [["2 teaspoons salt", "2 łyżki soli"], ["2 3/4 cups chicken broth", "2 szklanki bulionu z kurczaka"], ["1 dash of salt", "1 łyżka soli"], ["3/8-inch pieces", "calowe kawałki"], ["bake at 350°F", "piecz w 350°C"]]) expect(faithful(en, pl), pl).toBe(false);
   });
   it("a translation that hangs is given up, a slow download is not", async () => {
     await expect(patient(() => new Promise(() => {}), 20)).rejects.toThrow();

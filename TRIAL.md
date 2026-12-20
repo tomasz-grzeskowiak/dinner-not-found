@@ -165,3 +165,20 @@ Smaller things, not counted: 200 ml of water makes 100 g of couscous too wet, an
 ## After the trial
 
 Four rules changed before the cards went on the page: the two wrong rejections above are fixed, barley now needs 25 minutes, and "cook the rice according to package directions" counts as cooked. The check now passes 9 of 9 good and catches 15 of 15 broken plain texts. The versions used in the two trials are kept in `trial/wild/versions/`.
+
+# Translating recipes into Polish
+
+20 December 2026, the translator built into Chrome 159, on one laptop. Each sample is 200 random recipes, about 3,100 pieces of text.
+
+| | First sample, text as it is | First sample, units written out | Second sample, 200 other recipes |
+|---|---|---|---|
+| Lines with a number or a unit | 1,896 | 1,896 | 1,841 |
+| Lines that the check holds back | 140 | 55 | 9 |
+| Teaspoon lines that lost the teaspoon | 39 of 208 | 0 of 208 | 1 of 216 |
+
+- **What went wrong:** "tsp" became a tablespoon, "¾" disappeared ("¾ cup water" became "a cup of water"), and "1 dash of salt" became "1 tablespoon of salt".
+- **What changed between the samples:** ¾ is written as 3/4 and "dash" as "pinch". A wooden spoon no longer looks like a tablespoon to the check. The two samples are therefore not the same test.
+- **Most of the 9 lines held back in the second sample were right.** For example, "pound the ginger" is not a weight.
+- I read 60 of the accepted lines with amounts. All the amounts were right, but one food was not: "smelt", a fish, became "it smells".
+- **The check compares numbers and units only.** It does not know if the food or the instruction is right.
+- It took 67 seconds for 34,000 words.

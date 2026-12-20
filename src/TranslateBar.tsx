@@ -9,6 +9,6 @@ export function TranslateBar({ tr }: { tr: ReturnType<typeof useTranslation> }) 
     {s.is === "failed" && <p role="status">Tłumaczenie się nie udało, więc przepis zostaje po angielsku. Można spróbować ponownie albo użyć tłumacza przeglądarki (w Chrome: menu, „Przetłumacz”).</p>}
     {s.is === "working" ? <p role="status">{s.share < 1 ? `Chrome pobiera słownik: ${Math.round(s.share * 100)}%.` : "Tłumaczę…"}</p>
       : <p className="buttons"><button onClick={s.is === "on" ? tr.original : tr.start}>{s.is === "on" ? "Pokaż oryginał" : "Przetłumacz przepis"}</button></p>}
-    <p className="small">{s.is === "on" ? "Tłumaczenie maszynowe, może zawierać błędy. Ilości, czasy i temperatury warto porównać z oryginałem." : "Ten przepis jest po angielsku. Tłumaczy go Chrome, na tym urządzeniu."}</p>
+    <p className="small">{s.is === "on" ? `Tłumaczenie maszynowe, może zawierać błędy.${tr.kept ? " Linie, w których tłumacz zmienił liczbę lub miarę, zostają po angielsku." : ""}` : "Ten przepis jest po angielsku. Tłumaczy go Chrome, na tym urządzeniu."}</p>
   </div>;
 }
