@@ -1,6 +1,7 @@
 // Translates one recipe with the translator built into Chrome (Translator API: desktop from version 138, Android from 161). It runs on the visitor's device.
 import { useEffect, useRef, useState } from "react";
-import { faithful, spellOut } from "./faithful.ts";
+import { easy } from "./easy.ts";
+import { faithful } from "./faithful.ts";
 import { lang } from "./i18n.ts";
 
 type Translator = { translate: (text: string) => Promise<string> };
@@ -43,7 +44,7 @@ export function useTranslation(texts: string[]) {
       for (const s of texts) {
         if (!here()) return;
         if (s && !done.has(s)) {
-          const full = spellOut(s), polish = await patient(() => tr.translate(full));
+          const full = easy(s), polish = await patient(() => tr.translate(full));
           if (faithful(full, polish)) done.set(s, polish);
           else { done.set(s, s); rejected.add(s); }
         };

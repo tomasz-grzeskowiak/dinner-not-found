@@ -8,3 +8,6 @@ Each recipe carries the address of its original page, where the history lists it
 Recipes marked "public-domain" come from Public Domain Recipes, https://github.com/ronaldl29/public-domain-recipes (Unlicense).
 
 The data files as a whole are available under CC BY-SA 4.0.
+
+The Polish texts in pl/ are machine translations of these recipes, made with the translator built into Chrome
+and checked by a program for changed amounts; 3,081 of the 4,859 titles were rewritten after a review. They are under the same licence.

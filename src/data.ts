@@ -1,5 +1,6 @@
 import { Parser, type Ingredient } from "./parse.ts";
-import type { Lang } from "./i18n.ts";
+import { lang, type Lang } from "./i18n.ts";
+import { textsOf } from "./texts.ts";
 import { makeDeck, type Deck } from "./wild.ts";
 import { readIndex, Search, type Entry } from "./search.ts";
 
@@ -30,9 +31,22 @@ export const loadBook = async () => makeBook(...(await Promise.all([get("ingredi
 let deck: Promise<Deck> | undefined;
 export const loadDeck = (book: Book) => (deck ??= Promise.all([get("cards.json"), get("amounts.json")]).then(([c, a]) => makeDeck(c, a, book)).catch((e) => { deck = undefined; throw e; }));
 
-const chunks = new Map<number, Promise<Recipe[]>>();
-export async function loadRecipe(book: Book, e: Entry): Promise<Recipe> {
-  const n = Math.floor(e.n / book.chunk);
-  if (!chunks.has(n)) chunks.set(n, get(`recipes/${n}.json`).catch((err) => { chunks.delete(n); throw err; }));
-  return (await chunks.get(n)!)[e.n % book.chunk];
+const files = new Map<string, Promise<any>>();
+/** Each file is loaded once, and again only if it failed. */
+const once = (path: string) => {
+  if (!files.has(path)) files.set(path, get(path).catch((err) => { files.delete(path); throw err; }));
+  return files.get(path)!;
+};
+export const loadRecipe = async (book: Book, e: Entry): Promise<Recipe> => (await once(`recipes/${Math.floor(e.n / book.chunk)}.json`))[e.n % book.chunk];
+
+// The Polish texts were made in advance, see scripts/translate.ts. Without them the recipes stay in English.
+export async function loadTitles(book: Book) {
+  const titles: [string, string][] = await once("pl/titles.json");
+  for (const e of book.entries) e.pl = { title: titles[e.n][0], sub: titles[e.n][1] };
+}
+export const called = (e: Entry) => (lang === "pl" && e.pl ? e.pl : e);
+/** English text -> Polish text. A text that is not here stays in English. */
+export async function loadPolish(book: Book, e: Entry, recipe: Recipe): Promise<Map<string, string>> {
+  const list: (string | 0)[] = (await once(`pl/${Math.floor(e.n / book.chunk)}.json`))[e.n % book.chunk];
+  return new Map(textsOf(recipe).slice(2).flatMap((s, i) => (list[i] ? [[s, list[i] as string] as const] : [])));
 }

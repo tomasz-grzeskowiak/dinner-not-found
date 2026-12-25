@@ -1,4 +1,4 @@
-// The words of the page in each language. Recipes themselves are in English: see translate.ts.
+// The words of the page in each language. The Polish recipes are translated in advance: see scripts/translate.ts.
 export type Lang = "en" | "pl";
 export const LANGS: Lang[] = ["en", "pl"];
 
@@ -78,7 +78,7 @@ const pl: Words = {
   wild: "Dzika karta", wildIntro: "Jedno danie, którego nie ma w tej książce. Wymyśliła je AI, sprawdził program, a nikt go nie ugotował.", deal: "Wyciągnij dziką kartę",
   recipe: "Przepis", index: "Indeks składników",
   try: ["jajka, pół cukinii, feta", "kurczak, ryż, cebula", "mleko, mąka, masło"], tryWord: "Spróbuj:", or: " albo ",
-  intro: (n) => `${n} prawdziwych przepisów, wyszukiwanych według tego, co już masz. Wpisz listę albo całe zdanie, po polsku lub angielsku. Same przepisy są po angielsku.`,
+  intro: (n) => `${n} prawdziwych przepisów, wyszukiwanych według tego, co już masz. Wpisz listę albo całe zdanie, po polsku lub angielsku.`,
   lastTime: "Ostatnio w lodówce:", kept: "Zapisane tylko w tej przeglądarce.", forget: "Zapomnij",
   unusual: "coś nietypowego", nothingMissing: "masz wszystko", missing: "brakuje", with: (w) => `, do tego ${w}`, moreWith: (n, w) => `Jeszcze ${n}: ${w}`,
   see: "zobacz:", always: "zawsze wliczone", noDish: "żadne danie tutaj tego nie używa",

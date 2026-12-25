@@ -1,5 +1,5 @@
 import { useState, type MouseEvent } from "react";
-import type { Book } from "./data.ts";
+import { called, type Book } from "./data.ts";
 import { lang, t } from "./i18n.ts";
 import type { Match } from "./search.ts";
 import { list } from "./words.ts";
@@ -36,7 +36,7 @@ export function Index({ book, have, matches, name, open, href, onOpen }: Props) 
                 return (
                   <li key={m.entry.id}>
                     <a href={href(m.entry.id)} aria-current={m.entry.id === open || undefined} onClick={plainClick(() => onOpen(m.entry.id))}>
-                      <span className="dish">{m.entry.title}{rest.length > 0 && <i className="with">{t.with(rest.map(name).join(", "))}</i>}</span>
+                      <span className="dish">{called(m.entry).title}{rest.length > 0 && <i className="with">{t.with(rest.map(name).join(", "))}</i>}</span>
                       <span className={"need" + (m.missing.length ? "" : " none")}><span className="sr">{m.missing.length ? `, ${t.missing}: ` : ", "}</span>{missing(m)}</span>
                     </a>
                   </li>);
