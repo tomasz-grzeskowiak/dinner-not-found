@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "scripts": {
     "test": "vitest run",
-    "data": "python scripts/build_dictionary.py && node scripts/build-recipes.ts && node scripts/build-amounts.ts && node scripts/build-cards.ts",
+    "data": "python scripts/build_dictionary.py && node scripts/build-recipes.ts && node scripts/build-amounts.ts && node scripts/build-cards.ts && node scripts/build-polish.ts",
     "dev": "vite",
     "build": "tsc && vite build",
     "preview": "vite preview"

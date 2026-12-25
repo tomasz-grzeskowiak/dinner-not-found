@@ -1,0 +1,22 @@
+# Repeated mistakes of the translator, in the finished Polish text: wrong > right. The left side is a regular expression.
+mąka uniwersalna > mąka pszenna
+mąki uniwersalnej > mąki pszennej
+mąkę uniwersalną > mąkę pszenną
+mące uniwersalnej > mące pszennej
+mąką uniwersalną > mąką pszenną
+powolna kuchenka > wolnowar
+powolną kuchenkę > wolnowar
+powolnej kuchence > wolnowarze
+powolnej kuchenki > wolnowaru
+powolnym garnku > wolnowarze
+(gazowy znak|znak gazowy|znak gazu|znacznik gazu|znacznik gazowy|gazowy znacznik) > poziom gazu
+ciężka śmietana > śmietana kremówka
+ciężkiej śmietany > śmietany kremówki
+ciężką śmietanę > śmietanę kremówkę
+śmietana ciężka > śmietana kremówka
+śmietany ciężkiej > śmietany kremówki
+do odkurzania > do oprószenia
+odseedowany > bez pestek
+odseedowana > bez pestek
+odseedowane > bez pestek
+odseedowanych > bez pestek

@@ -36,6 +36,7 @@ export function expand(text: string): { text: string; summary: string } {
 
 export function clean(s: string): string {
   s = s.replace(/<!--[\s\S]*?-->/g, "").replace(/<ref[^>]*\/>/gi, "").replace(/<ref[\s\S]*?<\/ref>/gi, "").replace(/<gallery[\s\S]*?<\/gallery>/gi, "");
+  s = s.replace(/^[ \t]*(?:File|Image):[^|\n]*\|(?:alt=[^|\n]*\|)?[ \t]*(?:(?:step )?\d+[.:)][ \t]*)?/gim, "").replace(/^[ \t]*(?:File|Image):[^|\n]*$/gim, ""); // pictures in a row: keep only what is written under them
   s = s.replace(/<sup>(\d+)<\/sup>\s*[⁄/]\s*<sub>(\d+)<\/sub>/gi, "$1/$2").replace(/<math>[\s\S]*?<\/math>/gi, "");
   for (let i = 0; i < 5 && /\{\{[^{}]*\}\}/.test(s); i++) s = s.replace(/\{\{([^{}]*)\}\}/g, (_, b) => template(b));
   for (let i = 0; i < 4; i++) s = s.replace(/\[\[(?:File|Image):(?:[^[\]]|\[\[[^\]]*\]\])*\]\]/gi, "");

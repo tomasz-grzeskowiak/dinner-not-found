@@ -34,11 +34,13 @@ The switch is in the top right corner, and a browser set to Polish gets the Poli
 
 ![The Polish page with a saved wild card: baked salmon with broccoli and rice](docs/polish.jpg)
 
-The recipes stay in English, because there are 870,000 words of them. In Chrome one click translates a recipe on your own device, with the original one click away. The page says that it is a machine translation. In a browser without a translator, or if it fails, the recipe stays in English with a tip.
+The recipes are in Polish too: all 4,078 of them, about 813,000 words, translated in advance by the translator built into Chrome on one laptop. The page says it is a machine translation, and the English original is one click away.
 
-**The translator changes amounts.** In the first test with Chrome, "2 tsp salt" came back as two tablespoons. So the page writes short units out in full first, and then a program compares the numbers and units. A line where they do not match stays in English. In 200 random recipes, 9 of 1,841 lines with a number or a unit were held back. Details: [TRIAL.md](TRIAL.md#translating-recipes-into-polish).
+**The translator changes amounts.** In the first test, "2 tsp salt" came back as two tablespoons. So short units are written out in full first, and a program compares the numbers and units of each line. A line where they do not match stays in English. Of 79,755 lines, 454 stay in English, and 3,675 recipes are fully in Polish. Details: [TRIAL.md](TRIAL.md#translating-recipes-into-polish).
 
-The rest of the translation is clear but clumsy, and a food can get a wrong name: "rhubarb fool" became a fool made of rhubarb.
+**The translator gets kitchen words wrong.** "Refrigerate" became "freeze" and "shortening" became "shortening of time". So 57 rules put such words in plain English before translating ("keep in the refrigerator", "vegetable fat"), and 21 more fix repeated mistakes in the Polish. All 4,859 titles and subtitles were checked one by one with AI help, and 3,081 were rewritten: names like "Rhubarb Fool" or "Monkey Bread" do not survive word for word.
+
+The rest of the translation is clear but clumsy, and a food can still get a wrong name.
 
 ## The wild card
 

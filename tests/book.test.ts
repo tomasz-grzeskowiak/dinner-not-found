@@ -13,6 +13,8 @@ import { suggest } from "../src/suggest.ts";
 import { deal } from "../src/live.ts";
 import { compare, makeDeck, suited } from "../src/wild.ts";
 import { brokenTexts, goodTexts } from "../trial/wild/texts.ts";
+import { easy } from "../src/easy.ts";
+import { textsOf } from "../src/texts.ts";
 
 const read = (p: string) => JSON.parse(readFileSync(p, "utf8"));
 const book = makeBook(read("public/data/ingredients.json"), read("public/data/index.json"));
@@ -208,6 +210,8 @@ describe("the Polish page", () => {
     expect(spellOut("2 tsp salt")).toBe("2 teaspoons salt");
     expect(spellOut("1 tbsp. oil")).toBe("1 tablespoon oil");
     expect(spellOut("3¾ cups flour")).toBe("3 3/4 cups flour");
+    expect(spellOut("12 fl oz milk")).toBe("12 fluid ounces milk");
+    expect(faithful("12 fluid ounces milk", "12 l oz mleka")).toBe(false); // a real mistake too
     for (const [en, pl] of [["2 teaspoons salt", "2 łyżeczki soli"], ["stir with a wooden spoon", "mieszaj drewnianą łyżką"], ["1,000 g flour", "1000 g mąki"], ["about 2.5 cm", "około 2,5 cm"]]) expect(faithful(en, pl), pl).toBe(true);
     // The first four are real mistakes of the translator in Chrome 159.
     for (const [en, pl] of [["2 teaspoons salt", "2 łyżki soli"], ["2 3/4 cups chicken broth", "2 szklanki bulionu z kurczaka"], ["1 dash of salt", "1 łyżka soli"], ["3/8-inch pieces", "calowe kawałki"], ["bake at 350°F", "piecz w 350°C"]]) expect(faithful(en, pl), pl).toBe(false);
@@ -224,5 +228,22 @@ describe("the Polish page", () => {
     expect(wrong("Mackerel is never cooked after it is added.", name)).toBe("Zostaje surowe: makrela.");
     const wild = read("trial/wild/trial2.json").results.flatMap((r: any) => r.tries.flatMap((t: any) => t.problems ?? []));
     expect(wild.filter((p: string) => wrong(p, name) === p)).toEqual([]);
+  });
+  it("the Polish book matches the English one, line for line", () => {
+    const titles = read("public/data/pl/titles.json"), polish = Array.from({ length: Math.ceil(recipes.length / book.chunk) }, (_, i) => read(`public/data/pl/${i}.json`)).flat();
+    expect([titles.length, polish.length]).toEqual([recipes.length, recipes.length]);
+    recipes.forEach((r: any, i: number) => {
+      expect(polish[i].length, r.title).toBe(textsOf(r).length - 2);
+      expect(titles[i][0] && (!r.sub || titles[i][1]), r.title).toBeTruthy();
+    });
+    const lines = polish.flat().filter(Boolean);
+    expect(lines.filter((t: string) => /File:|\.jpe?g\b/i.test(t))).toEqual([]);
+    expect(lines.filter((t: string) => /\b(until|into|mixture)\b/.test(t)).length).toBeLessThan(20);
+  });
+  it("kitchen words are made plain before translating, amounts stay", () => {
+    expect(easy("Refrigerate overnight.")).toMatch(/keep in the refrigerator/i);
+    expect(easy("Coat chicken with olive oil.")).toBe("Cover chicken with olive oil.");
+    expect(easy("1 cup shortening")).toBe("1 cup vegetable fat");
+    for (const t of ["2 tsp salt", "3/4 cup heavy cream", "Bake at 350°F for 1 1/2 hours."]) expect(easy(t).match(/\d+/g)).toEqual(spellOut(t).match(/\d+/g));
   });
 });

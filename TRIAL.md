@@ -182,3 +182,16 @@ Four rules changed before the cards went on the page: the two wrong rejections a
 - I read 60 of the accepted lines with amounts. All the amounts were right, but one food was not: "smelt", a fish, became "it smells".
 - **The check compares numbers and units only.** It does not know if the food or the instruction is right.
 - It took 67 seconds for 34,000 words.
+
+## The whole book (25 December 2026)
+
+After the samples, the whole book was translated in advance, on the same laptop, so that Polish works in every browser and on phones.
+
+- **63,040 different pieces of text, 813,197 words.** Kitchen words were put in plain English first by 57 rules, for example "refrigerate" as "keep in the refrigerator", because the translator had made it "freeze".
+- **A text failing the check is tried again sentence by sentence.** A text that came back in English, or with one sentence still in English, counts as failed too. Then the same text with or without its full stop is tried.
+- **A new mistake turned up while reading the result:** "12 fl oz" came back as "12 l oz", and the check did not see it, because "fl oz" was not written out. Now it is, and those 74 lines were translated again.
+- **Result:** of 79,755 lines in the recipes, 454 stay in English (0.6%). 3,675 of 4,078 recipes are fully in Polish.
+- **Titles were reviewed one by one** with AI help, because they appear on the main page. 3,081 of 4,859 were rewritten, mostly names that the translator took word for word ("Monkey Bread", "Rhubarb Fool") and dishes from other languages that it changed.
+- **Nobody has read all the recipes in Polish.** The check knows numbers and units only, so wrong foods and clumsy sentences remain.
+
+Repeat it: `node scripts/translate.ts pl` and open http://localhost:5195 in Chrome, then `node scripts/translate.ts pl again` the same way, then `node scripts/build-polish.ts`.

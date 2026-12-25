@@ -2,7 +2,7 @@
 import type { Ingredient } from "./parse.ts";
 
 export type Kind = "dinner" | "sweet" | "rest";
-export type Entry = { n: number; id: string; title: string; sub: string; kind: Kind; lines: { optional: boolean; all: boolean; any: number[] }[] };
+export type Entry = { n: number; id: string; title: string; sub: string; kind: Kind; pl?: { title: string; sub: string }; lines: { optional: boolean; all: boolean; any: number[] }[] };
 export type Match = { entry: Entry; used: number[]; missing: number[][]; under: number; versions: Entry[] };
 
 /** "Crêpes II" and "Crêpes III" are versions of one dish, and so are "Yorkshire Pudding" and "Yorkshire Puddings". */

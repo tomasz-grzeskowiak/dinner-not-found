@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
-import { inLang, loadBook, type Book } from "./data.ts";
+import { inLang, loadBook, loadTitles, type Book } from "./data.ts";
 import { ErrorPage, type Problem } from "./ErrorPage.tsx";
 import { FridgeInput } from "./FridgeInput.tsx";
 import { Contents, Index, Intro, plainClick } from "./Index.tsx";
@@ -34,14 +34,14 @@ const useWide = () => useSyncExternalStore((f) => { wide.addEventListener("chang
 
 export function App() {
   const [book, setBook] = useState<Book | null>(null), [failed, setFailed] = useState(false), [on, setOn] = useState(lang);
-  const load = useCallback(() => { setFailed(false); loadBook().then(setBook, () => setFailed(true)); }, []);
+  const load = useCallback(() => { setFailed(false); loadBook().then(async (b) => { if (lang === "pl") await loadTitles(b).catch(() => {}); setBook(b); }, () => setFailed(true)); }, []);
   useEffect(load, [load]);
   if (failed) return <ErrorPage problem={{ code: "ERR_BOOK_NOT_DELIVERED", text: t.notLoaded, tips: [] }} button={t.tryAgain} onReload={load} />;
   if (!book) return <p className="loading" role="status">{t.opening}</p>;
-  return <Kitchen book={inLang(book, on)} onLang={(l) => { keepLang(l); setOn(l); }} />;
+  return <Kitchen book={inLang(book, on)} onLang={async (l) => { if (l === "pl") await loadTitles(book).catch(() => {}); keepLang(l); setOn(l); }} />;
 }
 
-function Kitchen({ book, onLang }: { book: Book; onLang: (l: Lang) => void }) {
+function Kitchen({ book, onLang }: { book: Book; onLang: (l: Lang) => Promise<void> }) {
   const [place, setPlace] = useState(() => readPlace(book));
   const [said, setSaid] = useState<Record<number, string>>({}); // the word you used: "courgette" or "cukinia"
   const [unknown, setUnknown] = useState<string[]>([]);
@@ -118,7 +118,7 @@ function Kitchen({ book, onLang }: { book: Book; onLang: (l: Lang) => void }) {
     <div className={"book" + (recipe ? " open" : "")}>
       <header>
         <p className="logo"><a href="#" onClick={(e) => { e.preventDefault(); setUnknown([]); go({ have: [], shelf: "dinner", recipe: "" }); }}>404: Dinner not found</a></p>
-        <button className="language" lang={other} onClick={() => { onLang(other); history.replaceState(null, "", hashOf(book, place)); }}>{t.other}</button>
+        <button className="language" lang={other} onClick={async () => { await onLang(other); history.replaceState(null, "", hashOf(book, readPlace(book))); }}>{t.other}</button>
       </header>
       <main>
         <section className="left" aria-label={t.left}>

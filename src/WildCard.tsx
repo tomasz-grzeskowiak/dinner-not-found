@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { closest, type Card } from "./card.ts";
-import { loadDeck, type Book } from "./data.ts";
+import { called, loadDeck, type Book } from "./data.ts";
 import { lang, t, wrong } from "./i18n.ts";
 import { plainClick } from "./Index.tsx";
 import { deal, liveState } from "./live.ts";
@@ -106,7 +106,7 @@ export function WildCard({ book, have, name, href, onBack, onOpen }: Props) {
       {heat.length > 0 && <div className="heat"><h3>{t.heat}</h3><ul>{heat.map(([k]) => <li key={k}>{t.safe[k]}</li>)}</ul><p>{lang === "pl"
         ? <>Z <a href="https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling">tabeli FDA</a>, amerykańskiego urzędu do spraw żywności, a nie od AI.</>
         : <>From the <a href="https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling">FDA’s table</a>, not from the AI.</>}</p></div>}
-      <p className="source">{t.checked}{near && near.share >= 0.5 && <> {t.closest} <a lang="en" href={href(near.id)} onClick={plainClick(() => onOpen(near.id))}>{near.title}</a>.</>}</p>
+      <p className="source">{t.checked}{near && near.share >= 0.5 && <> {t.closest} <a href={href(near.id)} onClick={plainClick(() => onOpen(near.id))}>{called(book.byId.get(near.id)!).title}</a>.</>}</p>
     </>;
   }
 }

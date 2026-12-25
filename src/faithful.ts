@@ -9,7 +9,7 @@ export const spellOut = (s: string) => s
   .replace(/\btsps?\b\.?/gi, "teaspoons").replace(/\b(tbsps?|tbs|tblsp)\b\.?/gi, "tablespoons")
   .replace(/\b(tea|table) spoon/gi, "$1spoon").replace(/\b(a|1) dash of\b/gi, "$1 pinch of")
   .replace(/(?<![\d ] ?)(1|½|¼|[135]\/\d) (tea|table)spoons\b/g, "$1 $2spoon")
-  .replace(/(\d) ?oz\b\.?/gi, "$1 ounces").replace(/(\d) ?lbs?\b\.?/gi, "$1 pounds");
+  .replace(/(\d) ?fl\.? ?oz\b\.?/gi, "$1 fluid ounces").replace(/(\d) ?oz\b\.?/gi, "$1 ounces").replace(/(\d) ?lbs?\b\.?/gi, "$1 pounds");
 
 const VALUE: Record<string, string> = { "½": "1/2", "¼": "1/4" };
 /** 1,000 and 1000 are the same, and so are 2.5 and 2,5. */
